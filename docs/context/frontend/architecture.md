@@ -34,27 +34,28 @@ Same module idea as PrepWise, CarLedger and Unblock (routes only in `app/`, one 
 src/
   app/
     [locale]/
-      layout.tsx               html lang, fonts, side bar, footer, skip link
+      layout.tsx               html lang, fonts, base metadata
       page.tsx                 home → HomeScreen
-      not-found.tsx            404 in the visitor's language
+      not-found.tsx            404 → NotFoundScreen
       [...unknownPath]/page.tsx  sends every unknown address to the 404
       projects/[slug]/page.tsx → ProjectScreen (FE-05); next-intl serves it as /proyectos/[slug] in es
     icon.svg                   favicon
     globals.css                tokens + base styles
   modules/
     home/                      HomeScreen (composes the sections in order)
+    not-found/                 NotFoundScreen
     hero/                      FE-03
     projects/                  FE-04: gallery, chapter, index
     project-page/              FE-05
     skills/  explorer/         FE-06
     career/  studies/  contact/  FE-07
   shared/
-    layout/                    SideBar, LanguageSwitch, SiteFooter, SkipLink, BrandIcon
+    layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch, BrandIcon
     motion/                    gsapSetup, SmoothScroll, Studio, Scenery, reveals (FE-03)
     components/                pieces used by two or more modules
     seo/                       buildMetadata, siteUrl
   content/                     loader + schemas + one function per file (FE-02)
-  i18n/                        routing.ts, request.ts, navigation.ts, messageKeys.test.ts
+  i18n/                        routing.ts, request.ts, getPathname.ts, messageKeys.test.ts
   proxy.ts                     language from the address
 ```
 
@@ -67,7 +68,9 @@ src/
 - The locale is read with `next/root-params` inside `src/i18n/request.ts`, so no page passes it down and all stay static.
 - `dynamicParams = false` on project pages: an unknown project is a 404.
 - Every page has `generateMetadata` through `shared/seo/buildMetadata.ts` ([`../seo.md`](../seo.md)).
-- Internal links use `Link` from `src/i18n/navigation.ts`, never hand-written language prefixes.
+- Every screen wraps its content in `PageShell` and says which page it is; the language switch gets its address from there.
+- Internal addresses come from `src/i18n/getPathname.ts`, never from hand-written language prefixes.
+- `next-intl` is used in server components only (D-43).
 
 ## 5. Server and client components
 

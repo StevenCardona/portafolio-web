@@ -35,7 +35,7 @@ Status: **approved by Steven on 2026-12-31 (third version)** — open [`wirefram
 | Fonts (Archivo and JetBrains Mono, SIL OFL) | `shared/fonts/` |
 | Studio pictures and project captures | `wireframes/assets/studio/`, `wireframes/assets/projects/` |
 | Texts and data (Spanish) | `wireframes/assets/data.js`, `details.js`, `profile.js` |
-| Still to make | Flags of Colombia and the United States as small SVGs, favicon and app icons, 404 page |
+| Still to make | Social images and app icons (FE-08). Flags, favicon and 404 page were made in FE-01 |
 
 ## 4. Never the typical AI look
 
@@ -52,7 +52,7 @@ A design review rejects any of these:
 
 ## 5. Tokens
 
-Source of truth: [`shared/tokens.css`](shared/tokens.css). FE-01 moves it to `src/app/globals.css` and maps it to Tailwind with `@theme inline`.
+Source of truth: [`shared/tokens.css`](shared/tokens.css). The site has them in `src/app/globals.css`, mapped to Tailwind with `@theme inline`. From FE-01 a change is made there.
 
 | Token | Value | Use |
 | --- | --- | --- |

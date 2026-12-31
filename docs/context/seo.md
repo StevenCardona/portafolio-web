@@ -45,7 +45,7 @@ Validated with Google's Rich Results Test in FE-08.
 
 - One `<h1>` per page; headings in order; `lang` from the locale.
 - Every image has `alt` from content; decorative ones `alt=""`.
-- Internal links are real `<a href>`, so search engines follow the gallery to the project pages.
+- Internal links are real `<a href>` elements, so search engines follow the gallery to the project pages.
 - What the monitors of the studio show is HTML, not a picture.
 
 ## 6. After deploy (FE-09)

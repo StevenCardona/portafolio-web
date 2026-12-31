@@ -55,7 +55,7 @@ Spec files are refined with the user and set to `Ready` right before they start 
 | AS-01 | [Hero sequence](as/AS-01-hero-sequence.md) | Night studio scene generated and cut into layers with free AI tools | In progress |
 | AS-02 | [Project media](as/AS-02-project-media.md) | Preview loops, posters, covers and screenshots of every featured project (real recordings), within budget | Draft |
 | FE-00 | [Design and storyboard](fe/FE-00-design-and-storyboard.md) | Tokens, fonts, project colours and interactive wireframes for desktop and mobile — approved | Done |
-| FE-01 | [Foundation](fe/FE-01-foundation.md) | Next.js site with the approved look, side bar, es/en, 404, checks and CI | In progress |
+| FE-01 | [Foundation](fe/FE-01-foundation.md) | Next.js site with the approved look, side bar, es/en, 404, checks and CI | In progress (review) |
 | FE-02 | [Content](fe/FE-02-content.md) | Everything the site says in data files, in both languages; a mistake stops the build | Draft |
 | FE-03 | [Hero](fe/FE-03-hero.md) | The camera enters the night studio, on desktop, phone and reduced motion, within budget | Draft |
 | FE-04 | [Project gallery](fe/FE-04-project-gallery.md) | The ten featured projects pass horizontally, each with its colour | Draft |
