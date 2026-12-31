@@ -14,6 +14,15 @@
     "otherLanguage": "Español",
     "switchLanguage": "View in Spanish"
   },
+  "hero": {
+    "label": "Introduction",
+    "viewProjects": "View projects",
+    "downloadCv": "Download CV",
+    "cvLanguage": {
+      "es": "In Spanish",
+      "en": "In English"
+    }
+  },
   "projects": {
     "title": "Projects"
   },

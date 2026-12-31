@@ -1,0 +1,61 @@
+/* Panels at both sides of the person, in the pixels of the scene */
+.panel {
+  --inside: max(tan(atan2(100cqw, 950px)), tan(atan2(100cqh, 288px)));
+
+  position: absolute;
+  top: 14px;
+  /* As wide as the space that the projects leave at each side of the monitor */
+  width: clamp(200px, (950px - 100cqw / var(--inside)) / 2 - 24px, 250px);
+  height: 298px;
+  overflow: hidden;
+  padding: 8px 14px;
+  color: #dbe4f0;
+  font-size: 10.5px;
+  line-height: 1.42;
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 11.5px;
+  font-weight: 640;
+}
+
+.aiTools {
+  left: 14px;
+}
+
+.aiTools .title {
+  font-size: 13px;
+}
+
+.aiTools li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 11px;
+  align-items: center;
+  margin-bottom: 10.5px;
+  color: #b9c6d8;
+  line-height: 1.3;
+}
+
+.aiTools b {
+  display: block;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 620;
+}
+
+.checks {
+  right: 14px;
+}
+
+.checks li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.checks span {
+  color: #7fd6c2;
+}

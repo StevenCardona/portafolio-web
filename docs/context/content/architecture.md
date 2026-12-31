@@ -96,7 +96,7 @@ Areas, which are the rows of the filter: `frontend · backend · data · ai · m
 
 - `site.json`: `name`, `role`, `phrase`, `availability`, `facts[{ title, text }]`, `contact { email, github, linkedin, whatsapp { number, message } }`. The number has only digits, with the country code.
 - `timeline.json`: `career[{ organization, place, roles[{ title, start, end, summary, highlights[], tools[] }] }]` and `education[{ title, organization, place, start, end }]`. Roles are inside their company, newest first; dates are `YYYY-MM` and `end: null` means today. The site computes the time in each role and company (D-37). Education uses years.
-- `sections/hero.json`: `stops[{ id: about | ai | team, title, subtitle, points[{ label, text }] }]` and `aiTools[{ name, logo, use }]`.
+- `sections/hero.json`: `stops[{ id: about | ai | team, title, subtitle, points[{ label, text }] }]` and `aiTools[{ name, logo, use }]`, where `logo` is a file of `public/media/ai-tools/` that must exist, or `null`. `screens`: what the monitors show (`editor`, `chat`, `aiToolsTitle`, `checks`); the chat is an invented example.
 - `sections/skills.json`: `areas[{ title, text, tools[], places }]` and `learning[{ title, text }]`.
 
 ### 3.6 `documents.json` (D-32)

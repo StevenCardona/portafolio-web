@@ -12,9 +12,9 @@ Status: approved in the wireframes; built from FE-03.
 
 | Tool | Used for |
 | --- | --- |
-| **GSAP + `useGSAP`** | Every scripted animation, cleaned up when the component leaves |
-| **ScrollTrigger** | Pinned hero, horizontal gallery, background, entrances |
-| **SplitText** | Headings revealed by lines, with a mask |
+| **GSAP** | Every scripted animation, started by `useLazyMotion` and undone when the component leaves |
+| **ScrollTrigger** | Camera of the hero, horizontal gallery, background, entrances |
+| **SplitText** | Headings revealed by lines, with a mask (added by the first section that needs it) |
 | **Flip** | Cards that rearrange in the technology filter |
 | **Lenis** | Smooth scroll with a mouse or trackpad; touch keeps the native scroll |
 | **CSS transitions** | Hover, focus, menus |
@@ -24,34 +24,39 @@ GSAP and its plugins are free for commercial use.
 
 ## 2. Setup (once)
 
-- Plugins are registered in `src/shared/motion/gsapSetup.ts`.
-- Lenis runs on GSAP's ticker and tells ScrollTrigger on every scroll (official pattern). It is created only without `prefers-reduced-motion`.
-- `ScrollTrigger.config({ ignoreMobileResize: true })`, so the browser bar of a phone does not move the page.
-- `ScrollTrigger.refresh()` after the fonts load.
+- Plugins are registered in `src/shared/motion/gsapSetup.ts`, with `ignoreMobileResize`, so the browser bar of a phone does not move the page.
+- **GSAP and Lenis are downloaded after the page has loaded**: a client component calls `useLazyMotion(loadMotion)`, where `loadMotion` does the `import()` of a plain function that receives the element, animates it and returns how to undo it (`HeroMotion` → `animateHero`). They are not part of the initial JavaScript (KB 08 §2).
+- `SmoothScroll` wraps every page in `PageShell`. Lenis runs on GSAP's ticker and tells ScrollTrigger on every scroll (official pattern), only without `prefers-reduced-motion`.
+- The conditions are in `mediaQueries.ts`; the style sheets write the same ones.
 
 ## 3. Rules for every animation
 
-1. Inside `useGSAP` with a `scope`, and inside `gsap.matchMedia()` with named branches: `isDesktop` (≥ 861 px), `isPhone` (≤ 860 px), `reduceMotion`.
-2. The `reduceMotion` branch creates no ScrollTrigger: everything is visible from the start.
+1. Inside `gsap.matchMedia(root)` with named conditions: `canMove` (no reduced motion) and `isPhone` (≤ 860 px). What the function returns undoes everything.
+2. Without `canMove` nothing is created: everything is visible from the start.
 3. Only `transform`, `opacity` and `clip-path`. Exceptions: the background colour of the gallery and the masks that melt it into the page, both measured.
-4. Hidden initial states are set by JavaScript, so the page is complete without it.
-5. Scroll-linked motion uses `scrub`. No `snap`.
-6. Triggers are created in page order, or sorted, because the pinned sections move the ones below.
-7. One main effect per section.
+4. The page is complete without JavaScript: hidden initial states are set by JavaScript, or in CSS under `@media (scripting: enabled) and (prefers-reduced-motion: no-preference)`.
+5. The text of the first view is never invisible at the start: a fade from 0 delays the LCP by more than a second. It may slide.
+6. Scroll-linked motion uses `scrub`. No `snap`.
+7. A section that stays in the window uses `position: sticky` inside a tall track, both in CSS, so nothing jumps when the JavaScript arrives.
+8. Triggers are created in page order, or sorted, if a section is pinned with ScrollTrigger.
+9. One main effect per section.
 
 ## 4. The studio (`Studio`)
 
 Used by the hero and by every project page.
 
 - The scene is a picture of 2576 × 1446 in two layers (room with transparent monitors, person). Everything is measured in its pixels.
-- The monitors are real HTML fitted to the picture: `matrix3d` from the four corners for the side ones, a plain scale for the central one.
+- The monitors are real HTML fitted to the picture: `matrix3d` from the four corners for the side ones (`getCornerTransform`, on the server), a plain scale for the central one.
+- The first view is drawn only with CSS (container units), so it is complete before any JavaScript. `createStudioCamera` moves it afterwards.
 - The **camera** is one number that goes from stop to stop. Scale is interpolated geometrically and the position follows it, so the zoom feels constant.
 - A stop says which monitor it frames, how much of the window it may fill (desktop and phone) and how much it moves aside to leave room for the text.
 - Monitors that are not the subject of a stop are dimmed.
 - The last stop enters the central monitor, laid out at window size so it is sharp when it arrives.
 - Everything is measured again on resize.
+- On phones the side screens are outside the first view: `content-visibility: hidden` until the camera approaches them. It halves the layout time of the page load.
+- No blur or SVG filter inside the scene: it is drawn again on every zoom.
 
-## 5. The background (`Scenery`)
+## 5. The background (`Scenery`, FE-07)
 
 A fixed layer behind the page with three pictures and a colour. Each section names its picture; the picture dissolves in and out while the section passes. Sections are transparent. The gallery melts into it at both ends with a mask.
 

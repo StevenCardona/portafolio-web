@@ -133,7 +133,7 @@
   "aiTools": [
     {
       "name": "Claude Code",
-      "logo": "claudecode",
+      "logo": "claudecode.svg",
       "use": {
         "es": "Planear, construir y probar",
         "en": "Planning, building and testing"
@@ -141,7 +141,7 @@
     },
     {
       "name": "Cursor",
-      "logo": "cursor",
+      "logo": "cursor.svg",
       "use": {
         "es": "Programar en el día a día",
         "en": "Everyday coding"
@@ -149,7 +149,7 @@
     },
     {
       "name": "Codex",
-      "logo": "codex",
+      "logo": "codex.svg",
       "use": {
         "es": "Revisar y pedir otra opinión",
         "en": "Reviewing and getting a second opinion"
@@ -157,7 +157,7 @@
     },
     {
       "name": "Gemini",
-      "logo": "gemini",
+      "logo": "gemini.svg",
       "use": {
         "es": "Investigar y comparar",
         "en": "Researching and comparing"
@@ -165,7 +165,7 @@
     },
     {
       "name": "Antigravity",
-      "logo": "antigravity",
+      "logo": "antigravity.webp",
       "use": {
         "es": "Prototipos y pantallas",
         "en": "Prototypes and screens"
@@ -182,5 +182,275 @@
         "en": "Data that must not leave"
       }
     }
-  ]
+  ],
+  "screens": {
+    "editor": {
+      "files": ["steven.ts", "README.md"],
+      "code": {
+        "es": [
+          "// Quién soy, en un archivo",
+          "const steven = {",
+          "  cargo: 'Ingeniero Full-Stack',",
+          "  empresa: 'Platec',",
+          "  experiencia: '+4 años',",
+          "",
+          "  especialidad: [",
+          "    'React', '.NET Core (C#)',",
+          "  ],",
+          "  tambien: [",
+          "    'Angular', 'Node.js', 'SQL',",
+          "  ],",
+          "",
+          "  recorrido: [",
+          "    '2026, Full-Stack en Platec',",
+          "    '2022, Ingeniero en Platec',",
+          "    '2022, Pruebas en Globant',",
+          "  ],",
+          "",
+          "  estudios: 'Univalle y SENA',",
+          "  ingles: 'B2',",
+          "};",
+          "",
+          "export default steven;"
+        ],
+        "en": [
+          "// Who I am, in one file",
+          "const steven = {",
+          "  role: 'Full-Stack Engineer',",
+          "  company: 'Platec',",
+          "  experience: '4+ years',",
+          "",
+          "  specialty: [",
+          "    'React', '.NET Core (C#)',",
+          "  ],",
+          "  also: [",
+          "    'Angular', 'Node.js', 'SQL',",
+          "  ],",
+          "",
+          "  path: [",
+          "    '2026, Full-Stack at Platec',",
+          "    '2022, Engineer at Platec',",
+          "    '2022, Testing at Globant',",
+          "  ],",
+          "",
+          "  studies: 'Univalle and SENA',",
+          "  english: 'B2',",
+          "};",
+          "",
+          "export default steven;"
+        ]
+      },
+      "status": [
+        "main",
+        {
+          "es": "0 errores",
+          "en": "0 errors"
+        },
+        "TypeScript"
+      ]
+    },
+    "chat": {
+      "workspace": {
+        "initials": "EP",
+        "name": {
+          "es": "Equipo de producto",
+          "en": "Product team"
+        }
+      },
+      "channelsLabel": {
+        "es": "Canales",
+        "en": "Channels"
+      },
+      "channels": [
+        {
+          "name": {
+            "es": "general",
+            "en": "general"
+          }
+        },
+        {
+          "name": {
+            "es": "producto",
+            "en": "product"
+          },
+          "isActive": true
+        },
+        {
+          "name": {
+            "es": "soporte",
+            "en": "support"
+          },
+          "unread": 2
+        },
+        {
+          "name": {
+            "es": "entregas",
+            "en": "releases"
+          }
+        },
+        {
+          "name": {
+            "es": "diseño",
+            "en": "design"
+          }
+        }
+      ],
+      "peopleLabel": {
+        "es": "Mensajes directos",
+        "en": "Direct messages"
+      },
+      "people": [
+        {
+          "name": "Laura Méndez",
+          "isOnline": true
+        },
+        {
+          "name": "Camila Ríos",
+          "isOnline": true
+        },
+        {
+          "name": "Andrés Peña",
+          "isOnline": false
+        }
+      ],
+      "members": {
+        "es": "8 miembros",
+        "en": "8 members"
+      },
+      "day": {
+        "es": "Hoy",
+        "en": "Today"
+      },
+      "messages": [
+        {
+          "author": "Camila Ríos",
+          "time": "9:12",
+          "text": {
+            "es": "Un cliente no entiende el total del reporte de costos. ¿Lo revisamos?",
+            "en": "A client does not understand the total in the cost report. Shall we check it?"
+          }
+        },
+        {
+          "author": "Steven Cardona",
+          "time": "9:20",
+          "text": {
+            "es": "Sí, lo llamo hoy. Primero quiero ver qué espera encontrar ahí.",
+            "en": "Yes, I will call them today. First I want to know what they expect to find there."
+          },
+          "reactions": ["👍 2"]
+        },
+        {
+          "author": "Steven Cardona",
+          "time": "11:05",
+          "text": {
+            "es": "Ya hablé con él: necesita el costo por mes y por sede. Les dejo el prototipo.",
+            "en": "We talked: they need the cost by month and by branch. Here is the prototype."
+          },
+          "file": {
+            "name": {
+              "es": "prototipo-reporte.pdf",
+              "en": "report-prototype.pdf"
+            },
+            "detail": {
+              "es": "PDF, 2 pantallas",
+              "en": "PDF, 2 screens"
+            }
+          },
+          "thread": {
+            "replies": {
+              "es": "3 respuestas",
+              "en": "3 replies"
+            },
+            "lastReply": {
+              "es": "Última hoy a las 11:40",
+              "en": "Last one today at 11:40"
+            }
+          }
+        },
+        {
+          "author": "Laura Méndez",
+          "time": "14:30",
+          "text": {
+            "es": "Validado con el cliente. @Steven ¿alcanza para esta entrega?",
+            "en": "Approved by the client. @Steven can it make this release?"
+          }
+        },
+        {
+          "author": "Steven Cardona",
+          "time": "14:34",
+          "text": {
+            "es": "Sí. Ya pasó las pruebas y mañana sale con sus notas de versión.",
+            "en": "Yes. It passed the tests and goes out tomorrow with its release notes."
+          },
+          "reactions": ["✅ 3", "🙌 1"]
+        }
+      ],
+      "placeholder": {
+        "es": "Escribe un mensaje en #producto",
+        "en": "Write a message in #product"
+      }
+    },
+    "aiToolsTitle": {
+      "es": "Mis herramientas de IA",
+      "en": "My AI tools"
+    },
+    "checks": {
+      "title": {
+        "es": "Antes de entregar",
+        "en": "Before delivering"
+      },
+      "steps": [
+        {
+          "name": {
+            "es": "Requerimiento",
+            "en": "Requirement"
+          },
+          "result": {
+            "es": "Claro",
+            "en": "Clear"
+          }
+        },
+        {
+          "name": {
+            "es": "Tipos",
+            "en": "Types"
+          },
+          "result": {
+            "es": "Pasa",
+            "en": "Pass"
+          }
+        },
+        {
+          "name": {
+            "es": "Pruebas",
+            "en": "Tests"
+          },
+          "result": {
+            "es": "Pasa",
+            "en": "Pass"
+          }
+        },
+        {
+          "name": {
+            "es": "Compilación",
+            "en": "Build"
+          },
+          "result": {
+            "es": "Pasa",
+            "en": "Pass"
+          }
+        },
+        {
+          "name": {
+            "es": "Revisión",
+            "en": "Review"
+          },
+          "result": {
+            "es": "Aprobada",
+            "en": "Approved"
+          }
+        }
+      ]
+    }
+  }
 }

@@ -47,9 +47,8 @@ Rules:
 
 ### 1.2 Animation code
 
-- One `useGSAP` per component; inside it, one `gsap.matchMedia()` with named branches (`isDesktop`, `isMobile`, `reduceMotion`).
+- One animation function per section (`animateHero(root)`), started by `useLazyMotion`; inside it, one `gsap.matchMedia()` with named conditions (`canMove`, `isPhone`).
 - Timelines get a name that says what they animate (`cameraTimeline`, `chapterEnterTimeline`); magic numbers become named constants at the top of the file with a comment that cites the storyboard (`// KB 06 §2.1 — the first stop reads complete before 600 px`).
-- Durations and eases come from `shared/motion/motionTokens.ts` (mirrors DESIGN.md motion tokens): `durationFast`, `durationBase`, `easeOut`, `easeInOut`.
 - No animation logic in server components; no data fetching in client components.
 
 ### 1.3 Abstraction that helps, nothing more
