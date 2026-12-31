@@ -14,16 +14,28 @@
     "otherLanguage": "English",
     "switchLanguage": "Ver en inglés"
   },
-  "hero": {
-    "role": "Ingeniero de Software Full-Stack",
-    "phrase": "Diseño y construyo aplicaciones web completas con React y .NET, y uso IA para resolver problemas reales."
-  },
   "projects": {
     "title": "Proyectos"
   },
+  "project": {
+    "viewDemo": "Ver demo",
+    "viewVideo": "Ver video",
+    "viewCode": "Ver en GitHub",
+    "privateCode": "Código privado",
+    "moreTechnologies": "y {count} más",
+    "group": {
+      "product": "Producto propio",
+      "client": "Cliente",
+      "lab": "Práctica",
+      "learning": "Curso"
+    }
+  },
+  "explorer": {
+    "title": "Todos mis proyectos",
+    "count": "{count} proyectos"
+  },
   "contact": {
-    "title": "Hablemos",
-    "whatsappMessage": "Hola Steven, vi tu portafolio y me gustaría hablar contigo."
+    "title": "Hablemos"
   },
   "footer": {
     "aiNotice": "La escena del estudio se generó con IA. Los proyectos son reales."

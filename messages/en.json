@@ -14,16 +14,28 @@
     "otherLanguage": "Español",
     "switchLanguage": "View in Spanish"
   },
-  "hero": {
-    "role": "Full-Stack Software Engineer",
-    "phrase": "I design and build complete web applications with React and .NET, and use AI to solve real problems."
-  },
   "projects": {
     "title": "Projects"
   },
+  "project": {
+    "viewDemo": "Live demo",
+    "viewVideo": "Watch video",
+    "viewCode": "View on GitHub",
+    "privateCode": "Private code",
+    "moreTechnologies": "and {count} more",
+    "group": {
+      "product": "Own product",
+      "client": "Client",
+      "lab": "Practice",
+      "learning": "Course"
+    }
+  },
+  "explorer": {
+    "title": "All my projects",
+    "count": "{count} projects"
+  },
   "contact": {
-    "title": "Let's talk",
-    "whatsappMessage": "Hi Steven, I saw your portfolio and I would like to talk with you."
+    "title": "Let's talk"
   },
   "footer": {
     "aiNotice": "The studio scene was generated with AI. The projects are real."

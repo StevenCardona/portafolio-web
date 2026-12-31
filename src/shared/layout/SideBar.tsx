@@ -1,9 +1,10 @@
 import { Mail, Monitor, User } from 'lucide-react';
-import { useLocale, useTranslations } from 'next-intl';
+import { getLocale, getTranslations } from 'next-intl/server';
 import Image from 'next/image';
+import { getContent } from '@/content/getContent';
+import { localize } from '@/content/localize';
 import { getPathname, type PageHref } from '@/i18n/getPathname';
-import { BrandIcon } from '@/shared/layout/BrandIcon';
-import { contactLinks } from '@/shared/layout/contactLinks';
+import { BrandIcon } from '@/shared/components/BrandIcon';
 import { LanguageSwitch } from '@/shared/layout/LanguageSwitch';
 import { SideBarLink } from '@/shared/layout/SideBarLink';
 
@@ -18,13 +19,14 @@ type SideBarProps = {
 };
 
 /** The only menu of the site: on the right on desktop, at the bottom on phones (D-35). */
-export function SideBar({ href }: SideBarProps) {
-  const t = useTranslations();
-  const locale = useLocale();
+export async function SideBar({ href }: SideBarProps) {
+  const t = await getTranslations();
+  const locale = await getLocale();
   const otherLocale = locale === 'es' ? 'en' : 'es';
   const homePath = getPathname({ href: '/', locale });
-  const whatsappMessage = encodeURIComponent(t('contact.whatsappMessage'));
-  const whatsappHref = `${contactLinks.whatsapp}?text=${whatsappMessage}`;
+  const { site } = getContent();
+  const { email, github, linkedin, whatsapp } = site.contact;
+  const whatsappMessage = encodeURIComponent(localize(whatsapp.message, locale));
 
   return (
     <nav
@@ -39,16 +41,21 @@ export function SideBar({ href }: SideBarProps) {
           <SideBarLink href={`${homePath}#contacto`} icon={<User aria-hidden />} label={t('nav.contact')} />
         </li>
         <li className={groupStart}>
-          <SideBarLink href={contactLinks.github} icon={<BrandIcon brand="github" />} label="GitHub" isExternal />
+          <SideBarLink href={github} icon={<BrandIcon brand="github" />} label="GitHub" isExternal />
         </li>
         <li>
-          <SideBarLink href={contactLinks.linkedin} icon={<BrandIcon brand="linkedin" />} label="LinkedIn" isExternal />
+          <SideBarLink href={linkedin} icon={<BrandIcon brand="linkedin" />} label="LinkedIn" isExternal />
         </li>
         <li>
-          <SideBarLink href={whatsappHref} icon={<BrandIcon brand="whatsapp" />} label="WhatsApp" isExternal />
+          <SideBarLink
+            href={`https://wa.me/${whatsapp.number}?text=${whatsappMessage}`}
+            icon={<BrandIcon brand="whatsapp" />}
+            label="WhatsApp"
+            isExternal
+          />
         </li>
         <li>
-          <SideBarLink href={contactLinks.email} icon={<Mail aria-hidden />} label={t('nav.email')} />
+          <SideBarLink href={`mailto:${email}`} icon={<Mail aria-hidden />} label={t('nav.email')} />
         </li>
         <li className={groupStart}>
           <LanguageSwitch
