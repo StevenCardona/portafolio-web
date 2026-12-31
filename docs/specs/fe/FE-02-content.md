@@ -63,7 +63,7 @@ Everything the site says lives in data files, in Spanish and English. Steven cha
 | AC | Evidence |
 | --- | --- |
 | AC1 | `npm run build` green; the browser tests count 35 cards at `/` and `/en` and load every picture |
-| AC2 | 33 unit tests; 20 of them break one field of the real content each. A broken `askai/project.json` stopped the real build: `content/projects/askai/project.json › tagline.en: …` |
+| AC2 | 33 unit tests; 18 of them break one field of the real content each, plus a wrong folder name and a missing file. A broken `askai/project.json` stopped the real build: `content/projects/askai/project.json › tagline.en: …` |
 | AC3 | Rule in the loader, rule in `getProjectActions` (tested with an address by mistake) and a browser test over the HTML of both languages |
 | AC4 | Build with the GitHub host replaced by one that does not exist: warning `ENOTFOUND` and exit 0. With GitHub, a project without `demo` took its website |
 | AC5 | Automatic comparison: 644 approved texts, 0 missing in `content/` and 0 different from the wireframes |
