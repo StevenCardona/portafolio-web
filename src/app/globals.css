@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+
+/* The only breakpoint of the design, and only our own colours */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-desktop: 861px;
+  --color-*: initial;
+}
+
+@theme inline {
+  --color-night: var(--night);
+  --color-night-soft: var(--night-soft);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+
+  --text-hero: var(--size-hero);
+  --text-display: var(--size-display);
+  --text-title: var(--size-title);
+  --text-lead: var(--size-lead);
+  --text-body: var(--size-body);
+  --text-small: var(--size-small);
+
+  --spacing-gutter: var(--gutter);
+  --spacing-section: var(--section);
+  --radius-base: var(--radius);
+  --radius-tight: var(--radius-small);
+}
+
+/* Design tokens, approved in docs/design/shared/tokens.css */
+:root {
+  color-scheme: dark;
+
+  /* The page travels from night (hero) to dawn (contact) */
+  --night: #080a0f;
+  --night-soft: #0b101b;
+  --blue-hour: #101a2c;
+  --blue-late: #17203a;
+  --before-dawn: #241f35;
+
+  --surface: #131b2a;
+  --surface-raised: #1b2538;
+  --border: #2b374c;
+  --border-strong: #4a5a75;
+
+  --text: #f3eee6;
+  --text-muted: #a9b3c1;
+  --accent: #f0a24b;
+  --accent-strong: #ffb868;
+  --on-accent: #1a1006;
+  --focus: #ffd08f;
+
+  --size-hero: clamp(3rem, 1.6rem + 5.6vw, 6.75rem);
+  --size-display: clamp(2.5rem, 1.5rem + 4vw, 5rem);
+  --size-title: clamp(1.625rem, 1.2rem + 1.6vw, 2.5rem);
+  --size-lead: clamp(1.125rem, 1.02rem + 0.45vw, 1.4375rem);
+  --size-body: 1.0625rem;
+  --size-small: 0.9375rem;
+
+  --gutter: clamp(1.25rem, 4.5vw, 5.5rem);
+  --section: clamp(4.5rem, 7vw, 7rem);
+  --radius-small: 6px;
+  --radius: 12px;
+
+  /* Height of the bottom bar on phones, and room for the side bar on desktop */
+  --bottom-bar: 60px;
+  --side-bar-room: 5.75rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration: 420ms;
+}
+
+@layer base {
+  html {
+    background: var(--night);
+  }
+
+  body {
+    overflow-x: clip;
+    color: var(--text);
+    font:
+      400 var(--size-body) / 1.6 var(--font-archivo),
+      'Helvetica Neue',
+      Arial,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 640;
+    font-stretch: 116%;
+    letter-spacing: -0.028em;
+    line-height: 1.04;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+}
+
+/* Side margins of the page; on desktop they also leave room for the side bar */
+@utility page-gutter {
+  padding-inline: var(--gutter);
+
+  @variant desktop {
+    padding-right: max(var(--gutter), var(--side-bar-room));
+  }
+}
