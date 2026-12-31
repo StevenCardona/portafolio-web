@@ -23,8 +23,7 @@ Every other command: [`AGENTS.md`](AGENTS.md) §9.
 | I want to… | Read |
 | --- | --- |
 | Understand the portfolio: goal, audience, sections (start here) | [`docs/context/knowledge-base/README.md`](docs/context/knowledge-base/README.md) |
-| See which projects go in, how they are grouped and their state | [`docs/context/knowledge-base/03-proyectos.md`](docs/context/knowledge-base/03-proyectos.md) |
-| Know how every repo is organised on GitHub | [`docs/context/knowledge-base/04-github-y-repositorios.md`](docs/context/knowledge-base/04-github-y-repositorios.md) |
+| See the projects and their data | [`content/projects/`](content/projects/) |
 | See the scroll experience, beat by beat | [`docs/context/knowledge-base/06-experiencia-inmersiva.md`](docs/context/knowledge-base/06-experiencia-inmersiva.md) |
 | Generate the images and videos with AI | [`docs/context/knowledge-base/07-assets-con-ia.md`](docs/context/knowledge-base/07-assets-con-ia.md) |
 | See how it is built (overview) | [`docs/context/architecture.md`](docs/context/architecture.md) |

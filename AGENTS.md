@@ -41,7 +41,7 @@ Sister projects with the same working rules: `carlegder` (CarLedger), `prepwise`
    - Images, videos → [`docs/context/assets/pipeline.md`](docs/context/assets/pipeline.md)
    - Metadata, sitemap, structured data → [`docs/context/seo.md`](docs/context/seo.md)
    - Git, PRs, CI, deploy → [`docs/context/delivery/`](docs/context/delivery/version-control.md)
-   - Another repository (GH specs) → that repo's own `AGENTS.md` + [`04-github-y-repositorios.md`](docs/context/knowledge-base/04-github-y-repositorios.md)
+   - Another repository (GH specs) → that repo's own `AGENTS.md` + `docs/context/knowledge-base/04-github-y-repositorios.md` and `docs/specs/gh/` (local files, not in git)
 5. The active spec and the status table in [`docs/specs/README.md`](docs/specs/README.md).
 
 ---

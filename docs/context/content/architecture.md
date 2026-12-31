@@ -1,6 +1,6 @@
 # Content — Architecture (the frontend's "API")
 
-There is no backend. The portfolio's data lives in versioned files under `content/`, and `src/content/` is the typed API over them: it reads the files at build time, validates them with zod and exposes small functions that server components call. Recipes for editing: [`workflow.md`](workflow.md). Product rules for projects: [`../knowledge-base/03-proyectos.md`](../knowledge-base/03-proyectos.md). Names: [`../knowledge-base/glosario.md`](../knowledge-base/glosario.md).
+There is no backend. The portfolio's data lives in versioned files under `content/`, and `src/content/` is the typed API over them: it reads the files at build time, validates them with zod and exposes small functions that server components call. Recipes for editing: [`workflow.md`](workflow.md). Product rules for projects: [`../knowledge-base/05-sitio-y-secciones.md`](../knowledge-base/05-sitio-y-secciones.md) §2. Names: [`../knowledge-base/glosario.md`](../knowledge-base/glosario.md).
 
 Decisions: D-01 (no backend), D-03 (JSON validated at build), D-04 (demo kinds), D-36 (project pages from data, no MDX), D-37 (career by company).
 

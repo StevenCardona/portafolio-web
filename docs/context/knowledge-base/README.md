@@ -2,7 +2,7 @@
 
 Fuente única de verdad del portafolio: qué es, para quién, qué proyectos muestra, cómo se agrupan, cómo se ve y se siente, qué assets se necesitan y cómo queda organizado GitHub. **No inventar datos de Steven, proyectos, cifras, clientes ni resultados fuera de estos documentos.** Si falta un dato: marcarlo `[por confirmar]` y preguntar.
 
-Estado: definición cerrada para la v1 (2026-12-22). Sin código todavía.
+Estado: definición cerrada para la v1 (2026-12-22). El sitio se construye por etapas ([`../../specs/README.md`](../../specs/README.md)).
 
 ---
 
@@ -27,8 +27,8 @@ Todo es **liviano** (presupuesto de rendimiento estricto), **bilingüe** (es/en,
 | --- | --- | --- |
 | 01 | [`01-vision-y-audiencia.md`](01-vision-y-audiencia.md) | Objetivo, a quién le habla, qué debe sentir el visitante, qué no es |
 | 02 | [`02-perfil-profesional.md`](02-perfil-profesional.md) | Quién es Steven, rol, datos de contacto, tono de su voz |
-| 03 | [`03-proyectos.md`](03-proyectos.md) | Inventario completo, grupos, orden, estado, tipo de demo de cada proyecto |
-| 04 | [`04-github-y-repositorios.md`](04-github-y-repositorios.md) | Cómo queda organizado GitHub: qué repo va dónde, nombres, README estándar, limpieza |
+| 03 | `03-proyectos.md` | Inventario interno de proyectos y repositorios. **Solo en el computador de Steven, fuera de git** (D-45). Lo público está en `content/projects/` |
+| 04 | `04-github-y-repositorios.md` | Cómo se organiza GitHub, con sus pendientes. **Solo en el computador de Steven, fuera de git** (D-45) |
 | 05 | [`05-sitio-y-secciones.md`](05-sitio-y-secciones.md) | Páginas, secciones, navegación, idiomas, textos y tono |
 | 06 | [`06-experiencia-inmersiva.md`](06-experiencia-inmersiva.md) | El storyboard: qué pasa en cada tramo del scroll, en escritorio y móvil |
 | 07 | [`07-assets-con-ia.md`](07-assets-con-ia.md) | Herramientas de IA gratuitas, prompts, qué genera Steven y qué se graba |

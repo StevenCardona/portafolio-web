@@ -4,7 +4,7 @@ What to build, in order. **One spec = one branch = one merge into `dev`.** Proce
 
 | Phase | Prefix | Where the work happens | Context |
 | --- | --- | --- | --- |
-| Repositories on GitHub | `GH` | **Other repositories** (each under its own `AGENTS.md`); this repo keeps the plan and the close-out | [`../context/knowledge-base/04-github-y-repositorios.md`](../context/knowledge-base/04-github-y-repositorios.md), [`../context/delivery/version-control.md`](../context/delivery/version-control.md) §6 |
+| Repositories on GitHub | `GH` | **Other repositories** (each under its own `AGENTS.md`); the plan and the close-out are local files, not in git (D-45) | [`../context/delivery/version-control.md`](../context/delivery/version-control.md) §6 |
 | Assets | `AS` | AI tools (Steven) + scripts and media in this repo | [`../context/knowledge-base/07-assets-con-ia.md`](../context/knowledge-base/07-assets-con-ia.md), [`../context/assets/pipeline.md`](../context/assets/pipeline.md) |
 | Site | `FE` | This repo | [`../context/frontend/architecture.md`](../context/frontend/architecture.md), [`../context/frontend/motion.md`](../context/frontend/motion.md), [`../design/DESIGN.md`](../design/DESIGN.md) |
 
@@ -46,12 +46,12 @@ Spec files are refined with the user and set to `Ready` right before they start 
 
 | ID | Title | Outcome (what works when done) | Status |
 | --- | --- | --- | --- |
-| GH-01 | [Tooling and GitHub audit](gh/GH-01-tooling-and-github-audit.md) | `gh`, gitleaks, ffmpeg installed; full inventory including private repos; P-7 resolved; current and target visibility of every repo (D-23) | Done |
-| GH-02 | [CarLedger to GitHub](gh/GH-02-carledger-to-github.md) | CarLedger's 132+ commits on GitHub, scanned, README current | In progress |
-| GH-03 | [Featured repositories polish](gh/GH-03-featured-repos-polish.md) | AskAI, PrepWise with standard README and pending work pushed; Unblock public repo created; the four client repos made private | In progress |
-| GH-04 | [Practice apps to GitHub](gh/GH-04-practice-apps-to-github.md) | Every own practice app on GitHub with README, scanned; `n8n-workflows` repo without credentials | Draft |
-| GH-05 | [Learning repositories and account cleanup](gh/GH-05-learning-repos-and-cleanup.md) | `learning-*` repos with index READMEs; course projects with "Origin"; 2023 work archived | Draft |
-| GH-06 | [GitHub profile](gh/GH-06-github-profile.md) | Profile README, pinned repos, bio and portfolio link | Draft |
+| GH-01 | Tooling and GitHub audit | Local file, not in git | Done |
+| GH-02 | CarLedger to GitHub | Local file, not in git | In progress |
+| GH-03 | Featured repositories polish | Local file, not in git | In progress |
+| GH-04 | Practice apps to GitHub | Local file, not in git | Draft |
+| GH-05 | Learning repositories and account cleanup | Local file, not in git | Draft |
+| GH-06 | GitHub profile | Local file, not in git | Draft |
 | AS-01 | [Hero sequence](as/AS-01-hero-sequence.md) | Night studio scene generated and cut into layers with free AI tools | In progress |
 | AS-02 | [Project media](as/AS-02-project-media.md) | Preview loops, posters, covers and screenshots of every featured project (real recordings), within budget | Draft |
 | FE-00 | [Design and storyboard](fe/FE-00-design-and-storyboard.md) | Tokens, fonts, project colours and interactive wireframes for desktop and mobile — approved | Done |

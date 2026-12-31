@@ -23,6 +23,11 @@ test-results/
 # Originals of the AI pictures
 assets-src/
 
+# Internal notes about Steven's other repositories: only on this computer
+docs/context/knowledge-base/03-proyectos.md
+docs/context/knowledge-base/04-github-y-repositorios.md
+docs/specs/gh/
+
 # PDF export of the wireframes: the HTML next to it is the source
 docs/design/wireframes/pdf/
 

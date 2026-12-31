@@ -8,7 +8,7 @@ Un concepto, un nombre. Los nombres de la columna "Código" son los únicos que 
 | --- | --- | --- |
 | Proyecto | `project` | Cualquier trabajo que aparece en el sitio (destacado, laboratorio) |
 | Destacado | `featured` | Proyecto que tiene capítulo en la galería y página propia |
-| Grupo | `group` | `product` · `client` · `lab` · `learning` ([`03-proyectos.md`](03-proyectos.md) §1) |
+| Grupo | `group` | `product` · `client` · `lab` · `learning` ([`../content/architecture.md`](../content/architecture.md) §3.2) |
 | Producto | `product` | Producto propio full stack |
 | Cliente | `client` | Sitio hecho para un cliente |
 | Práctica | `lab` | App de práctica propia o prueba técnica |
