@@ -56,7 +56,7 @@ Spec files are refined with the user and set to `Ready` right before they start 
 | AS-02 | [Project media](as/AS-02-project-media.md) | Preview loops, posters, covers and screenshots of every featured project (real recordings), within budget | Draft |
 | FE-00 | [Design and storyboard](fe/FE-00-design-and-storyboard.md) | Tokens, fonts, project colours and interactive wireframes for desktop and mobile — approved | Done |
 | FE-01 | [Foundation](fe/FE-01-foundation.md) | Next.js site with the approved look, side bar, es/en, 404, checks and CI | Done |
-| FE-02 | [Content](fe/FE-02-content.md) | Everything the site says in data files, in both languages; a mistake stops the build | In progress |
+| FE-02 | [Content](fe/FE-02-content.md) | Everything the site says in data files, in both languages; a mistake stops the build | Done |
 | FE-03 | [Hero](fe/FE-03-hero.md) | The camera enters the night studio, on desktop, phone and reduced motion, within budget | Draft |
 | FE-04 | [Project gallery](fe/FE-04-project-gallery.md) | The ten featured projects pass horizontally, each with its colour | Draft |
 | FE-05 | [Project page](fe/FE-05-project-page.md) | Ten pages with their studio, how they are built and a side index | Draft |

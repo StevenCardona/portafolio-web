@@ -1,0 +1,371 @@
+{
+  "name": "Hire Route",
+  "group": "lab",
+  "order": 7,
+  "featured": true,
+  "status": "in-progress",
+  "tagline": {
+    "es": "Una hoja de vida para cada oferta.",
+    "en": "A CV for each job offer."
+  },
+  "page": {
+    "problem": {
+      "es": "Muchas personas envían la misma hoja de vida a todas las ofertas y no saben por qué no las llaman.",
+      "en": "Many people send the same CV to every offer and do not know why nobody calls them."
+    },
+    "solution": {
+      "es": "Subes tu hoja de vida y la oferta. La IA te dice qué tan bien encajan, qué falta y cómo prepararte para la entrevista.",
+      "en": "You upload your CV and the offer. The AI tells you how well they fit, what is missing and how to prepare for the interview."
+    },
+    "audience": {
+      "es": "Personas que buscan empleo",
+      "en": "People looking for a job"
+    },
+    "features": [
+      {
+        "es": "Compara la hoja de vida con la oferta",
+        "en": "Compares the CV with the offer"
+      },
+      {
+        "es": "Señala fortalezas, vacíos y riesgos",
+        "en": "Points out strengths, gaps and risks"
+      },
+      {
+        "es": "Genera pruebas técnicas y entrevistas de práctica",
+        "en": "Generates technical tests and practice interviews"
+      },
+      {
+        "es": "Guarda cada versión de la hoja de vida",
+        "en": "Keeps each version of the CV"
+      }
+    ],
+    "goal": {
+      "es": "Que cada postulación salga mejor preparada que la anterior.",
+      "en": "For each application to go out better prepared than the last."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "Cuentas",
+          "en": "Accounts"
+        },
+        "detail": "Clerk"
+      },
+      {
+        "name": {
+          "es": "Datos y archivos",
+          "en": "Data and files"
+        },
+        "detail": "Supabase"
+      },
+      {
+        "name": {
+          "es": "Análisis con IA",
+          "en": "AI analysis"
+        },
+        "detail": {
+          "es": "OpenAI o Gemini",
+          "en": "OpenAI or Gemini"
+        }
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Subes tu hoja de vida",
+          "en": "You upload your CV"
+        },
+        "text": {
+          "es": "En PDF, junto con la oferta que te interesa.",
+          "en": "As a PDF, together with the offer you are interested in."
+        }
+      },
+      {
+        "title": {
+          "es": "La IA las compara",
+          "en": "The AI compares them"
+        },
+        "text": {
+          "es": "Qué tan bien encajan, tus fortalezas, lo que falta y los riesgos.",
+          "en": "How well they fit, your strengths, what is missing and the risks."
+        }
+      },
+      {
+        "title": {
+          "es": "Practicas",
+          "en": "You practice"
+        },
+        "text": {
+          "es": "Pruebas técnicas y preguntas de entrevista hechas para esa oferta.",
+          "en": "Technical tests and interview questions made for that offer."
+        }
+      },
+      {
+        "title": {
+          "es": "Guardas el proceso",
+          "en": "You keep the process"
+        },
+        "text": {
+          "es": "Cada versión de tu hoja de vida queda con su análisis.",
+          "en": "Each version of your CV is stored with its analysis."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Página pública y tablero personal.",
+          "en": "Public page and personal dashboard."
+        }
+      },
+      {
+        "name": {
+          "es": "Acciones del servidor",
+          "en": "Server actions"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Leen el PDF, guardan la postulación y piden el análisis.",
+          "en": "They read the PDF, save the application and request the analysis."
+        }
+      },
+      {
+        "name": {
+          "es": "Cuentas",
+          "en": "Accounts"
+        },
+        "technology": "Clerk",
+        "text": {
+          "es": "Registro, inicio de sesión y rutas privadas.",
+          "en": "Sign-up, sign-in and private routes."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos y archivos",
+          "en": "Data and files"
+        },
+        "technology": "Supabase",
+        "text": {
+          "es": "Postulaciones, evaluaciones y las hojas de vida en PDF.",
+          "en": "Applications, assessments and the CVs in PDF."
+        }
+      },
+      {
+        "name": {
+          "es": "Análisis con IA",
+          "en": "AI analysis"
+        },
+        "technology": {
+          "es": "OpenAI o Gemini",
+          "en": "OpenAI or Gemini"
+        },
+        "text": {
+          "es": "El proveedor se elige en un solo lugar.",
+          "en": "The provider is chosen in a single place."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Next.js, React y TypeScript",
+          "en": "Next.js, React and TypeScript"
+        },
+        "use": {
+          "es": "La aplicación completa",
+          "en": "The whole application"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes",
+          "en": "Styles and components"
+        }
+      },
+      {
+        "names": "Framer Motion",
+        "use": {
+          "es": "Animaciones",
+          "en": "Animations"
+        }
+      },
+      {
+        "names": {
+          "es": "React Hook Form y Zod",
+          "en": "React Hook Form and Zod"
+        },
+        "use": {
+          "es": "Formularios y validación",
+          "en": "Forms and validation"
+        }
+      },
+      {
+        "names": "TanStack Query",
+        "use": {
+          "es": "Datos en el navegador",
+          "en": "Data in the browser"
+        }
+      },
+      {
+        "names": "i18n",
+        "use": {
+          "es": "Textos traducibles",
+          "en": "Translatable texts"
+        }
+      },
+      {
+        "names": "Clerk",
+        "use": {
+          "es": "Cuentas",
+          "en": "Accounts"
+        }
+      },
+      {
+        "names": {
+          "es": "Supabase y PostgreSQL",
+          "en": "Supabase and PostgreSQL"
+        },
+        "use": {
+          "es": "Datos y archivos",
+          "en": "Data and files"
+        }
+      }
+    ],
+    "ai": [
+      {
+        "title": {
+          "es": "Compara",
+          "en": "It compares"
+        },
+        "text": {
+          "es": "Lee la hoja de vida y la oferta, y devuelve un análisis con estructura fija.",
+          "en": "It reads the CV and the offer, and returns an analysis with a fixed structure."
+        }
+      },
+      {
+        "title": {
+          "es": "Evalúa",
+          "en": "It assesses"
+        },
+        "text": {
+          "es": "Crea pruebas técnicas y revisa las respuestas.",
+          "en": "It creates technical tests and reviews the answers."
+        }
+      },
+      {
+        "title": {
+          "es": "Se puede cambiar",
+          "en": "It can be swapped"
+        },
+        "text": {
+          "es": "OpenAI y Gemini cumplen el mismo contrato, así que cambiar de uno a otro no toca las pantallas.",
+          "en": "OpenAI and Gemini follow the same contract, so switching from one to the other does not touch the screens."
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Datos validados",
+          "en": "Validated data"
+        },
+        "text": {
+          "es": "Formularios y respuestas de la IA pasan por un esquema antes de guardarse.",
+          "en": "Forms and AI answers go through a schema before they are saved."
+        }
+      },
+      {
+        "title": {
+          "es": "Rutas privadas",
+          "en": "Private routes"
+        },
+        "text": {
+          "es": "El tablero solo abre con sesión iniciada.",
+          "en": "The dashboard only opens with a signed-in session."
+        }
+      },
+      {
+        "title": {
+          "es": "Errores claros",
+          "en": "Clear errors"
+        },
+        "text": {
+          "es": "La persona recibe un mensaje útil y los detalles técnicos se quedan en el servidor.",
+          "en": "The person gets a useful message and the technical details stay on the server."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "clerk",
+    "supabase",
+    "openai",
+    "gemini",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-hook-form",
+    "zod",
+    "i18n",
+    "framer-motion",
+    "postgresql"
+  ],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://hire-route-app.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Hire Route",
+        "en": "Front page of Hire Route"
+      }
+    },
+    "screenshots": [
+      {
+        "file": "tools.webp",
+        "caption": {
+          "es": "Seis herramientas para una misma búsqueda de empleo.",
+          "en": "Six tools for one job search."
+        },
+        "device": "laptop"
+      },
+      {
+        "file": "practice.webp",
+        "caption": {
+          "es": "Del análisis de la hoja de vida a la práctica de la entrevista.",
+          "en": "From the analysis of the CV to interview practice."
+        },
+        "device": "laptop"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#14285e",
+    "accent": "#a3c4ff"
+  }
+}

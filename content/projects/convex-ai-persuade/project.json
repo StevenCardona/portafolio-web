@@ -1,0 +1,27 @@
+{
+  "name": "Convex AI Persuade",
+  "group": "lab",
+  "order": 17,
+  "featured": false,
+  "summary": {
+    "es": "Convierte un formulario en una investigación escrita con IA.",
+    "en": "Turns a form into research written with AI."
+  },
+  "stack": [
+    "react",
+    "typescript",
+    "vite",
+    "supabase",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-router",
+    "react-hook-form",
+    "zod",
+    "recharts"
+  ],
+  "repo": "https://github.com/StevenCardona/convex-ai-persuade",
+  "media": {
+    "cover": null
+  }
+}

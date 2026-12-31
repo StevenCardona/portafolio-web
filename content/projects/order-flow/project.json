@@ -1,0 +1,356 @@
+{
+  "name": "Order Flow",
+  "group": "lab",
+  "order": 6,
+  "featured": true,
+  "status": "in-progress",
+  "tagline": {
+    "es": "Los pedidos de un negocio, bajo control.",
+    "en": "A business's orders, under control."
+  },
+  "page": {
+    "problem": {
+      "es": "Cuando los pedidos se llevan a mano se duplican, los totales no cuadran y nadie sabe en qué va cada uno.",
+      "en": "When orders are kept by hand they get duplicated, totals do not add up and nobody knows where each one stands."
+    },
+    "solution": {
+      "es": "Una plataforma que registra cada pedido una sola vez, calcula los totales y muestra cómo van las ventas.",
+      "en": "A platform that records each order once, works out the totals and shows how sales are going."
+    },
+    "audience": {
+      "es": "Negocios pequeños y medianos con equipo de ventas",
+      "en": "Small and medium businesses with a sales team"
+    },
+    "features": [
+      {
+        "es": "Crea pedidos y sigue su estado hasta la entrega",
+        "en": "Creates orders and follows their status until delivery"
+      },
+      {
+        "es": "Administra clientes, catálogo y precios",
+        "en": "Manages customers, catalog and prices"
+      },
+      {
+        "es": "Separa lo que puede hacer un vendedor y un administrador",
+        "en": "Separates what a salesperson and an administrator can do"
+      },
+      {
+        "es": "Muestra ventas por periodo, categoría y ciudad",
+        "en": "Shows sales by period, category and city"
+      }
+    ],
+    "goal": {
+      "es": "Una sola operación que todo el equipo ve igual.",
+      "en": "A single operation that the whole team sees the same way."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Panel web",
+          "en": "Web panel"
+        },
+        "detail": "React"
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": {
+          "es": "PostgreSQL y Redis",
+          "en": "PostgreSQL and Redis"
+        }
+      },
+      {
+        "name": {
+          "es": "Tiempo real",
+          "en": "Real time"
+        },
+        "detail": "Socket.IO"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "El vendedor crea el pedido",
+          "en": "The salesperson creates the order"
+        },
+        "text": {
+          "es": "Elige cliente, productos y método de envío.",
+          "en": "They choose customer, products and shipping method."
+        }
+      },
+      {
+        "title": {
+          "es": "El sistema calcula",
+          "en": "The system calculates"
+        },
+        "text": {
+          "es": "Comprueba existencias, suma impuestos y fija el precio de ese momento.",
+          "en": "It checks stock, adds taxes and locks the price of that moment."
+        }
+      },
+      {
+        "title": {
+          "es": "El pedido avanza",
+          "en": "The order moves forward"
+        },
+        "text": {
+          "es": "Cada estado solo permite el paso que sigue. Se cancela solo si no ha salido.",
+          "en": "Each status only allows the next step. It can be cancelled only if it has not shipped."
+        }
+      },
+      {
+        "title": {
+          "es": "El administrador mide",
+          "en": "The administrator measures"
+        },
+        "text": {
+          "es": "Ventas en el tiempo, por categoría, por ciudad y productos más vendidos.",
+          "en": "Sales over time, by category, by city and best-selling products."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Panel web",
+          "en": "Web panel"
+        },
+        "technology": "React",
+        "text": {
+          "es": "Pedidos, clientes, catálogo, usuarios y tablero de ventas.",
+          "en": "Orders, customers, catalog, users and sales dashboard."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        },
+        "text": {
+          "es": "Recibe la petición, comprueba el rol y ejecuta el caso de uso.",
+          "en": "Receives the request, checks the role and runs the use case."
+        }
+      },
+      {
+        "name": {
+          "es": "Reglas del negocio",
+          "en": "Business rules"
+        },
+        "technology": "TypeScript",
+        "text": {
+          "es": "Totales, existencias y cambios de estado, separados de la base de datos.",
+          "en": "Totals, stock and status changes, separate from the database."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": "PostgreSQL",
+        "text": {
+          "es": "Pedidos, clientes y catálogo.",
+          "en": "Orders, customers and catalog."
+        }
+      },
+      {
+        "name": {
+          "es": "Memoria rápida y avisos",
+          "en": "Fast memory and alerts"
+        },
+        "technology": {
+          "es": "Redis y Socket.IO",
+          "en": "Redis and Socket.IO"
+        },
+        "text": {
+          "es": "Guarda las consultas repetidas y emite un aviso cuando un pedido cambia.",
+          "en": "Keeps repeated queries and sends an alert when an order changes."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "React, TypeScript y Vite",
+          "en": "React, TypeScript and Vite"
+        },
+        "use": {
+          "es": "El panel web",
+          "en": "The web panel"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes",
+          "en": "Styles and components"
+        }
+      },
+      {
+        "names": {
+          "es": "TanStack Query y Zustand",
+          "en": "TanStack Query and Zustand"
+        },
+        "use": {
+          "es": "Datos de la API y estado de la sesión",
+          "en": "Data from the API and session state"
+        }
+      },
+      {
+        "names": "React Router",
+        "use": {
+          "es": "Navegación entre secciones",
+          "en": "Navigation between sections"
+        }
+      },
+      {
+        "names": {
+          "es": "React Hook Form y Zod",
+          "en": "React Hook Form and Zod"
+        },
+        "use": {
+          "es": "Formularios y validación",
+          "en": "Forms and validation"
+        }
+      },
+      {
+        "names": "Recharts",
+        "use": {
+          "es": "Las gráficas del tablero",
+          "en": "The charts of the dashboard"
+        }
+      },
+      {
+        "names": {
+          "es": "Prisma y PostgreSQL",
+          "en": "Prisma and PostgreSQL"
+        },
+        "use": {
+          "es": "Datos y migraciones",
+          "en": "Data and migrations"
+        }
+      },
+      {
+        "names": "Redis",
+        "use": {
+          "es": "Acelerar los productos más consultados",
+          "en": "Speeding up the most viewed products"
+        }
+      },
+      {
+        "names": "JWT",
+        "use": {
+          "es": "Sesión y permisos por rol",
+          "en": "Session and permissions by role"
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Pruebas automáticas",
+          "en": "Automated tests"
+        },
+        "text": {
+          "es": "47 archivos de prueba con Jest en la API.",
+          "en": "47 test files with Jest in the API."
+        }
+      },
+      {
+        "title": {
+          "es": "Sin pedidos repetidos",
+          "en": "No repeated orders"
+        },
+        "text": {
+          "es": "Si la misma petición llega dos veces, se guarda un solo pedido.",
+          "en": "If the same request arrives twice, only one order is saved."
+        }
+      },
+      {
+        "title": {
+          "es": "Dos roles",
+          "en": "Two roles"
+        },
+        "text": {
+          "es": "El vendedor gestiona pedidos y clientes. Solo el administrador cambia catálogo y usuarios.",
+          "en": "The salesperson manages orders and customers. Only the administrator changes catalog and users."
+        }
+      },
+      {
+        "title": {
+          "es": "Puerta protegida",
+          "en": "Protected door"
+        },
+        "text": {
+          "es": "Contraseñas cifradas y límite de intentos.",
+          "en": "Encrypted passwords and a limit of attempts."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "react",
+    "typescript",
+    "express",
+    "postgresql",
+    "prisma",
+    "redis",
+    "socket-io",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-hook-form",
+    "zod",
+    "zustand",
+    "react-router",
+    "vite",
+    "recharts",
+    "jwt",
+    "jest"
+  ],
+  "repo": "https://github.com/StevenCardona/order-flow-app",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Resumen de ventas y estado de pedidos en Order Flow",
+        "en": "Sales summary and order status in Order Flow"
+      }
+    },
+    "screenshots": [
+      {
+        "file": "catalog.webp",
+        "caption": {
+          "es": "El catálogo, con precios que solo cambia un administrador.",
+          "en": "The catalog, with prices that only an administrator can change."
+        },
+        "device": "laptop"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#0f3237",
+    "accent": "#8fdfe6"
+  }
+}

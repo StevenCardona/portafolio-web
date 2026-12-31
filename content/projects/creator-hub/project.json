@@ -1,0 +1,40 @@
+{
+  "name": "Creator Hub",
+  "group": "lab",
+  "order": 14,
+  "featured": false,
+  "summary": {
+    "es": "Un espacio para que creadores generen y planeen su contenido con IA.",
+    "en": "A space for creators to generate and plan their content with AI."
+  },
+  "stack": [
+    "react",
+    "typescript",
+    "vite",
+    "supabase",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-router",
+    "react-hook-form",
+    "zod",
+    "tiptap",
+    "framer-motion",
+    "recharts",
+    "vitest"
+  ],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://creator-hub-alpha.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Creator Hub",
+        "en": "Front page of Creator Hub"
+      }
+    }
+  }
+}

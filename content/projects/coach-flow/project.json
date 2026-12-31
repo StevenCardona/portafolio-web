@@ -1,0 +1,32 @@
+{
+  "name": "Coach Flow",
+  "group": "lab",
+  "order": 11,
+  "featured": false,
+  "summary": {
+    "es": "Entrenadores que gestionan alumnos, planes, rutinas y nutrición desde un solo panel.",
+    "en": "Coaches who manage clients, plans, workouts and nutrition from a single panel."
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "express",
+    "postgresql",
+    "sequelize",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-hook-form",
+    "zod",
+    "jwt"
+  ],
+  "repo": "https://github.com/StevenCardona/coach-flow-app",
+  "demo": {
+    "kind": "live",
+    "url": "https://coach-flow-app-sigma.vercel.app"
+  },
+  "media": {
+    "cover": null
+  }
+}

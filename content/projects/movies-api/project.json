@@ -1,0 +1,18 @@
+{
+  "name": {
+    "es": "API de películas",
+    "en": "Movies API"
+  },
+  "group": "learning",
+  "order": 31,
+  "featured": false,
+  "summary": {
+    "es": "API con usuarios, películas y lista de pendientes por ver.",
+    "en": "An API with users, movies and a list of what to watch next."
+  },
+  "stack": ["express", "javascript", "postgresql", "prisma", "jwt", "zod"],
+  "repo": "https://github.com/StevenCardona/endpoints-express-postgress-course-1",
+  "media": {
+    "cover": null
+  }
+}

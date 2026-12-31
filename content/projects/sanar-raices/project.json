@@ -1,0 +1,25 @@
+{
+  "name": "Sanar Raíces",
+  "group": "client",
+  "order": 16,
+  "featured": false,
+  "summary": {
+    "es": "Página de inscripción a un evento de constelaciones familiares.",
+    "en": "Sign-up page for a family constellations event."
+  },
+  "stack": ["react", "typescript", "vite", "tailwind", "shadcn-ui", "framer-motion", "resend"],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://evento-constelacionesv1.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Sanar Raíces",
+        "en": "Front page of Sanar Raíces"
+      }
+    }
+  }
+}

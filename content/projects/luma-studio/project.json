@@ -1,0 +1,28 @@
+{
+  "name": "Luma Studio",
+  "group": "learning",
+  "order": 25,
+  "featured": false,
+  "summary": {
+    "es": "Estudio para crear imágenes con IA y guardarlas.",
+    "en": "A studio to create images with AI and save them."
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "openai",
+    "vercel-ai-sdk",
+    "clerk",
+    "neon",
+    "drizzle",
+    "sentry",
+    "framer-motion",
+    "tailwind",
+    "shadcn-ui"
+  ],
+  "repo": "https://github.com/StevenCardona/luma-studio-app",
+  "media": {
+    "cover": null
+  }
+}

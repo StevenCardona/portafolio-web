@@ -1,13 +1,13 @@
 # Content — Workflow (how to maintain the portfolio)
 
-Recipes for changing what the portfolio shows **without touching components**. Shapes and rules: [`architecture.md`](architecture.md). After any change: `npm run build` (it validates everything) and look at the page with `npm run dev`. The files exist from FE-02.
+Recipes for changing what the portfolio shows **without touching components**. Shapes and rules: [`architecture.md`](architecture.md). After any change: `npm run build` (it validates everything) and look at the page with `npm run dev`. Every text needs its Spanish and its English version.
 
 ---
 
 ## Change a link, a text or the technologies of a project
 
 1. Open `content/projects/<slug>/project.json`.
-2. Edit the field (`links.repo`, `tagline.es`, `stack`…).
+2. Edit the field (`repo`, `tagline.es`, `stack`…).
 3. `npm run build`. If something is wrong, the error names the file and the field.
 
 ## Give a project its demo
@@ -18,21 +18,23 @@ Recipes for changing what the portfolio shows **without touching components**. S
 "demo": { "kind": "live", "url": "https://prepwise.example.com" }   // Ver demo
 ```
 
+Without the field, the site uses the website written in the GitHub repository, if there is one.
+
 ## Add a project
 
 1. Copy the folder of a similar project in `content/projects/` and rename it: the folder name is its address.
-2. Choose its `group`: `product`, `client`, `lab` or `learning`. Client projects always have `links.repo: null`.
-3. Put its capture in `public/media/projects/<slug>/` ([`../assets/pipeline.md`](../assets/pipeline.md) §4). Without a capture, the card shows its name.
-4. To make it featured, add `"featured": true`, a free `order`, its colours, and the `page` and `details` fields. That creates its chapter and its page.
+2. Choose its `group`: `product`, `client`, `lab` or `learning`. Client projects always have `"repo": null`.
+3. Put its capture in `public/media/projects/<slug>/` ([`../assets/pipeline.md`](../assets/pipeline.md) §4). Without a capture, write `"cover": null` and the card shows its name.
+4. To make it featured, add `"featured": true`, its `status`, `tagline`, colours (`theme`), and the `page` and `details` fields in place of `summary`. That creates its chapter and its page.
 5. `npm run build`.
 
 ## Reorder the projects
 
-Change `order`. It must be unique among featured projects.
+Change `order`. It must be unique among all projects.
 
 ## Add a technology
 
-Add it to `content/stack.json` with a unique `id` and a `category`, and use its `id` in the projects' `stack`. The filter counts it by itself.
+Add it to `content/stack.json` with a unique `id` and an `area`, and use its `id` in the projects' `stack`. The filter counts it by itself.
 
 ## Add a CV or a certificate
 
@@ -41,7 +43,7 @@ Add it to `content/stack.json` with a unique `id` and a `category`, and use its 
 
 ## Add a role or a study
 
-Add an entry to `content/timeline.json`, newest first. Two roles in a row at the same company are drawn as one company.
+In `content/timeline.json`, add the role to the `roles` of its company, newest first, or a new company to `career`. Studies go in `education`.
 
 ## Change contact links
 

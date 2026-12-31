@@ -1,0 +1,25 @@
+{
+  "name": "Azura",
+  "group": "lab",
+  "order": 13,
+  "featured": false,
+  "summary": {
+    "es": "Página de un proyecto inmobiliario frente al mar, contada con el scroll.",
+    "en": "The page of a seafront real estate project, told through scrolling."
+  },
+  "stack": ["nextjs", "react", "typescript", "gsap", "recharts", "tailwind"],
+  "repo": "https://github.com/StevenCardona/azura-landing-ai-1",
+  "demo": {
+    "kind": "live",
+    "url": "https://azura-landing-seven.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de la página Azura",
+        "en": "Front page of the Azura site"
+      }
+    }
+  }
+}

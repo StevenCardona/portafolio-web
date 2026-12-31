@@ -1,0 +1,186 @@
+{
+  "stops": [
+    {
+      "id": "about",
+      "title": {
+        "es": "Quién soy",
+        "en": "Who I am"
+      },
+      "subtitle": {
+        "es": "Ingeniero de Software Full-Stack con más de 4 años creando portales empresariales.",
+        "en": "Full-Stack Software Engineer with over 4 years building enterprise portals."
+      },
+      "points": [
+        {
+          "label": {
+            "es": "Especialidad",
+            "en": "Specialty"
+          },
+          "text": {
+            "es": "React y .NET Core (C#). También trabajo con Angular y Node.js.",
+            "en": "React and .NET Core (C#). I also work with Angular and Node.js."
+          }
+        },
+        {
+          "label": {
+            "es": "Qué hago",
+            "en": "What I do"
+          },
+          "text": {
+            "es": "llevo cada proyecto del requerimiento a producción.",
+            "en": "I take each project from requirements to production."
+          }
+        },
+        {
+          "label": {
+            "es": "De dónde vengo",
+            "en": "Where I come from"
+          },
+          "text": {
+            "es": "soporte de TI, pruebas y customer success. Entiendo al usuario y al negocio.",
+            "en": "IT support, testing and customer success. I understand both the user and the business."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": {
+        "es": "Cómo uso la IA",
+        "en": "How I use AI"
+      },
+      "subtitle": {
+        "es": "Para entregar más rápido sin perder calidad.",
+        "en": "To deliver faster without losing quality."
+      },
+      "points": [
+        {
+          "label": {
+            "es": "En mi trabajo",
+            "en": "In my work"
+          },
+          "text": {
+            "es": "planear, programar, revisar y diseñar mockups web y móviles.",
+            "en": "planning, coding, reviewing and designing web and mobile mockups."
+          }
+        },
+        {
+          "label": {
+            "es": "En los productos",
+            "en": "In the products"
+          },
+          "text": {
+            "es": "responder sobre documentos en AskAI, leer imágenes en CarLedger y calificar respuestas en PrepWise.",
+            "en": "answering from documents in AskAI, reading images in CarLedger and grading answers in PrepWise."
+          }
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": {
+        "es": "Con clientes y equipos",
+        "en": "With clients and teams"
+      },
+      "subtitle": {
+        "es": "Convierto necesidades del negocio en funcionalidades bien acotadas.",
+        "en": "I turn business needs into well-scoped features."
+      },
+      "points": [
+        {
+          "label": {
+            "es": "Clientes",
+            "en": "Clients"
+          },
+          "text": {
+            "es": "levanto requerimientos y valido ideas temprano.",
+            "en": "I gather requirements and validate ideas early."
+          }
+        },
+        {
+          "label": {
+            "es": "Equipo",
+            "en": "Team"
+          },
+          "text": {
+            "es": "trabajo con Product Owner, soporte, implementación y UI/UX.",
+            "en": "I work with Product Owners, support, implementation and UI/UX."
+          }
+        },
+        {
+          "label": {
+            "es": "Liderazgo",
+            "en": "Leadership"
+          },
+          "text": {
+            "es": "dirigí la operación y el acompañamiento de estudiantes en un programa de mentoría.",
+            "en": "I ran the operations and student support of a mentoring program."
+          }
+        },
+        {
+          "label": {
+            "es": "Documentación",
+            "en": "Documentation"
+          },
+          "text": {
+            "es": "técnica, notas de versión y manuales.",
+            "en": "technical docs, release notes and manuals."
+          }
+        }
+      ]
+    }
+  ],
+  "aiTools": [
+    {
+      "name": "Claude Code",
+      "logo": "claudecode",
+      "use": {
+        "es": "Planear, construir y probar",
+        "en": "Planning, building and testing"
+      }
+    },
+    {
+      "name": "Cursor",
+      "logo": "cursor",
+      "use": {
+        "es": "Programar en el día a día",
+        "en": "Everyday coding"
+      }
+    },
+    {
+      "name": "Codex",
+      "logo": "codex",
+      "use": {
+        "es": "Revisar y pedir otra opinión",
+        "en": "Reviewing and getting a second opinion"
+      }
+    },
+    {
+      "name": "Gemini",
+      "logo": "gemini",
+      "use": {
+        "es": "Investigar y comparar",
+        "en": "Researching and comparing"
+      }
+    },
+    {
+      "name": "Antigravity",
+      "logo": "antigravity",
+      "use": {
+        "es": "Prototipos y pantallas",
+        "en": "Prototypes and screens"
+      }
+    },
+    {
+      "name": {
+        "es": "Modelos locales",
+        "en": "Local models"
+      },
+      "logo": null,
+      "use": {
+        "es": "Datos que no deben salir",
+        "en": "Data that must not leave"
+      }
+    }
+  ]
+}

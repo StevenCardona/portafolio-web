@@ -1,0 +1,59 @@
+{
+  "cvs": [
+    {
+      "language": "es",
+      "file": "cv/steven-cardona-es.pdf"
+    },
+    {
+      "language": "en",
+      "file": "cv/steven-cardona-en.pdf"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "React",
+      "issuer": "HackerRank",
+      "date": "2022-03",
+      "file": null
+    },
+    {
+      "title": "JavaScript",
+      "issuer": "HackerRank",
+      "date": "2022-03",
+      "file": null
+    },
+    {
+      "title": "SQL",
+      "issuer": "HackerRank",
+      "date": "2022-03",
+      "file": null
+    },
+    {
+      "title": {
+        "es": "Fundamentos de la seguridad informática",
+        "en": "Computer security fundamentals"
+      },
+      "issuer": "LinkedIn",
+      "date": "2020-11",
+      "file": null
+    },
+    {
+      "title": {
+        "es": "Redes y seguridad",
+        "en": "Networks and security"
+      },
+      "issuer": "SENA",
+      "date": "2020-09",
+      "file": null
+    },
+    {
+      "title": {
+        "es": "Controles y seguridad informática",
+        "en": "IT controls and security"
+      },
+      "issuer": "SENA",
+      "date": "2020-09",
+      "file": null
+    }
+  ]
+}

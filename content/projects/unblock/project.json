@@ -1,0 +1,369 @@
+{
+  "name": "Unblock",
+  "group": "product",
+  "order": 10,
+  "featured": true,
+  "status": "in-progress",
+  "tagline": {
+    "es": "El inglés que de verdad usas en el trabajo.",
+    "en": "The English you really use at work."
+  },
+  "page": {
+    "problem": {
+      "es": "Muchos profesionales de tecnología leen inglés, pero se bloquean en una reunión, un correo o una entrevista.",
+      "en": "Many tech professionals can read English, but freeze in a meeting, an email or an interview."
+    },
+    "solution": {
+      "es": "Unblock mide cada habilidad por separado y arma un camino con situaciones reales: reuniones, mensajes, revisiones de código y clientes.",
+      "en": "Unblock measures each skill separately and builds a path with real situations: meetings, messages, code reviews and clients."
+    },
+    "audience": {
+      "es": "Profesionales de tecnología que hablan español",
+      "en": "Spanish-speaking tech professionals"
+    },
+    "features": [
+      {
+        "es": "Mide escucha, habla, lectura y escritura",
+        "en": "Measures listening, speaking, reading and writing"
+      },
+      {
+        "es": "Crea ejercicios con IA según tu nivel y tu rol",
+        "en": "Creates AI exercises for your level and your role"
+      },
+      {
+        "es": "Convierte cada error en un repaso",
+        "en": "Turns each mistake into a review"
+      },
+      {
+        "es": "Mantiene el ritmo con rachas, misiones y recordatorios",
+        "en": "Keeps the pace with streaks, missions and reminders"
+      }
+    ],
+    "goal": {
+      "es": "Quitar el inglés como freno para crecer profesionalmente.",
+      "en": "To stop English from holding back a career."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "detail": {
+          "es": "Next.js, en diseño",
+          "en": "Next.js, in design"
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "PostgreSQL"
+      },
+      {
+        "name": {
+          "es": "Ejercicios con IA",
+          "en": "AI exercises"
+        },
+        "detail": {
+          "es": "Gemini y Groq",
+          "en": "Gemini and Groq"
+        }
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Mide tu nivel",
+          "en": "It measures your level"
+        },
+        "text": {
+          "es": "Escucha, habla, lectura y escritura, cada una por separado.",
+          "en": "Listening, speaking, reading and writing, each one separately."
+        }
+      },
+      {
+        "title": {
+          "es": "Arma tu camino",
+          "en": "It builds your path"
+        },
+        "text": {
+          "es": "Mundos con situaciones reales del trabajo en tecnología.",
+          "en": "Worlds with real situations from work in tech."
+        }
+      },
+      {
+        "title": {
+          "es": "Practicas a diario",
+          "en": "You practice every day"
+        },
+        "text": {
+          "es": "Ejercicios cortos según tu nivel y tu rol.",
+          "en": "Short exercises for your level and your role."
+        }
+      },
+      {
+        "title": {
+          "es": "Repasas lo que fallas",
+          "en": "You review what you miss"
+        },
+        "text": {
+          "es": "Cada error vuelve como un repaso hasta dominarlo.",
+          "en": "Each mistake comes back as a review until you master it."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "technology": {
+          "es": "Next.js, en diseño",
+          "en": "Next.js, in design"
+        },
+        "text": {
+          "es": "Instalable en el celular, con las pantallas ya diseñadas.",
+          "en": "Installable on the phone, with its screens already designed."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        },
+        "text": {
+          "es": "Decide niveles, puntajes y avances. Las pantallas solo los muestran.",
+          "en": "Decides levels, scores and progress. The screens only show them."
+        }
+      },
+      {
+        "name": {
+          "es": "Tareas en segundo plano",
+          "en": "Background tasks"
+        },
+        "technology": "Node",
+        "text": {
+          "es": "Lo que toma tiempo se procesa aparte, sin hacer esperar.",
+          "en": "What takes time is processed separately, without making anyone wait."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": {
+          "es": "PostgreSQL en Neon",
+          "en": "PostgreSQL on Neon"
+        },
+        "text": {
+          "es": "Con pgvector, para buscar por significado.",
+          "en": "With pgvector, to search by meaning."
+        }
+      },
+      {
+        "name": {
+          "es": "Puerta de IA",
+          "en": "AI gateway"
+        },
+        "technology": {
+          "es": "Gemini y Groq",
+          "en": "Gemini and Groq"
+        },
+        "text": {
+          "es": "Un único punto para todas las llamadas a modelos.",
+          "en": "A single point for every call to a model."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": "TypeScript",
+        "use": {
+          "es": "Un solo lenguaje en todo el proyecto",
+          "en": "One language across the project"
+        }
+      },
+      {
+        "names": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        },
+        "use": {
+          "es": "La API",
+          "en": "The API"
+        }
+      },
+      {
+        "names": "Zod",
+        "use": {
+          "es": "El contrato que comparten la API y las pantallas",
+          "en": "The contract shared by the API and the screens"
+        }
+      },
+      {
+        "names": {
+          "es": "Drizzle, PostgreSQL y Neon",
+          "en": "Drizzle, PostgreSQL and Neon"
+        },
+        "use": {
+          "es": "Datos y migraciones",
+          "en": "Data and migrations"
+        }
+      },
+      {
+        "names": "pgvector",
+        "use": {
+          "es": "Búsqueda por significado",
+          "en": "Search by meaning"
+        }
+      },
+      {
+        "names": "Scalar",
+        "use": {
+          "es": "Documentación de la API",
+          "en": "API documentation"
+        }
+      },
+      {
+        "names": "Turborepo",
+        "use": {
+          "es": "API y paquetes en un mismo repositorio",
+          "en": "API and packages in one repository"
+        }
+      }
+    ],
+    "ai": [
+      {
+        "title": {
+          "es": "Crea ejercicios",
+          "en": "It creates exercises"
+        },
+        "text": {
+          "es": "A la medida del nivel y del rol de cada persona.",
+          "en": "Tailored to each person's level and role."
+        }
+      },
+      {
+        "title": {
+          "es": "Evalúa respuestas abiertas",
+          "en": "It assesses open answers"
+        },
+        "text": {
+          "es": "Lo que tiene una única respuesta se califica sin IA.",
+          "en": "What has a single right answer is graded without AI."
+        }
+      },
+      {
+        "title": {
+          "es": "Se mide",
+          "en": "It is measured"
+        },
+        "text": {
+          "es": "Cada llamada registra modelo, tiempo y costo estimado.",
+          "en": "Each call records model, time and estimated cost."
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Pruebas automáticas",
+          "en": "Automated tests"
+        },
+        "text": {
+          "es": "Vitest en la API, los contratos y los datos.",
+          "en": "Vitest in the API, the contracts and the data."
+        }
+      },
+      {
+        "title": {
+          "es": "Revisión en cada cambio",
+          "en": "A check on every change"
+        },
+        "text": {
+          "es": "GitHub Actions revisa y prueba antes de unir.",
+          "en": "GitHub Actions reviews and tests before merging."
+        }
+      },
+      {
+        "title": {
+          "es": "Respuestas validadas",
+          "en": "Validated answers"
+        },
+        "text": {
+          "es": "Lo que devuelve la IA debe cumplir un formato antes de usarse.",
+          "en": "What the AI returns must follow a format before it is used."
+        }
+      },
+      {
+        "title": {
+          "es": "Límites de uso",
+          "en": "Usage limits"
+        },
+        "text": {
+          "es": "La API controla cuántas peticiones acepta.",
+          "en": "The API controls how many requests it accepts."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "typescript",
+    "express",
+    "postgresql",
+    "gemini",
+    "drizzle",
+    "neon",
+    "pgvector",
+    "zod",
+    "api-docs",
+    "turborepo",
+    "vitest",
+    "github-actions"
+  ],
+  "repo": "https://github.com/StevenCardona/unblock",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Diseño del mapa de aprendizaje de Unblock",
+        "en": "Design of the Unblock learning map"
+      },
+      "isDesign": true
+    },
+    "screenshots": [
+      {
+        "file": "world.webp",
+        "caption": {
+          "es": "Cada mundo es una situación del trabajo, con su propia guía.",
+          "en": "Each world is a situation at work, with its own guide."
+        },
+        "device": "laptop"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#26155c",
+    "accent": "#c4b5ff"
+  }
+}
