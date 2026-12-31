@@ -50,9 +50,9 @@ src/
     skills/  explorer/         FE-06
     career/  studies/  contact/  FE-07
   shared/
-    layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch, BrandIcon
+    layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch
     motion/                    gsapSetup, SmoothScroll, Studio, Scenery, reveals (FE-03)
-    components/                pieces used by two or more modules
+    components/                pieces used by two or more modules: ProjectActions, TechnologyBadges, BrandIcon
     seo/                       buildMetadata, siteUrl
   content/                     loader + schemas + one function per file (FE-02)
   i18n/                        routing.ts, request.ts, getPathname.ts, messageKeys.test.ts

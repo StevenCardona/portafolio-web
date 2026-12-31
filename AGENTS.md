@@ -87,7 +87,7 @@ Rules: one spec at a time per repo; extra ideas go to the spec's *Follow-ups* or
 ## 6. Architecture (summary)
 
 - **Static first.** Every route is generated at build time (`generateStaticParams` for locales and project slugs). No database, no API routes, no server actions. The only runtime code is the browser JavaScript for motion and media.
-- **Content is the API.** `content/` holds JSON: language-neutral data + short localised texts. `src/content/` loads it with `fs`, validates it with zod and exposes typed functions (`getFeaturedProjects()`, `getProjectBySlug()`…). A broken link to a stack id, a missing media file or a missing translation **fails the build** with a clear message.
+- **Content is the API.** `content/` holds JSON: language-neutral data + short localised texts. `src/content/` loads it with `fs`, validates it with zod and exposes typed functions (`getContent()`, `getAllProjects()`…). A broken link to a stack id, a missing media file or a missing translation **fails the build** with a clear message.
 - **Server components render, client components move.** Sections are server components that receive content as props; only small client components (`'use client'`) touch state, GSAP, Lenis and video.
 - **One motion engine.** GSAP (ScrollTrigger, SplitText, Flip, `useGSAP`) + Lenis for smooth scroll; CSS for hovers and simple transitions. No second animation library. Every animation is created inside `gsap.matchMedia()` with a reduced-motion branch.
 - **Folders:** `src/app/[locale]/` routes only; `src/modules/<section>/` (`components/ hooks/ utils/ models/`, only what is needed); `src/shared/` (layout, motion primitives, generic components, seo helpers); `src/content/` (loader + schemas); `src/i18n/`.
