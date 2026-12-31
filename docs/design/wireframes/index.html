@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080a0f"><link rel="stylesheet" href="assets/wireframe.css"><title>Wireframes del portafolio</title></head>
+<body data-page="index">
+<main id="contenido">
+  <div class="page-head"><h1>Wireframes del portafolio</h1><p class="lead">Tercera versión. Abre el inicio y baja con el scroll; cada proyecto destacado abre su propia página.</p></div>
+  <div class="wrap">
+    <div class="review-list"></div>
+    <div class="review-notes">
+      <div><h2>Texto por confirmar</h2><ul>
+        <li>Para qué usas cada IA: Claude Code para planear, construir y probar; Cursor para programar en el día a día; Codex para revisar y pedir otra opinión; Gemini para investigar y comparar; Antigravity para prototipos y pantallas; modelos locales para datos que no deben salir.</li></ul>
+        <h2>Pendiente de Steven</h2><ul>
+        <li>PDF o imagen de cada certificado, y los que falten en la lista.</li>
+        <li>Capturas reales de AskAI, PrepWise y el panel web de Meza.</li></ul></div>
+      <div><h2>Cómo se agrega un documento</h2><p>Se copia el archivo a <code>public/documents/</code> y se suma un objeto a <code>content/documents.json</code>:</p>
+<pre>{
+  "type": "certificate",
+  "title": { "es": "…", "en": "…" },
+  "issuer": "…",
+  "date": "2026-05",
+  "file": "certificates/archivo.pdf"
+}</pre></div>
+    </div>
+  </div>
+</main>
+<script src="assets/data.js"></script>
+<script>
+  const featured = window.PORTFOLIO.projects.filter((project) => project.featured);
+  const home = ['home.html', 'assets/studio/preview-home.webp', 'Inicio', 'Presentación, proyectos, habilidades, filtro, trayectoria, estudios y contacto.'];
+  const pages = [home, ...featured.map((project) => [`project.html?p=${project.slug}`, `assets/projects/${project.image}.webp`, project.name, project.tagline])];
+  document.querySelector('.review-list').innerHTML = pages.map(([href, image, name, text]) => `<a href="${href}"><img src="${image}" alt=""><strong>${name}</strong>${text}</a>`).join('');
+</script>
+</body></html>

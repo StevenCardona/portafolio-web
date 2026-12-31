@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Reports
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
+
+# Secrets and local settings
+.env*
+!.env.example
+.claude/settings.local.json
+
+# Agent skills: reinstalled from skills-lock.json
+.agents/
+.claude/skills/
+
+# Originals of the AI pictures
+assets-src/
+
+# PDF export of the wireframes: the HTML next to it is the source
+docs/design/wireframes/pdf/
+
+.DS_Store
+Thumbs.db
