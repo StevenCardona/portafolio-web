@@ -1,0 +1,10 @@
+.next/
+playwright-report/
+test-results/
+package-lock.json
+skills-lock.json
+next-env.d.ts
+
+# Prose and the approved wireframes keep their own format
+*.md
+docs/
