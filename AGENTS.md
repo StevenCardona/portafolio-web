@@ -36,9 +36,9 @@ Sister projects with the same working rules: `carlegder` (CarLedger), `prepwise`
 3. [`docs/context/coding-guidelines.md`](docs/context/coding-guidelines.md) — how code is written.
 4. The area docs the task touches:
    - Pages, sections, components → [`docs/context/frontend/`](docs/context/frontend/architecture.md) + [`docs/design/DESIGN.md`](docs/design/DESIGN.md) + the FE-00 storyboard
-   - Animation, scroll, canvas sequence → [`docs/context/frontend/motion.md`](docs/context/frontend/motion.md)
+   - Animation, scroll, studio camera → [`docs/context/frontend/motion.md`](docs/context/frontend/motion.md)
    - Projects, links, demos, texts → [`docs/context/content/`](docs/context/content/architecture.md)
-   - Images, videos, frame sequences → [`docs/context/assets/pipeline.md`](docs/context/assets/pipeline.md)
+   - Images, videos → [`docs/context/assets/pipeline.md`](docs/context/assets/pipeline.md)
    - Metadata, sitemap, structured data → [`docs/context/seo.md`](docs/context/seo.md)
    - Git, PRs, CI, deploy → [`docs/context/delivery/`](docs/context/delivery/version-control.md)
    - Another repository (GH specs) → that repo's own `AGENTS.md` + [`04-github-y-repositorios.md`](docs/context/knowledge-base/04-github-y-repositorios.md)
@@ -51,13 +51,13 @@ Sister projects with the same working rules: `carlegder` (CarLedger), `prepwise`
 ```text
 README.md                Project overview
 AGENTS.md  CLAUDE.md     Agent instructions (CLAUDE.md imports this file)
-content/                 THE DATA: site.json, stack.json, timeline.json, projects/<slug>/, learning.json, sections/ (from FE-02)
-messages/                UI strings: es.json, en.json (from FE-01)
-public/                  media/ (project images and videos), sequences/ (hero frames), icons (from FE-01)
-src/                     Next.js app: app/ (routes), modules/ (sections), shared/, content/ (loader + schemas) (from FE-01)
-scripts/                 Asset scripts: extract and optimise frames, check media weight (from AS-01)
-e2e/                     Playwright smoke tests (from FE-01)
-.github/                 CI workflow, PR template, Dependabot (from FE-01)
+content/                 THE DATA: site.json, stack.json, timeline.json, documents.json, projects/<slug>/, sections/ (from FE-02)
+messages/                UI strings: es.json, en.json
+public/                  flags/, media/ (studio and project images), documents/ (CVs and certificates) (from FE-02)
+src/                     Next.js app: app/ (routes), modules/ (sections), shared/, i18n/, content/ (loader + schemas, from FE-02)
+scripts/                 Asset scripts: cut the studio picture, check media weight (from FE-03)
+e2e/                     Playwright tests
+.github/                 CI workflow, PR template, Dependabot
 docs/context/            knowledge-base/ (Spanish, portfolio truth) · architecture.md · coding-guidelines.md ·
                          frontend/ · content/ · assets/ · seo.md · delivery/ · tooling.md · decisions.md
 docs/specs/              What to build — one spec = one branch = one PR; README = order, status, phase 2 backlog
@@ -87,10 +87,10 @@ Rules: one spec at a time per repo; extra ideas go to the spec's *Follow-ups* or
 ## 6. Architecture (summary)
 
 - **Static first.** Every route is generated at build time (`generateStaticParams` for locales and project slugs). No database, no API routes, no server actions. The only runtime code is the browser JavaScript for motion and media.
-- **Content is the API.** `content/` holds JSON (language-neutral data + short localised texts) and MDX (long case-study texts per locale). `src/content/` loads it with `fs`, validates it with zod and exposes typed functions (`getFeaturedProjects()`, `getProjectBySlug()`…). A broken link to a stack id, a missing media file or a missing translation **fails the build** with a clear message.
-- **Server components render, client components move.** Sections are server components that receive content as props; only the motion wrappers (`'use client'`) touch GSAP, Lenis, canvas and video.
-- **One motion engine.** GSAP (ScrollTrigger, SplitText, `useGSAP`) + Lenis for smooth scroll; CSS for hovers and simple transitions. No second animation library. Every animation is created inside `gsap.matchMedia()` with a reduced-motion branch.
-- **Folders:** `src/app/[locale]/` routes only; `src/modules/<section>/` (`components/ hooks/ utils/ models/`, only what is needed); `src/shared/` (layout, motion primitives, generic components, seo helpers); `src/content/` (loader + schemas); `src/i18n/`; `src/lib/`.
+- **Content is the API.** `content/` holds JSON: language-neutral data + short localised texts. `src/content/` loads it with `fs`, validates it with zod and exposes typed functions (`getFeaturedProjects()`, `getProjectBySlug()`…). A broken link to a stack id, a missing media file or a missing translation **fails the build** with a clear message.
+- **Server components render, client components move.** Sections are server components that receive content as props; only small client components (`'use client'`) touch state, GSAP, Lenis and video.
+- **One motion engine.** GSAP (ScrollTrigger, SplitText, Flip, `useGSAP`) + Lenis for smooth scroll; CSS for hovers and simple transitions. No second animation library. Every animation is created inside `gsap.matchMedia()` with a reduced-motion branch.
+- **Folders:** `src/app/[locale]/` routes only; `src/modules/<section>/` (`components/ hooks/ utils/ models/`, only what is needed); `src/shared/` (layout, motion primitives, generic components, seo helpers); `src/content/` (loader + schemas); `src/i18n/`.
 
 Details: [`docs/context/architecture.md`](docs/context/architecture.md) and the area folders.
 
@@ -99,12 +99,12 @@ Details: [`docs/context/architecture.md`](docs/context/architecture.md) and the 
 ## 7. Conventions
 
 - English for identifiers, files, routes, config keys, comments, commits, specs and technical docs. **The knowledge base stays in Spanish.** User-visible UI text only in `messages/es.json` and `messages/en.json`; project texts only in `content/`.
-- Names come from the glossary ([`docs/context/knowledge-base/glosario.md`](docs/context/knowledge-base/glosario.md)): `project`, `chapter`, `caseStudy`, `labProject`, `learningRepo`, `demo`, `preview`, `sequence`, `beat`… — never `data`, `item`, `helper`, `x`, `tmp`.
-- Files: PascalCase components, camelCase everything else (`ProjectChapter.tsx`, `useScrollSequence.ts`, `getFeaturedProjects.ts`).
+- Names come from the glossary ([`docs/context/knowledge-base/glosario.md`](docs/context/knowledge-base/glosario.md)): `project`, `chapter`, `projectPage`, `technology`, `demo`, `studio`, `stop`… — never `data`, `item`, `helper`, `x`, `tmp`.
+- Files: PascalCase components, camelCase everything else (`ProjectChapter.tsx`, `useActiveSection.ts`, `getFeaturedProjects.ts`).
 - **Braces always**; no one-liners that hide steps (call → variable → next step).
 - One public thing per file; folders group what belongs together; no catch-all files; no barrel files.
 - TypeScript strict, no `any`, named exports, Prettier, lint warnings fail; never `dangerouslySetInnerHTML`; no hex colours in components (project accent colours come from content as CSS variables).
-- Every image has `alt` text from content; every video is muted, `playsInline`, has a poster and never autoplays sound.
+- Every image has `alt` text from content; every video is muted, `playsInline` and has a poster.
 - Secrets: this repo needs none at runtime. If a tool needs a key (an analytics token, a CLI login), it lives in `.env.local` or the tool's own store — never in code, docs, logs or commits.
 - Never commit `.env*` (except `.env.example`), `node_modules/`, `.next/`, `coverage/`, `playwright-report/`, raw AI source videos (`assets-src/`). Before committing, `git status` must show every new source file.
 
@@ -123,21 +123,23 @@ Details: [`docs/context/architecture.md`](docs/context/architecture.md) and the 
 
 ---
 
-## 9. Commands (from FE-01)
+## 9. Commands
 
 ```bash
 npm install
-npm run dev            # http://localhost:3004
-npm run build          # also validates all content
-npm run lint
+npm run dev            # http://localhost:3004 (es) · http://localhost:3004/en
+npm run build          # production build; from FE-02 it also validates all content
+npm run start          # serves the production build on port 3004
+npm run lint           # oxlint + Prettier check
+npm run format         # Prettier write
 npm run typecheck
-npm run test           # Vitest: content schemas, loader, utils
-npm run e2e            # Playwright smoke (from FE-01)
-npm run assets:frames -- <video> <name>   # extract and optimise a frame sequence (from AS-01)
-npm run assets:check   # media weight report against the budget (from AS-01)
+npm run test           # Vitest
+npm run e2e            # Playwright against the production build (run the build first)
 ```
 
-Exact scripts are fixed in FE-01 and AS-01; update this section then.
+`npm run assets:check` arrives with FE-03.
+
+The Next.js docs of the installed version are in `node_modules/next/dist/docs`: read them before using an API from memory.
 
 ---
 

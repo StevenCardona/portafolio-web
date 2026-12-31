@@ -1,6 +1,6 @@
 # Development tooling — skills, MCP servers and local tools
 
-What AI agents and the developer use to build the portfolio. Each item is installed when the spec in the "Install in" column starts, with the user's OK. Installed so far: the GH-01 local tools, Higgsfield and Kling (AS-01), and the two FE-00 design skills (all 2026-12-31). Repo rules ([`../../AGENTS.md`](../../AGENTS.md), [`coding-guidelines.md`](coding-guidelines.md), the storyboard) always win over a skill's generic advice.
+What AI agents and the developer use to build the portfolio. Each item is proposed when the spec in the "Install in" column starts, and installed only if that spec needs it and the user agrees. FE-01 installed none: the docs bundled with Next.js were enough. Installed so far: the GH-01 local tools, Higgsfield and Kling (AS-01), and the two FE-00 design skills (all 2026-12-31). Repo rules ([`../../AGENTS.md`](../../AGENTS.md), [`coding-guidelines.md`](coding-guidelines.md), the storyboard) always win over a skill's generic advice.
 
 ---
 
@@ -22,8 +22,8 @@ Sources checked on skills.sh and GitHub on **2026-12-22**. Preference: official 
 | `accessibility` | `addyosmani/web-quality-skills` | WCAG checks | FE-01 |
 | `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-react`, `gsap-plugins`, `gsap-performance`, `gsap-utils` | `greensock/gsap-skills` (official, GreenSock) | Every animation: pin, scrub, horizontal scroll, SplitText, `useGSAP` cleanup, performance | FE-03 |
 | `core-web-vitals` | `addyosmani/web-quality-skills` | LCP, CLS, INP work | FE-03 |
-| `seo` | `addyosmani/web-quality-skills` | Metadata, structured data, sitemap audits | FE-09 |
-| `deploy-to-vercel` | `vercel-labs/agent-skills` (official) | Deployment | FE-11 (only if Vercel is confirmed) |
+| `seo` | `addyosmani/web-quality-skills` | Metadata, structured data, sitemap audits | FE-08 |
+| `deploy-to-vercel` | `vercel-labs/agent-skills` (official) | Deployment | FE-09 (only if Vercel is confirmed) |
 | `higgsfield-*` (9 skills) | `higgsfield-ai/skills` (official) | Hero images and video through the Higgsfield CLI. In this repo only `higgsfield-generate` is expected to be used; `higgsfield-websites` never builds this site | AS-01 (installed 2026-12-31) |
 
 `gsap-frameworks` (Vue/Svelte) is not installed: the project is React only.
@@ -43,7 +43,7 @@ Declared in `.mcp.json` (OAuth on first use with `/mcp`; never tokens in the fil
 
 | Server | Use | Install in |
 | --- | --- | --- |
-| `context7` | Up-to-date docs of Next.js, next-intl, GSAP, Lenis, zod, MDX, Playwright | FE-01 |
+| `context7` | Up-to-date docs of Next.js, next-intl, GSAP, Lenis, zod, Playwright | FE-01 |
 | `next-devtools` (`next-devtools-mcp`) | Next.js runtime view while developing | FE-01 |
 | `chrome-devtools` (`chrome-devtools-mcp`, official) | Performance traces and Lighthouse audits from the agent | FE-03 (verify package name then) |
 | `playwright` | Browser control when the CLI skill is not enough | Only if needed |
@@ -60,7 +60,7 @@ GitHub is used through the `gh` CLI (no MCP server).
 | Higgsfield CLI (`higgsfield`) | Generate images and video; `higgsfield generate cost …` shows the price before spending | `npm i -g --allow-scripts=@higgsfield/cli @higgsfield/cli` → `higgsfield auth login` (the user logs in) → `higgsfield workspace set <id>` | AS-01 (installed 2026-12-31, v1.2.5) |
 | ffmpeg | Frames and video transcoding | `winget install Gyan.FFmpeg` | GH-01 |
 | OBS Studio | Screen recordings that are not scriptable | `winget install OBSProject.OBSStudio` | AS-02 |
-| Node.js 24 | Runtime (already installed: v24.20.0) | — | — |
+| Node.js 26 | Runtime (already installed: v26.15.1) | — | — |
 | .NET 10 SDK | Running the .NET projects for recordings (already installed: 10.0.401) | — | — |
 
 ## 4. When to use what (summary for agents)
@@ -75,7 +75,7 @@ GitHub is used through the `gh` CLI (no MCP server).
 | Tests | `vitest`, `playwright-best-practices` |
 | SEO | `seo`, [`seo.md`](seo.md) |
 | GitHub repos (GH specs) | `gh` CLI, gitleaks, [`delivery/version-control.md`](delivery/version-control.md) §6 |
-| Frames and videos | ffmpeg, `npm run assets:*`, [`assets/pipeline.md`](assets/pipeline.md) |
+| Images and videos | sharp, ffmpeg, `npm run assets:check`, [`assets/pipeline.md`](assets/pipeline.md) |
 
 ## 5. Claude Code project setup (proposed for FE-01, needs the user's OK)
 

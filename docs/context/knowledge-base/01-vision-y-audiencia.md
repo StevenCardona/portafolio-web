@@ -32,7 +32,7 @@ Idioma: el público es hispanohablante y global. El sitio abre en español y tie
 ## 4. Principios
 
 1. **Pocos momentos fuertes.** Un hero memorable, una galería horizontal impecable y revelados de texto bien coreografiados. Cada efecto está en el storyboard ([`06-experiencia-inmersiva.md`](06-experiencia-inmersiva.md)) o no existe.
-2. **Lo importante primero.** Los 6 proyectos destacados dominan; el laboratorio y el aprendizaje son secundarios y compactos.
+2. **Lo importante primero.** Los 10 proyectos destacados dominan; los de práctica y aprendizaje son secundarios y compactos.
 3. **Evidencia, no adjetivos.** Nada de "experto apasionado". Se muestra: demo, código, decisiones, límites conocidos.
 4. **Liviano.** Si un efecto rompe el presupuesto de [`08-seo-y-rendimiento.md`](08-seo-y-rendimiento.md), se simplifica o se quita.
 5. **Accesible.** Todo el contenido existe en el HTML en orden de lectura; con movimiento reducido el sitio funciona completo y sin animaciones de scroll.

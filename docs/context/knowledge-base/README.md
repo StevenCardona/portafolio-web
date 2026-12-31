@@ -42,7 +42,7 @@ Documentos técnicos (en inglés, fuera de esta carpeta):
 | [`../architecture.md`](../architecture.md) | Vista general: app estática, capa de contenido, motor de animación |
 | [`../coding-guidelines.md`](../coding-guidelines.md) | Cómo se escribe el código |
 | [`../frontend/`](../frontend/architecture.md) | Rutas, módulos, componentes, flujo de datos, pruebas |
-| [`../frontend/motion.md`](../frontend/motion.md) | GSAP, Lenis, secuencia en canvas, galería horizontal, movimiento reducido |
+| [`../frontend/motion.md`](../frontend/motion.md) | GSAP, Lenis, cámara del estudio, galería horizontal, fondo continuo, movimiento reducido |
 | [`../content/`](../content/architecture.md) | La "API" del frontend: esquemas, carpetas, validaciones, cómo editar |
 | [`../assets/pipeline.md`](../assets/pipeline.md) | Formatos, tamaños, scripts de frames y optimización |
 | [`../seo.md`](../seo.md) | Metadatos, hreflang, sitemap, datos estructurados, imágenes OG |
@@ -67,7 +67,7 @@ Documentos técnicos (en inglés, fuera de esta carpeta):
 | Demos | Cada proyecto declara su demo como `live` (URL), `video` o `none`; cambiarlo es editar un archivo |
 | GitHub | **Todo** el código va a GitHub, ordenado y documentado, incluidos prácticas y ejercicios. Todo público salvo los trabajos para clientes (privados; el sitio muestra solo su demo o video) |
 | Assets con IA | Imágenes con Gemini (Nano Banana); video con Google Flow (Veo); respaldo Adobe Firefly; todo en planes gratuitos |
-| Hosting | Se decide en FE-11 (propuesta: Vercel gratis); hasta entonces todo corre en local |
+| Hosting | Se decide en FE-09 (propuesta: Vercel gratis); hasta entonces todo corre en local |
 | Mantenimiento | Steven agrega proyectos y cambia enlaces editando `content/`, sin tocar componentes |
 
 ## 4. Pendientes de confirmar

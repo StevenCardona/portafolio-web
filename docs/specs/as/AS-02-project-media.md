@@ -22,7 +22,7 @@ Every featured project has real, optimised media: a 6–10 s preview loop with p
 | PrepWise | Paste offer → parameters → question → feedback (laptop) | 4–6 | Yes |
 | Asdeoccidente | Scroll home + inner page (laptop + phone) | 3–4 | No (live) |
 | Ecuestriando | Scroll home (phone + laptop) | 3–4 | No (live) |
-| Unblock | — (architecture diagram, FE-06) | 0–2 (design docs) | No |
+| Unblock | — (architecture diagram, FE-05) | 0–2 (design docs) | No |
 | Lab and non-featured clients (KB 03 §3, §3.1) | Optional short hover clip if the app is visual | 1 cover each (1440 × 900), also used as its README image | No |
 
 Recordings with Playwright `recordVideo` where the flow is scriptable (repeatable; scripts in the scratchpad), OBS otherwise; seed/demo data only; transcoding per pipeline §5; covers and screenshots per pipeline §4, all with ffmpeg; files saved in `public/media/projects/<slug>/`; a `public/media/projects/media.md` list with every file, its alt text (es/en) and the demo video URL. FE-02 turns that list into the `project.json` fields (D-28: no site code in phase 1).

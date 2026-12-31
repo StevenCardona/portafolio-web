@@ -20,17 +20,15 @@ Phase 1 — Images        GH-01 ✓ ─► AS-01 (hero: Steven generates with fr
 Phase 2 — Repositories  GH-02 (CarLedger) ─► GH-03 (featured) ─► GH-04 (practice apps) ─► GH-05 (learning + cleanup)
                         README with the images · "About" sidebar · Vercel auto-deploy · pushes when Steven says the code is ready
                                                                                          │
-Phase 3 — Portfolio     FE-00 ─► FE-01 ─► FE-02 ─► FE-03 ─► FE-04 ─► FE-05 ─► FE-06 ─► FE-07 ─► FE-08 ─► FE-09 ─► FE-10 ─► FE-11 ─► GH-06
-                        design  found.   content  motion   hero +   gallery  case     stack +  lab +    SEO      final    deploy   GitHub
-                                                           manif.            studies  workflow contact           pass              profile
-                                                                                      timeline
+Phase 3 — Portfolio     FE-00 ✓ ─► FE-01 ─► FE-02 ─► FE-03 ─► FE-04 ─► FE-05 ─► FE-06 ─► FE-07 ─► FE-08 ─► FE-09 ─► GH-06
+                        design    base    content  hero    gallery  project  skills   career   SEO,     deploy   GitHub
+                                                                    page     + filter + contact speed            profile
 ```
 
-- Phase 1 produces files, not site code. Frames are cut with the ffmpeg commands of assets/pipeline. Media goes into `public/sequences/` and `public/media/` with a `media.md` list (files and alt texts). The reusable npm scripts (`assets:frames`, `assets:check`) are written in FE-01, and the `project.json` media fields in FE-02.
+- AS-02 adds media as files plus data, at any moment: it does not block the site.
 - AS-02 records each project from its own repo. A project still in development (CarLedger) is recorded in its current state and re-recorded when it changes.
 - GH-02 and GH-03 pushes wait for Steven's go (development in progress). The empty public repos `carledger` and `unblock` already exist.
-- Phase 3 starts when phase 2 is closed, or when Steven decides otherwise. GH-06 stays last because it links to the live portfolio.
-- 2026-12-31: Steven asked to see the whole design first, so FE-00 runs before phase 2 is closed. He approved it the same day. The approved design changes the scope of FE-01 to FE-08 (D-35 to D-41): those specs are rewritten with him before the build starts.
+- 2026-12-31 (D-42): Steven approved the design and decided to start the site now. Phases 1 and 2 continue in parallel. The specs of the first plan were replaced by nine that describe the approved design. GH-06 stays last because it links to the live portfolio.
 - The order may change only with the user's OK.
 
 ## Milestones
@@ -39,12 +37,12 @@ Phase 3 — Portfolio     FE-00 ─► FE-01 ─► FE-02 ─► FE-03 ─► FE
 | --- | --- | --- |
 | M1 — Images ready | AS-01, AS-02 | Hero frames and every project's screenshots, previews and demo videos, optimised and reviewed |
 | M2 — Repos in order | GH-01 … GH-05 | Every project on GitHub, documented, scanned, with its "About" sidebar and automatic deploys where possible |
-| M3 — The portfolio works | FE-00 … FE-08 | Complete home, case studies and lab page running locally within budget |
-| M4 — Public | FE-09 … FE-11, GH-06 | SEO, final pass, deployed on the domain, GitHub profile pointing to it |
+| M3 — The portfolio works | FE-00 … FE-07 | Complete home and ten project pages, running locally within budget |
+| M4 — Public | FE-08, FE-09, GH-06 | Measured, found by search engines, online, GitHub profile pointing to it |
 
 ## Status
 
-Spec files are refined with the user and set to `Ready` right before they start (Definition of Ready below). All are `Draft` today.
+Spec files are refined with the user and set to `Ready` right before they start (Definition of Ready below).
 
 | ID | Title | Outcome (what works when done) | Status |
 | --- | --- | --- | --- |
@@ -57,17 +55,15 @@ Spec files are refined with the user and set to `Ready` right before they start 
 | AS-01 | [Hero sequence](as/AS-01-hero-sequence.md) | Night studio scene generated and cut into layers with free AI tools | In progress |
 | AS-02 | [Project media](as/AS-02-project-media.md) | Preview loops, posters, covers and screenshots of every featured project (real recordings), within budget | Draft |
 | FE-00 | [Design and storyboard](fe/FE-00-design-and-storyboard.md) | Tokens, fonts, project colours and interactive wireframes for desktop and mobile — approved | Done |
-| FE-01 | [Foundation](fe/FE-01-foundation.md) | Next.js app with tokens, i18n routing, layout, tooling, tests, CI, public repo | Draft |
-| FE-02 | [Content layer](fe/FE-02-content-layer.md) | `content/` with all projects, schemas, validations and typed functions; build fails on bad content | Draft |
-| FE-03 | [Motion foundation and scroll sequence](fe/FE-03-motion-foundation.md) | Lenis + GSAP set up, motion primitives, `ScrollSequence` proven within budget with test frames | Draft |
-| FE-04 | [Hero and manifesto](fe/FE-04-hero-and-manifesto.md) | The opening experience: the camera enters the night studio and lands on the projects | Draft |
-| FE-05 | [Project gallery](fe/FE-05-project-gallery.md) | Horizontal pinned gallery with six chapters (stacked on mobile), previews, colour changes, indicator | Draft |
-| FE-06 | [Case studies](fe/FE-06-case-studies.md) | Six case study pages from MDX, architecture diagrams, next-project navigation | Draft |
-| FE-07 | [Stack, workflow and timeline](fe/FE-07-stack-workflow-timeline.md) | Technology constellation linked to projects; "How I work" pinned steps; career timeline that draws with the scroll | Draft |
-| FE-08 | [Lab, learning, contact and footer](fe/FE-08-lab-contact-footer.md) | Lab selection + full lab page, learning row, contact, footer, 404 | Draft |
-| FE-09 | [SEO](fe/FE-09-seo.md) | Complete metadata, hreflang, sitemap, robots, JSON-LD, OG images; Lighthouse SEO 100 | Draft |
-| FE-10 | [Final pass](fe/FE-10-final-pass.md) | Budgets enforced in CI, accessibility, responsive, copy review es/en, cross-browser | Draft |
-| FE-11 | [Deployment](fe/FE-11-deployment.md) | Live on the domain with HTTPS, headers, Search Console | Draft |
+| FE-01 | [Foundation](fe/FE-01-foundation.md) | Next.js site with the approved look, side bar, es/en, 404, checks and CI | In progress |
+| FE-02 | [Content](fe/FE-02-content.md) | Everything the site says in data files, in both languages; a mistake stops the build | Draft |
+| FE-03 | [Hero](fe/FE-03-hero.md) | The camera enters the night studio, on desktop, phone and reduced motion, within budget | Draft |
+| FE-04 | [Project gallery](fe/FE-04-project-gallery.md) | The ten featured projects pass horizontally, each with its colour | Draft |
+| FE-05 | [Project page](fe/FE-05-project-page.md) | Ten pages with their studio, how they are built and a side index | Draft |
+| FE-06 | [Skills and technology filter](fe/FE-06-skills-and-filter.md) | What Steven can do, and the 35 projects by technology | Draft |
+| FE-07 | [Career, studies and contact](fe/FE-07-career-studies-contact.md) | The complete home over one continuous background | Draft |
+| FE-08 | [SEO, performance and accessibility](fe/FE-08-seo-performance-accessibility.md) | Budgets met and enforced in CI; found by search engines | Draft |
+| FE-09 | [Deployment](fe/FE-09-deployment.md) | Online on Vercel's free address, publishing itself | Draft |
 
 ## Phase 2 backlog
 
@@ -77,7 +73,7 @@ Nothing here is planned until the user agrees; then it becomes a spec row above.
 | --- | --- | --- | --- | --- |
 | 1 | Contact form (Resend or Formspree) with spam protection | Contact | S | Idea |
 | 2 | Blog / notes (MDX), e.g. write-ups of each project's specs | Content | M | Idea |
-| 3 | Real-time 3D hero (React Three Fiber) as an alternative to the frame sequence | Motion | L | Idea |
+| 3 | Real-time 3D hero (React Three Fiber) | Motion | L | Idea |
 | 4 | Live GitHub stats (contributions, last commit) at build time | Content | S | Idea |
 | 5 | ~~Light theme~~ | Design | M | Rejected by Steven: dark only (D-41) |
 | 6 | Privacy-friendly analytics (Vercel Web Analytics) | Delivery | S | Idea |

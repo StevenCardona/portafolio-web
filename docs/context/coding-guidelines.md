@@ -48,7 +48,7 @@ Rules:
 ### 1.2 Animation code
 
 - One `useGSAP` per component; inside it, one `gsap.matchMedia()` with named branches (`isDesktop`, `isMobile`, `reduceMotion`).
-- Timelines get a name that says what they animate (`heroLayersTimeline`, `chapterEnterTimeline`); magic numbers become named constants at the top of the file with a comment that cites the storyboard (`// KB 06 §2.1 — labels appear from 20 % to 85 %`).
+- Timelines get a name that says what they animate (`cameraTimeline`, `chapterEnterTimeline`); magic numbers become named constants at the top of the file with a comment that cites the storyboard (`// KB 06 §2.1 — the first stop reads complete before 600 px`).
 - Durations and eases come from `shared/motion/motionTokens.ts` (mirrors DESIGN.md motion tokens): `durationFast`, `durationBase`, `easeOut`, `easeInOut`.
 - No animation logic in server components; no data fetching in client components.
 
@@ -59,24 +59,24 @@ Rules:
 
 ## 2. Names
 
-Domain words only from the glossary ([`knowledge-base/glosario.md`](knowledge-base/glosario.md)): `project`, `chapter`, `caseStudy`, `labProject`, `learningRepo`, `demo`, `preview`, `sequence`, `beat`, `layer`…
+Domain words only from the glossary ([`knowledge-base/glosario.md`](knowledge-base/glosario.md)): `project`, `chapter`, `projectPage`, `technology`, `demo`, `studio`, `stop`, `scenery`…
 
 | Do not use | Use instead |
 | --- | --- |
 | `data`, `info`, `item`, `obj`, `stuff`, `temp`, `tmp` | `project`, `chapter`, `technology` |
-| `helper`, `util`, `manager`, `handler` as vague suffixes | Name the action: `buildChapterLinks`, `drawFrame` |
-| `e`, `el`, `res`, `cb`, `ctx`, `idx` | `event`, `element`, `response`, `callback`, `context`, `frameIndex` |
+| `helper`, `util`, `manager`, `handler` as vague suffixes | Name the action: `buildChapterLinks`, `fitToCorners` |
+| `e`, `el`, `res`, `cb`, `ctx`, `idx` | `event`, `element`, `response`, `callback`, `context`, `chapterIndex` |
 
 | Thing | Shape | Example |
 | --- | --- | --- |
-| Components | PascalCase noun | `ProjectChapter`, `ScrollSequence` |
-| Functions | verb | `getFeaturedProjects`, `drawFrame`, `localize` |
+| Components | PascalCase noun | `ProjectChapter`, `SideBar` |
+| Functions | verb | `getFeaturedProjects`, `buildMetadata`, `localize` |
 | Booleans | `is` / `has` / `can` / `should` | `isFeatured`, `hasLiveDemo` |
 | Hooks | `use` + what they give | `useChapterProgress` |
 | Event handlers / props | `handle…` / `on…` | `handleChapterClick` / `onChapterChange` |
 | Constants | camelCase | `heroScrollLength` |
-| Content keys (JSON) | camelCase | `showOnHome`, `screenshots` |
-| Message keys | `section.element` | `project.viewCase` |
+| Content keys (JSON) | camelCase | `featured`, `screenshots` |
+| Message keys | `section.element` | `project.viewDetails` |
 | CSS variables | kebab-case | `--accent-surface` |
 
 ### 2.1 File names
@@ -92,13 +92,13 @@ Domain words only from the glossary ([`knowledge-base/glosario.md`](knowledge-ba
 ## 3. Comments
 
 - Comments explain **why**, never what the next line does.
-- Storyboard and budget values cite their source: `// KB 08 §2 — mobile sequence ≤ 75 frames`.
+- Storyboard and budget values cite their source: `// KB 08 §2 — studio layer ≤ 200 KB`.
 - JSDoc (one or two lines) on every exported content function, motion primitive and hook.
 - No commented-out code. No `TODO` without a spec id: `// TODO(FE-06): …`.
 
 ## 4. Files and folders
 
-- **One public thing per file**, file name = that thing. Exceptions: `mdxComponents.tsx` (the map of allowed MDX components), shadcn-like generated files if ever added.
+- **One public thing per file**, file name = that thing.
 - Small files (≤ ~200 lines; motion components may reach ~250 with comments).
 - No catch-all files (`types.ts`, `helpers.ts`, `utils.ts`, `constants.ts` with unrelated things).
 - Flat until it hurts (~8 files); group by what belongs together; no folder for a single file; no barrel files.
@@ -115,14 +115,14 @@ Domain words only from the glossary ([`knowledge-base/glosario.md`](knowledge-ba
 ## 6. Styling
 
 - Tailwind classes bound to tokens (`bg-surface`, `text-foreground-muted`); no hex, no arbitrary colour values in components.
-- Variants with `cva`; class merging with `cn()`.
+- No class-merging library until a component needs it.
 - Typography scale and spacing from DESIGN.md; no one-off font sizes.
-- Project colours only through the CSS variables set by `cssVarsFromTheme()`.
+- Project colours only through the CSS variables that come from its content.
 
 ## 7. Errors
 
 - Content errors throw at build time with file + field + reason.
-- Runtime: motion code never throws to the user; if a sequence or video fails to load, fall back to the poster or final image and log once in development.
+- Runtime: motion code never throws to the user; if a picture or video fails to load, the text stays readable.
 
 ## 8. Tests
 

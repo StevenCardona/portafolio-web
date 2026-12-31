@@ -94,10 +94,7 @@ Both keys required, non-empty.
     "cover": "cover.avif",
     "screenshots": [ { "file": "shots/01.avif", "alt": { "es": "…", "en": "…" } } ]
   },
-  "theme": {                                 // project colours per colour scheme (data, not code)
-    "dark":  { "accent": "#3B82F6", "surface": "#0B1220" },
-    "light": { "accent": "#1D4ED8", "surface": "#EEF2FA" }
-  },
+  "theme": { "accent": "#3B82F6", "surface": "#0B1220" },   // project colours (data, not code); dark only (D-41)
   "seo": { "description": { "es": "…", "en": "…" } }        // optional override
 }
 ```
@@ -179,7 +176,7 @@ Every field that is not in a schema is rejected (`.strict()`), so typos do not p
 | `group: client` → `links.repo` is `null` (client code is never shown, KB 04) | `ecuestriando › links.repo: client projects do not link their code` |
 | `demo.kind = live` needs `url`; `video` needs `url` or `file` | — |
 | `links.repo`, `demo.url`, `links.live` are `https://` URLs | — |
-| `theme.dark` and `theme.light` are both present; colours are 6-digit hex; each accent passes contrast AA on its own surface | `ecuestriando › theme.light.accent: contrast 2.9:1 on surface, needs 4.5:1` |
+| `theme` colours are 6-digit hex; the accent passes contrast AA on its surface | `ecuestriando › theme.accent: contrast 2.9:1 on surface, needs 4.5:1` |
 | Timeline: unique `id`; `start` and `end` are `YYYY-MM`; `end` ≥ `start`; entries ordered by `start`, newest first; every `stack` id exists | `timeline.json › globant.end: 2022-02 is before start 2022-03` |
 
 These rules run in the loader (build) and in Vitest (`npm run test`), so CI catches them before a merge.
