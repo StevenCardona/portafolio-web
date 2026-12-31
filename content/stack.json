@@ -1,0 +1,333 @@
+[
+  {
+    "id": "react",
+    "name": "React",
+    "area": "frontend"
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "area": "frontend"
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "area": "frontend"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "area": "frontend"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "area": "frontend"
+  },
+  {
+    "id": "tailwind",
+    "name": "Tailwind CSS",
+    "area": "frontend"
+  },
+  {
+    "id": "shadcn-ui",
+    "name": "shadcn/ui",
+    "area": "frontend"
+  },
+  {
+    "id": "tanstack-query",
+    "name": "TanStack Query",
+    "area": "frontend"
+  },
+  {
+    "id": "react-hook-form",
+    "name": "React Hook Form",
+    "area": "frontend"
+  },
+  {
+    "id": "zod",
+    "name": "Zod",
+    "area": "frontend"
+  },
+  {
+    "id": "zustand",
+    "name": "Zustand",
+    "area": "frontend"
+  },
+  {
+    "id": "redux",
+    "name": "Redux Toolkit",
+    "area": "frontend"
+  },
+  {
+    "id": "react-router",
+    "name": "React Router",
+    "area": "frontend"
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "area": "frontend"
+  },
+  {
+    "id": "i18n",
+    "name": "i18n",
+    "area": "frontend"
+  },
+  {
+    "id": "gsap",
+    "name": {
+      "es": "GSAP y Lenis",
+      "en": "GSAP and Lenis"
+    },
+    "area": "frontend"
+  },
+  {
+    "id": "framer-motion",
+    "name": "Framer Motion",
+    "area": "frontend"
+  },
+  {
+    "id": "recharts",
+    "name": "Recharts",
+    "area": "frontend"
+  },
+  {
+    "id": "tiptap",
+    "name": "TipTap",
+    "area": "frontend"
+  },
+  {
+    "id": "rxjs",
+    "name": "RxJS",
+    "area": "frontend"
+  },
+  {
+    "id": "dotnet",
+    "name": {
+      "es": "C# y .NET",
+      "en": "C# and .NET"
+    },
+    "area": "backend"
+  },
+  {
+    "id": "entity-framework",
+    "name": "Entity Framework",
+    "area": "backend"
+  },
+  {
+    "id": "express",
+    "name": {
+      "es": "Node y Express",
+      "en": "Node and Express"
+    },
+    "area": "backend"
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "area": "backend"
+  },
+  {
+    "id": "jwt",
+    "name": "JWT",
+    "area": "backend"
+  },
+  {
+    "id": "socket-io",
+    "name": "Socket.IO",
+    "area": "backend"
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk",
+    "area": "backend"
+  },
+  {
+    "id": "sanity",
+    "name": "Sanity",
+    "area": "backend"
+  },
+  {
+    "id": "resend",
+    "name": "Resend",
+    "area": "backend"
+  },
+  {
+    "id": "api-docs",
+    "name": {
+      "es": "Swagger y Scalar",
+      "en": "Swagger and Scalar"
+    },
+    "area": "backend"
+  },
+  {
+    "id": "serilog",
+    "name": "Serilog",
+    "area": "backend"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "area": "data"
+  },
+  {
+    "id": "sql-server",
+    "name": "SQL Server",
+    "area": "data"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "area": "data"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "area": "data"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "area": "data"
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "area": "data"
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma",
+    "area": "data"
+  },
+  {
+    "id": "drizzle",
+    "name": "Drizzle",
+    "area": "data"
+  },
+  {
+    "id": "sequelize",
+    "name": "Sequelize",
+    "area": "data"
+  },
+  {
+    "id": "pgvector",
+    "name": "pgvector",
+    "area": "data"
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "area": "data"
+  },
+  {
+    "id": "appwrite",
+    "name": "Appwrite",
+    "area": "data"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "area": "data"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "area": "ai"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "area": "ai"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "area": "ai"
+  },
+  {
+    "id": "lm-kit",
+    "name": {
+      "es": "LM-Kit (IA local)",
+      "en": "LM-Kit (local AI)"
+    },
+    "area": "ai"
+  },
+  {
+    "id": "vercel-ai-sdk",
+    "name": "Vercel AI SDK",
+    "area": "ai"
+  },
+  {
+    "id": "vapi",
+    "name": {
+      "es": "Vapi (voz)",
+      "en": "Vapi (voice)"
+    },
+    "area": "ai"
+  },
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "area": "mobile"
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "area": "mobile"
+  },
+  {
+    "id": "nativewind",
+    "name": "NativeWind",
+    "area": "mobile"
+  },
+  {
+    "id": "xunit",
+    "name": "xUnit",
+    "area": "quality"
+  },
+  {
+    "id": "vitest",
+    "name": "Vitest",
+    "area": "quality"
+  },
+  {
+    "id": "jest",
+    "name": "Jest",
+    "area": "quality"
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "area": "quality"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "area": "quality"
+  },
+  {
+    "id": "turborepo",
+    "name": "Turborepo",
+    "area": "quality"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "area": "quality"
+  },
+  {
+    "id": "seo",
+    "name": {
+      "es": "SEO técnico",
+      "en": "Technical SEO"
+    },
+    "area": "quality"
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps",
+    "area": "quality"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "Real Stocks",
+  "group": "learning",
+  "order": 26,
+  "featured": false,
+  "summary": {
+    "es": "Seguimiento de acciones de la bolsa.",
+    "en": "Stock market tracking."
+  },
+  "stack": ["nextjs", "react", "typescript", "mongodb", "tailwind", "shadcn-ui", "react-hook-form"],
+  "repo": "https://github.com/StevenCardona/real-stocks-app",
+  "media": {
+    "cover": null
+  }
+}

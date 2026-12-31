@@ -1,0 +1,279 @@
+{
+  "name": "Ecuestriando",
+  "group": "client",
+  "order": 5,
+  "featured": true,
+  "status": "live",
+  "tagline": {
+    "es": "Un club que transforma vidas a caballo.",
+    "en": "A club that transforms lives on horseback."
+  },
+  "page": {
+    "problem": {
+      "es": "El club tiene programas muy distintos, de la chalanería a la equinoterapia, y cada familia necesita saber cuál es para ella.",
+      "en": "The club has very different programs, from horse training to equine therapy, and each family needs to know which one is for them."
+    },
+    "solution": {
+      "es": "Un sitio cálido y directo que explica cada programa y termina siempre en lo mismo: una conversación por WhatsApp.",
+      "en": "A warm, direct site that explains each program and always ends the same way: a conversation on WhatsApp."
+    },
+    "audience": {
+      "es": "Familias, niños y adultos de Palmira y sus alrededores",
+      "en": "Families, children and adults in Palmira and nearby"
+    },
+    "features": [
+      {
+        "es": "Explica cada programa y a quién le sirve",
+        "en": "Explains each program and who it helps"
+      },
+      {
+        "es": "Muestra la sede, los eventos y la vida del club",
+        "en": "Shows the venue, the events and the life of the club"
+      },
+      {
+        "es": "Abre WhatsApp con el mensaje ya escrito",
+        "en": "Opens WhatsApp with the message already written"
+      },
+      {
+        "es": "Ayuda a encontrar el club en Google",
+        "en": "Helps people find the club on Google"
+      }
+    ],
+    "goal": {
+      "es": "Convertir la curiosidad en una primera clase agendada.",
+      "en": "To turn curiosity into a first class on the calendar."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Sitio público",
+          "en": "Public site"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "Google",
+          "en": "Google"
+        },
+        "detail": {
+          "es": "Mapas y búsqueda",
+          "en": "Maps and search"
+        }
+      },
+      {
+        "name": {
+          "es": "Contacto",
+          "en": "Contact"
+        },
+        "detail": "WhatsApp"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Alguien llega con una duda",
+          "en": "Someone arrives with a question"
+        },
+        "text": {
+          "es": "¿Clases para mi hijo? ¿Equinoterapia? El inicio lo orienta al programa que necesita.",
+          "en": "Classes for my child? Equine therapy? The home page guides them to the program they need."
+        }
+      },
+      {
+        "title": {
+          "es": "Entiende el programa",
+          "en": "They understand the program"
+        },
+        "text": {
+          "es": "Qué es, a quién le sirve, cómo funciona y qué preguntan otras familias.",
+          "en": "What it is, who it helps, how it works and what other families ask."
+        }
+      },
+      {
+        "title": {
+          "es": "Conoce el club",
+          "en": "They get to know the club"
+        },
+        "text": {
+          "es": "La sede, el equipo y los eventos.",
+          "en": "The venue, the team and the events."
+        }
+      },
+      {
+        "title": {
+          "es": "Escribe",
+          "en": "They write"
+        },
+        "text": {
+          "es": "Un toque abre WhatsApp con el mensaje listo.",
+          "en": "One tap opens WhatsApp with the message ready."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Sitio público",
+          "en": "Public site"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Inicio, escuela, equinoterapia, nosotros, eventos y contacto.",
+          "en": "Home, school, equine therapy, about, events and contact."
+        }
+      },
+      {
+        "name": {
+          "es": "Secciones reutilizables",
+          "en": "Reusable sections"
+        },
+        "technology": "React",
+        "text": {
+          "es": "Un catálogo propio de piezas: cada página se arma combinándolas.",
+          "en": "Its own catalog of pieces: each page is built by combining them."
+        }
+      },
+      {
+        "name": {
+          "es": "Contacto y ubicación",
+          "en": "Contact and location"
+        },
+        "technology": {
+          "es": "WhatsApp y Google Maps",
+          "en": "WhatsApp and Google Maps"
+        },
+        "text": {
+          "es": "Al final de cada página, sin formularios.",
+          "en": "At the end of every page, with no forms."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Next.js, React y TypeScript",
+          "en": "Next.js, React and TypeScript"
+        },
+        "use": {
+          "es": "Páginas rápidas que Google puede leer",
+          "en": "Fast pages that Google can read"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes, con el diseño cálido del club",
+          "en": "Styles and components, with the warm design of the club"
+        }
+      },
+      {
+        "names": "TanStack Query",
+        "use": {
+          "es": "Manejo de datos en el navegador",
+          "en": "Data handling in the browser"
+        }
+      },
+      {
+        "names": "Google Maps",
+        "use": {
+          "es": "Cómo llegar al club",
+          "en": "How to get to the club"
+        }
+      },
+      {
+        "names": {
+          "es": "SEO técnico",
+          "en": "Technical SEO"
+        },
+        "use": {
+          "es": "Mapa del sitio, imagen para compartir y datos estructurados",
+          "en": "Sitemap, sharing image and structured data"
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Visible en Google",
+          "en": "Visible on Google"
+        },
+        "text": {
+          "es": "La organización y las preguntas frecuentes van como datos estructurados.",
+          "en": "The organization and the frequent questions are published as structured data."
+        }
+      },
+      {
+        "title": {
+          "es": "Se comparte bien",
+          "en": "It shares well"
+        },
+        "text": {
+          "es": "El enlace muestra su propia imagen en redes y WhatsApp.",
+          "en": "The link shows its own image on social media and WhatsApp."
+        }
+      },
+      {
+        "title": {
+          "es": "Un solo sistema visual",
+          "en": "One visual system"
+        },
+        "text": {
+          "es": "Colores, letras y botones salen del mismo lugar en todo el sitio.",
+          "en": "Colors, type and buttons come from the same place across the site."
+        }
+      }
+    ]
+  },
+  "stack": ["nextjs", "react", "typescript", "tailwind", "shadcn-ui", "tanstack-query", "google-maps", "seo"],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://ecuestriando.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada del sitio de Ecuestriando",
+        "en": "Front page of the Ecuestriando site"
+      }
+    },
+    "phoneCover": "phone.webp",
+    "screenshots": [
+      {
+        "file": "school.webp",
+        "caption": {
+          "es": "La escuela de chalanería y su método, explicados sin tecnicismos.",
+          "en": "The riding school and its method, explained without jargon."
+        },
+        "device": "laptop"
+      },
+      {
+        "file": "phone.webp",
+        "caption": {
+          "es": "La misma calidez en el celular.",
+          "en": "The same warmth on the phone."
+        },
+        "device": "phone"
+      },
+      {
+        "file": "equinotherapy.webp",
+        "caption": {
+          "es": "La equinoterapia, con lo que una familia pregunta primero.",
+          "en": "Equine therapy, starting with what families ask first."
+        },
+        "device": "laptop"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#48240a",
+    "accent": "#ffc487"
+  }
+}

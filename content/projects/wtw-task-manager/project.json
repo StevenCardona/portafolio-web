@@ -1,0 +1,264 @@
+{
+  "name": {
+    "es": "Gestor de tareas",
+    "en": "Task manager"
+  },
+  "group": "lab",
+  "kind": {
+    "es": "Prueba técnica",
+    "en": "Technical test"
+  },
+  "order": 9,
+  "featured": true,
+  "status": "done",
+  "tagline": {
+    "es": "Quién hace qué, y para cuándo.",
+    "en": "Who does what, and by when."
+  },
+  "page": {
+    "problem": {
+      "es": "Un equipo sin tablero reparte tareas por mensajes y pierde de vista lo que está pendiente.",
+      "en": "A team without a board hands out tasks by message and loses sight of what is pending."
+    },
+    "solution": {
+      "es": "Un panel para crear tareas, asignarlas y moverlas hasta terminarlas, con filtros por persona, estado y prioridad.",
+      "en": "A panel to create tasks, assign them and move them until they are done, with filters by person, status and priority."
+    },
+    "audience": {
+      "es": "Equipos internos. Lo hice como prueba técnica para WTW",
+      "en": "Internal teams. I made it as a technical test for WTW"
+    },
+    "features": [
+      {
+        "es": "Crea tareas con prioridad, fecha y etiquetas",
+        "en": "Creates tasks with priority, date and tags"
+      },
+      {
+        "es": "Asigna cada tarea a una persona",
+        "en": "Assigns each task to a person"
+      },
+      {
+        "es": "Avanza de pendiente a en progreso y a completada",
+        "en": "Moves from pending to in progress to completed"
+      },
+      {
+        "es": "Filtra y ordena la lista completa",
+        "en": "Filters and sorts the whole list"
+      }
+    ],
+    "goal": {
+      "es": "Resolver un problema concreto con Angular y .NET, publicado y funcionando.",
+      "en": "To solve a specific problem with Angular and .NET, published and running."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "detail": "Angular"
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": ".NET"
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "SQL Server"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Creas la tarea",
+          "en": "You create the task"
+        },
+        "text": {
+          "es": "Nombre, persona asignada, prioridad, fecha y etiquetas.",
+          "en": "Name, assigned person, priority, date and tags."
+        }
+      },
+      {
+        "title": {
+          "es": "Avanza",
+          "en": "It moves forward"
+        },
+        "text": {
+          "es": "De pendiente a en progreso y luego a completada. No se puede saltar un paso.",
+          "en": "From pending to in progress and then to completed. No step can be skipped."
+        }
+      },
+      {
+        "title": {
+          "es": "Filtras",
+          "en": "You filter"
+        },
+        "text": {
+          "es": "Por persona, estado y prioridad. La vista se conserva al recargar.",
+          "en": "By person, status and priority. The view is kept when you reload."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "technology": "Angular",
+        "text": {
+          "es": "Un módulo para tareas y otro para usuarios.",
+          "en": "One module for tasks and another for users."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": ".NET",
+        "text": {
+          "es": "Recibe la petición y responde siempre con el mismo formato.",
+          "en": "Receives the request and always answers in the same format."
+        }
+      },
+      {
+        "name": {
+          "es": "Servicios",
+          "en": "Services"
+        },
+        "technology": "C#",
+        "text": {
+          "es": "Las reglas y validaciones del negocio.",
+          "en": "The business rules and validations."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": "SQL Server",
+        "text": {
+          "es": "Usuarios y tareas. Prioridad, fecha y etiquetas se guardan como JSON.",
+          "en": "Users and tasks. Priority, date and tags are stored as JSON."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Angular y TypeScript",
+          "en": "Angular and TypeScript"
+        },
+        "use": {
+          "es": "La aplicación web",
+          "en": "The web app"
+        }
+      },
+      {
+        "names": "RxJS",
+        "use": {
+          "es": "Llamadas a la API",
+          "en": "Calls to the API"
+        }
+      },
+      {
+        "names": "Tailwind CSS",
+        "use": {
+          "es": "Estilos",
+          "en": "Styles"
+        }
+      },
+      {
+        "names": {
+          "es": "C# y .NET",
+          "en": "C# and .NET"
+        },
+        "use": {
+          "es": "La API y las reglas",
+          "en": "The API and the rules"
+        }
+      },
+      {
+        "names": {
+          "es": "Entity Framework y SQL Server",
+          "en": "Entity Framework and SQL Server"
+        },
+        "use": {
+          "es": "Datos, migraciones y filtros sobre JSON",
+          "en": "Data, migrations and filters over JSON"
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Capas separadas",
+          "en": "Separate layers"
+        },
+        "text": {
+          "es": "Pantalla, reglas y datos se pueden cambiar por separado.",
+          "en": "Screen, rules and data can be changed independently."
+        }
+      },
+      {
+        "title": {
+          "es": "Errores uniformes",
+          "en": "Uniform errors"
+        },
+        "text": {
+          "es": "La API los devuelve con un formato único y la pantalla los muestra.",
+          "en": "The API returns them in a single format and the screen shows them."
+        }
+      },
+      {
+        "title": {
+          "es": "Publicado",
+          "en": "Published"
+        },
+        "text": {
+          "es": "Web y API están en línea, con la base de datos versionada.",
+          "en": "Web and API are online, with a versioned database."
+        }
+      }
+    ]
+  },
+  "stack": ["angular", "typescript", "dotnet", "entity-framework", "sql-server", "rxjs", "tailwind"],
+  "repo": "https://github.com/StevenCardona/pt-semisenior-wtw-web",
+  "demo": {
+    "kind": "live",
+    "url": "https://pt-semisenior-wtw-web.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Lista de tareas con filtros por usuario, estado y prioridad",
+        "en": "Task list with filters by user, status and priority"
+      }
+    },
+    "screenshots": [
+      {
+        "file": "new.webp",
+        "caption": {
+          "es": "Crear una tarea toma un solo formulario.",
+          "en": "Creating a task takes a single form."
+        },
+        "device": "laptop"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#1a2738",
+    "accent": "#a9cdf5"
+  }
+}

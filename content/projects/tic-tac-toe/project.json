@@ -1,0 +1,18 @@
+{
+  "name": {
+    "es": "Triqui",
+    "en": "Tic-tac-toe"
+  },
+  "group": "learning",
+  "order": 35,
+  "featured": false,
+  "summary": {
+    "es": "Triqui de escritorio, de mis primeros trabajos en Java.",
+    "en": "Desktop tic-tac-toe, one of my first projects in Java."
+  },
+  "stack": ["java"],
+  "repo": "https://github.com/StevenCardona/MiniProyecto2",
+  "media": {
+    "cover": null
+  }
+}

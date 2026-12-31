@@ -1,0 +1,25 @@
+{
+  "name": "Roomify",
+  "group": "learning",
+  "order": 23,
+  "featured": false,
+  "summary": {
+    "es": "De un plano a una imagen de la habitación, con IA.",
+    "en": "From a floor plan to a picture of the room, with AI."
+  },
+  "stack": ["react", "typescript", "react-router", "vite", "tailwind", "docker"],
+  "repo": "https://github.com/StevenCardona/roomify",
+  "demo": {
+    "kind": "live",
+    "url": "https://roomify-ashen-two.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Roomify",
+        "en": "Front page of Roomify"
+      }
+    }
+  }
+}

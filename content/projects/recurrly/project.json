@@ -1,0 +1,15 @@
+{
+  "name": "Recurrly",
+  "group": "learning",
+  "order": 28,
+  "featured": false,
+  "summary": {
+    "es": "Aplicación móvil para seguir suscripciones.",
+    "en": "A mobile app to keep track of subscriptions."
+  },
+  "stack": ["react-native", "expo", "react", "typescript", "nativewind", "clerk"],
+  "repo": "https://github.com/StevenCardona/recurrly-react-native",
+  "media": {
+    "cover": null
+  }
+}

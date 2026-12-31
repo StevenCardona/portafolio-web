@@ -1,0 +1,18 @@
+{
+  "name": {
+    "es": "Buscador de películas",
+    "en": "Movie search"
+  },
+  "group": "learning",
+  "order": 30,
+  "featured": false,
+  "summary": {
+    "es": "Busca películas mientras escribes. Proyecto del curso de React 19.",
+    "en": "Searches movies as you type. A project from the React 19 course."
+  },
+  "stack": ["react", "typescript", "vite", "tailwind"],
+  "repo": "https://github.com/StevenCardona/react-19-course",
+  "media": {
+    "cover": null
+  }
+}

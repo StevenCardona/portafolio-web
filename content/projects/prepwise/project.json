@@ -1,0 +1,383 @@
+{
+  "name": "PrepWise",
+  "group": "product",
+  "order": 3,
+  "featured": true,
+  "status": "done",
+  "tagline": {
+    "es": "Practica la entrevista antes de la entrevista.",
+    "en": "Practice the interview before the interview."
+  },
+  "page": {
+    "problem": {
+      "es": "Prepararse para una prueba técnica con preguntas genéricas no dice si estás listo para la oferta que te interesa.",
+      "en": "Preparing for a technical test with generic questions does not tell you if you are ready for the job you want."
+    },
+    "solution": {
+      "es": "Pegas la oferta real y PrepWise arma una evaluación a su medida. Al terminar te da un puntaje, comentarios por pregunta y una guía de estudio.",
+      "en": "You paste the real job offer and PrepWise builds an assessment around it. At the end you get a score, comments on each question and a study guide."
+    },
+    "audience": {
+      "es": "Desarrolladores que se preparan para una prueba o una entrevista",
+      "en": "Developers preparing for a test or an interview"
+    },
+    "features": [
+      {
+        "es": "Lee la oferta y detecta nivel y tecnologías",
+        "en": "Reads the offer and detects its level and technologies"
+      },
+      {
+        "es": "Combina preguntas abiertas, escritas o dictadas, y cerradas",
+        "en": "Mixes open questions, typed or dictated, with multiple choice"
+      },
+      {
+        "es": "Califica cada respuesta y la comenta",
+        "en": "Grades each answer and comments on it"
+      },
+      {
+        "es": "Compara tu avance entre intentos",
+        "en": "Compares your progress between attempts"
+      }
+    ],
+    "goal": {
+      "es": "Llegar a la entrevista sabiendo qué dominas y qué te falta repasar.",
+      "en": "To reach the interview knowing what you master and what you still need to review."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": ".NET"
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "PostgreSQL"
+      },
+      {
+        "name": {
+          "es": "Evaluación con IA",
+          "en": "AI assessment"
+        },
+        "detail": {
+          "es": "LM-Kit, OpenAI o Anthropic",
+          "en": "LM-Kit, OpenAI or Anthropic"
+        }
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Pegas la oferta",
+          "en": "You paste the offer"
+        },
+        "text": {
+          "es": "La IA detecta nivel, tecnologías e idioma, y tú corriges lo que haga falta.",
+          "en": "The AI detects level, technologies and language, and you correct whatever is needed."
+        }
+      },
+      {
+        "title": {
+          "es": "Eliges la práctica",
+          "en": "You choose the practice"
+        },
+        "text": {
+          "es": "Número de preguntas y mezcla entre abiertas y cerradas.",
+          "en": "Number of questions and the mix of open and multiple choice."
+        }
+      },
+      {
+        "title": {
+          "es": "Respondes",
+          "en": "You answer"
+        },
+        "text": {
+          "es": "Escribes o dictas. Tus respuestas se guardan mientras avanzas.",
+          "en": "You type or dictate. Your answers are saved as you go."
+        }
+      },
+      {
+        "title": {
+          "es": "Recibes tu resultado",
+          "en": "You get your result"
+        },
+        "text": {
+          "es": "Puntaje, comentarios por pregunta, guía de estudio y tu avance entre intentos.",
+          "en": "Score, comments on each question, study guide and your progress between attempts."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Ofertas, evaluaciones y evolución, en español y en inglés.",
+          "en": "Job offers, assessments and progress, in Spanish and English."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": "ASP.NET Core",
+        "text": {
+          "es": "Sesiones, permisos y casos de uso por contexto.",
+          "en": "Sessions, permissions and use cases by context."
+        }
+      },
+      {
+        "name": {
+          "es": "Trabajos en segundo plano",
+          "en": "Background jobs"
+        },
+        "technology": ".NET",
+        "text": {
+          "es": "Generar y calificar toma tiempo: se hace en una cola y la pantalla avisa al terminar.",
+          "en": "Generating and grading take time: they run in a queue and the screen tells you when they finish."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": {
+          "es": "PostgreSQL en Neon",
+          "en": "PostgreSQL on Neon"
+        },
+        "text": {
+          "es": "Ofertas, evaluaciones, respuestas y etiquetas, con búsqueda de texto.",
+          "en": "Offers, assessments, answers and tags, with text search."
+        }
+      },
+      {
+        "name": {
+          "es": "IA",
+          "en": "AI"
+        },
+        "technology": {
+          "es": "LM-Kit, OpenAI o Anthropic",
+          "en": "LM-Kit, OpenAI or Anthropic"
+        },
+        "text": {
+          "es": "Analiza la oferta, crea las preguntas y califica las respuestas.",
+          "en": "Analyzes the offer, writes the questions and grades the answers."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Next.js, React y TypeScript",
+          "en": "Next.js, React and TypeScript"
+        },
+        "use": {
+          "es": "Las pantallas y la navegación",
+          "en": "Screens and navigation"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes",
+          "en": "Styles and components"
+        }
+      },
+      {
+        "names": "TanStack Query",
+        "use": {
+          "es": "Datos de la API y espera de los trabajos en curso",
+          "en": "Data from the API and waiting for running jobs"
+        }
+      },
+      {
+        "names": {
+          "es": "React Hook Form y Zod",
+          "en": "React Hook Form and Zod"
+        },
+        "use": {
+          "es": "Formularios y validación",
+          "en": "Forms and validation"
+        }
+      },
+      {
+        "names": "Recharts",
+        "use": {
+          "es": "La gráfica de evolución",
+          "en": "The progress chart"
+        }
+      },
+      {
+        "names": "i18n",
+        "use": {
+          "es": "Español e inglés",
+          "en": "Spanish and English"
+        }
+      },
+      {
+        "names": {
+          "es": "Entity Framework y PostgreSQL",
+          "en": "Entity Framework and PostgreSQL"
+        },
+        "use": {
+          "es": "Datos, búsqueda y migraciones",
+          "en": "Data, search and migrations"
+        }
+      },
+      {
+        "names": {
+          "es": "Scalar y Serilog",
+          "en": "Scalar and Serilog"
+        },
+        "use": {
+          "es": "Documentación de la API y registro de lo que ocurre",
+          "en": "API documentation and a log of what happens"
+        }
+      }
+    ],
+    "ai": [
+      {
+        "title": {
+          "es": "Analiza la oferta",
+          "en": "It analyzes the offer"
+        },
+        "text": {
+          "es": "Cada dato que detecta lleva un nivel de confianza.",
+          "en": "Each detail it detects carries a confidence level."
+        }
+      },
+      {
+        "title": {
+          "es": "Crea las preguntas",
+          "en": "It writes the questions"
+        },
+        "text": {
+          "es": "Según el nivel, el enfoque y las tecnologías de esa oferta.",
+          "en": "Based on the level, focus and technologies of that offer."
+        }
+      },
+      {
+        "title": {
+          "es": "Califica y explica",
+          "en": "It grades and explains"
+        },
+        "text": {
+          "es": "Un puntaje de 0 a 100 y un comentario por respuesta.",
+          "en": "A score from 0 to 100 and a comment for each answer."
+        }
+      },
+      {
+        "title": {
+          "es": "Arma la guía",
+          "en": "It builds the guide"
+        },
+        "text": {
+          "es": "Temas por reforzar y conceptos para buscar.",
+          "en": "Topics to strengthen and concepts to look up."
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Pruebas automáticas",
+          "en": "Automated tests"
+        },
+        "text": {
+          "es": "xUnit para reglas, casos de uso y seguridad, y Vitest para la web.",
+          "en": "xUnit for rules, use cases and security, and Vitest for the web."
+        }
+      },
+      {
+        "title": {
+          "es": "Sin pistas",
+          "en": "No hints"
+        },
+        "text": {
+          "es": "Las respuestas correctas no salen de la API hasta terminar la evaluación.",
+          "en": "The right answers do not leave the API until the assessment is finished."
+        }
+      },
+      {
+        "title": {
+          "es": "La oferta es solo texto",
+          "en": "The offer is just text"
+        },
+        "text": {
+          "es": "Lo que alguien pega se trata como dato, nunca como una orden para la IA.",
+          "en": "What someone pastes is treated as data, never as an order to the AI."
+        }
+      },
+      {
+        "title": {
+          "es": "Uso controlado",
+          "en": "Controlled use"
+        },
+        "text": {
+          "es": "Límites por persona para que nadie sature la IA.",
+          "en": "Limits per person so that nobody overloads the AI."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "dotnet",
+    "postgresql",
+    "openai",
+    "anthropic",
+    "lm-kit",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-hook-form",
+    "zod",
+    "i18n",
+    "recharts",
+    "entity-framework",
+    "neon",
+    "api-docs",
+    "serilog",
+    "xunit",
+    "vitest"
+  ],
+  "repo": "https://github.com/StevenCardona/prepwise",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Diseño del inicio de PrepWise con ofertas y evolución",
+        "en": "Design of the PrepWise home with job offers and progress"
+      },
+      "isDesign": true
+    },
+    "screenshots": []
+  },
+  "theme": {
+    "surface": "#0a3830",
+    "accent": "#84dcc6"
+  }
+}

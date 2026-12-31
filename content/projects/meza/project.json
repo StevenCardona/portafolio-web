@@ -1,0 +1,361 @@
+{
+  "name": "Meza",
+  "group": "lab",
+  "order": 8,
+  "featured": true,
+  "status": "in-progress",
+  "tagline": {
+    "es": "La sala y la cocina en la misma página.",
+    "en": "The dining room and the kitchen on the same page."
+  },
+  "page": {
+    "problem": {
+      "es": "En los restaurantes pequeños el pedido viaja de voz o en papel. Se pierde, se demora o llega mal a la cocina.",
+      "en": "In small restaurants the order travels by voice or on paper. It gets lost, is delayed or reaches the kitchen wrong."
+    },
+    "solution": {
+      "es": "El mesero toma el pedido en el celular y la cocina lo ve al instante. El administrador maneja mesas y personal desde la web.",
+      "en": "The waiter takes the order on the phone and the kitchen sees it instantly. The administrator manages tables and staff from the web."
+    },
+    "audience": {
+      "es": "Restaurantes pequeños: administración, meseros y cocina",
+      "en": "Small restaurants: management, waiters and kitchen"
+    },
+    "features": [
+      {
+        "es": "Muestra qué mesas están libres, ocupadas o en limpieza",
+        "en": "Shows which tables are free, taken or being cleaned"
+      },
+      {
+        "es": "Lleva cada pedido de la mesa a la cocina",
+        "en": "Takes each order from the table to the kitchen"
+      },
+      {
+        "es": "Avisa cuando una ronda está lista",
+        "en": "Lets you know when a round is ready"
+      },
+      {
+        "es": "Controla el ingreso y los permisos del personal",
+        "en": "Controls staff check-in and permissions"
+      }
+    ],
+    "goal": {
+      "es": "Que un pedido no dependa de la memoria de nadie.",
+      "en": "For no order to depend on anyone's memory."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "App móvil",
+          "en": "Mobile app"
+        },
+        "detail": "React Native"
+      },
+      {
+        "name": {
+          "es": "Panel web",
+          "en": "Web panel"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "APIs",
+          "en": "APIs"
+        },
+        "detail": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "PostgreSQL"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "El equipo entra a su turno",
+          "en": "The team starts its shift"
+        },
+        "text": {
+          "es": "Cada empleado inicia sesión y confirma su ingreso.",
+          "en": "Each employee signs in and confirms their arrival."
+        }
+      },
+      {
+        "title": {
+          "es": "El mesero toma el pedido",
+          "en": "The waiter takes the order"
+        },
+        "text": {
+          "es": "Asigna la mesa y arma la orden desde el celular.",
+          "en": "They assign the table and build the order from the phone."
+        }
+      },
+      {
+        "title": {
+          "es": "La cocina la recibe",
+          "en": "The kitchen receives it"
+        },
+        "text": {
+          "es": "Aparece al instante, la prepara y marca la ronda como lista.",
+          "en": "It appears instantly, they prepare it and mark the round as ready."
+        }
+      },
+      {
+        "title": {
+          "es": "El administrador ve todo",
+          "en": "The administrator sees everything"
+        },
+        "text": {
+          "es": "Mesas, personal, menú y pedidos desde la web.",
+          "en": "Tables, staff, menu and orders from the web."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación móvil",
+          "en": "Mobile app"
+        },
+        "technology": {
+          "es": "React Native y Expo",
+          "en": "React Native and Expo"
+        },
+        "text": {
+          "es": "Un panel para meseros y otro para cocina.",
+          "en": "One panel for waiters and another for the kitchen."
+        }
+      },
+      {
+        "name": {
+          "es": "Panel web",
+          "en": "Web panel"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Empleados, mesas, menú, pedidos, pagos y permisos.",
+          "en": "Employees, tables, menu, orders, payments and permissions."
+        }
+      },
+      {
+        "name": {
+          "es": "Servicio de acceso",
+          "en": "Access service"
+        },
+        "technology": {
+          "es": "Node y Express",
+          "en": "Node and Express"
+        },
+        "text": {
+          "es": "Usuarios, roles, permisos y contraseñas.",
+          "en": "Users, roles, permissions and passwords."
+        }
+      },
+      {
+        "name": {
+          "es": "Servicio del restaurante",
+          "en": "Restaurant service"
+        },
+        "technology": {
+          "es": "Node, Express y Socket.IO",
+          "en": "Node, Express and Socket.IO"
+        },
+        "text": {
+          "es": "Mesas y pedidos, con avisos en tiempo real.",
+          "en": "Tables and orders, with real-time alerts."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": "PostgreSQL",
+        "text": {
+          "es": "Una sola base, con sus cambios controlados desde un único paquete.",
+          "en": "A single database, with its changes controlled from one package."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "React Native, Expo y NativeWind",
+          "en": "React Native, Expo and NativeWind"
+        },
+        "use": {
+          "es": "La aplicación móvil y sus estilos",
+          "en": "The mobile app and its styles"
+        }
+      },
+      {
+        "names": {
+          "es": "Next.js y React",
+          "en": "Next.js and React"
+        },
+        "use": {
+          "es": "El panel web",
+          "en": "The web panel"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes de la web",
+          "en": "Styles and components of the web"
+        }
+      },
+      {
+        "names": {
+          "es": "TanStack Query y Zustand",
+          "en": "TanStack Query and Zustand"
+        },
+        "use": {
+          "es": "Datos de las APIs y sesión",
+          "en": "Data from the APIs and session"
+        }
+      },
+      {
+        "names": {
+          "es": "React Hook Form y Zod",
+          "en": "React Hook Form and Zod"
+        },
+        "use": {
+          "es": "Formularios y contratos compartidos",
+          "en": "Forms and shared contracts"
+        }
+      },
+      {
+        "names": "Socket.IO",
+        "use": {
+          "es": "Avisos entre sala, cocina y administración",
+          "en": "Alerts between dining room, kitchen and management"
+        }
+      },
+      {
+        "names": {
+          "es": "Prisma y PostgreSQL",
+          "en": "Prisma and PostgreSQL"
+        },
+        "use": {
+          "es": "Datos y migraciones",
+          "en": "Data and migrations"
+        }
+      },
+      {
+        "names": {
+          "es": "JWT y Resend",
+          "en": "JWT and Resend"
+        },
+        "use": {
+          "es": "Sesión y correo para recuperar la contraseña",
+          "en": "Session and password recovery email"
+        }
+      },
+      {
+        "names": "Turborepo",
+        "use": {
+          "es": "Web, servicios y paquetes en un mismo repositorio",
+          "en": "Web, services and packages in one repository"
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Permisos por rol",
+          "en": "Permissions by role"
+        },
+        "text": {
+          "es": "Mesero, cocina y administración ven solo lo que les corresponde.",
+          "en": "Waiters, kitchen and management see only what concerns them."
+        }
+      },
+      {
+        "title": {
+          "es": "Un solo contrato",
+          "en": "A single contract"
+        },
+        "text": {
+          "es": "La web y los servicios comparten los mismos tipos y validaciones.",
+          "en": "The web and the services share the same types and validations."
+        }
+      },
+      {
+        "title": {
+          "es": "Sesión segura",
+          "en": "Safe session"
+        },
+        "text": {
+          "es": "Si la sesión vence, la aplicación se desconecta y limpia los datos.",
+          "en": "If the session expires, the app disconnects and clears the data."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "react-native",
+    "expo",
+    "nextjs",
+    "react",
+    "typescript",
+    "express",
+    "postgresql",
+    "prisma",
+    "socket-io",
+    "nativewind",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "zustand",
+    "react-hook-form",
+    "zod",
+    "jwt",
+    "resend",
+    "turborepo"
+  ],
+  "repo": "https://github.com/StevenCardona/meza-mobile-app",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Aplicación móvil de Meza: mesas y pedidos activos",
+        "en": "Meza mobile app: tables and active orders"
+      }
+    },
+    "screenshots": [
+      {
+        "file": "phone-tables.webp",
+        "caption": {
+          "es": "El mesero ve todas las mesas y las asigna.",
+          "en": "The waiter sees every table and assigns them."
+        },
+        "device": "phone"
+      },
+      {
+        "file": "phone-kitchen.webp",
+        "caption": {
+          "es": "La cocina recibe la ronda y avisa cuando está lista.",
+          "en": "The kitchen receives the round and says when it is ready."
+        },
+        "device": "phone"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#3b1447",
+    "accent": "#efb5ff"
+  }
+}

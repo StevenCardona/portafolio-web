@@ -1,0 +1,182 @@
+{
+  "career": [
+    {
+      "organization": "Plataforma Tecnológica (Platec)",
+      "place": {
+        "es": "Cali, híbrido",
+        "en": "Cali, hybrid"
+      },
+      "roles": [
+        {
+          "title": {
+            "es": "Ingeniero de Software Full-Stack",
+            "en": "Full-Stack Software Engineer"
+          },
+          "start": "2026-04",
+          "end": null,
+          "summary": {
+            "es": "Mantengo más de cinco portales para clientes y llevo cada requerimiento de la conversación a producción.",
+            "en": "I maintain more than five client portals and take each requirement from the first conversation to production."
+          },
+          "highlights": [
+            {
+              "es": "Nuevas funcionalidades con React, Angular, Node.js y .NET",
+              "en": "New features with React, Angular, Node.js and .NET"
+            },
+            {
+              "es": "Diagnóstico y corrección de errores en producción",
+              "en": "Diagnosing and fixing production bugs"
+            },
+            {
+              "es": "Prototipos web y móviles con IA para validar ideas temprano",
+              "en": "AI-made web and mobile prototypes to validate ideas early"
+            }
+          ],
+          "tools": ["React", "Angular", "Node.js", ".NET", "SQL Server"]
+        },
+        {
+          "title": {
+            "es": "Ingeniero de Software",
+            "en": "Software Engineer"
+          },
+          "start": "2022-06",
+          "end": "2026-03",
+          "summary": {
+            "es": "Lideré la migración de un producto insignia de la empresa y diseñé APIs REST para clientes y equipos internos.",
+            "en": "I led the migration of the company's flagship product and designed REST APIs for clients and internal teams."
+          },
+          "highlights": [
+            {
+              "es": "Mejor experiencia, rendimiento y mantenibilidad tras la migración",
+              "en": "Better experience, performance and maintainability after the migration"
+            },
+            {
+              "es": "APIs públicas y privadas para clientes y equipos internos",
+              "en": "Public and private APIs for clients and internal teams"
+            },
+            {
+              "es": "Arquitectura definida junto a producto, soporte y diseño",
+              "en": "Architecture defined with product, support and design"
+            }
+          ],
+          "tools": ["C#", "ASP.NET Core", "Entity Framework", "SQL Server"]
+        }
+      ]
+    },
+    {
+      "organization": "AntoEcom LLC",
+      "place": {
+        "es": "Remoto, en paralelo a la ingeniería",
+        "en": "Remote, alongside engineering"
+      },
+      "roles": [
+        {
+          "title": {
+            "es": "Appointment Setter y Closer",
+            "en": "Appointment Setter and Closer"
+          },
+          "start": "2025-08",
+          "end": "2026-01",
+          "summary": {
+            "es": "Atendí las llamadas de venta de un programa de mentoría.",
+            "en": "I handled the sales calls of a mentoring program."
+          },
+          "highlights": [
+            {
+              "es": "Más de USD 8.000 en membresías nuevas",
+              "en": "More than USD 8,000 in new memberships"
+            },
+            {
+              "es": "Cerca de USD 6.000 en renovaciones",
+              "en": "Around USD 6,000 in renewals"
+            }
+          ],
+          "tools": []
+        },
+        {
+          "title": {
+            "es": "Customer Success y Program Manager",
+            "en": "Customer Success and Program Manager"
+          },
+          "start": "2024-12",
+          "end": "2026-01",
+          "summary": {
+            "es": "Lideré la experiencia de los estudiantes y automaticé la operación del programa.",
+            "en": "I led the student experience and automated the program's operations."
+          },
+          "highlights": [
+            {
+              "es": "Acompañamiento de cada estudiante, de la inscripción a la salida",
+              "en": "Support for each student, from enrollment to offboarding"
+            },
+            {
+              "es": "Eventos presenciales y seguimiento del grupo",
+              "en": "In-person events and follow-up of the group"
+            }
+          ],
+          "tools": ["n8n", "Zapier", "Airtable", "Slack", "WhatsApp"]
+        }
+      ]
+    },
+    {
+      "organization": "Globant",
+      "place": {
+        "es": "Remoto, contrato temporal",
+        "en": "Remote, temporary contract"
+      },
+      "roles": [
+        {
+          "title": "Test Automation Engineer (QA)",
+          "start": "2022-03",
+          "end": "2022-05",
+          "summary": {
+            "es": "Automaticé pruebas de interfaz, API y móvil para aplicaciones de Disney y ESPN.",
+            "en": "I automated UI, API and mobile tests for Disney and ESPN apps."
+          },
+          "highlights": [
+            {
+              "es": "Integración continua en equipos ágiles distribuidos",
+              "en": "Continuous integration in distributed agile teams"
+            }
+          ],
+          "tools": ["Selenium", "Cypress", "Rest Assured", "Appium", "Jenkins", "GitHub Actions"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": {
+        "es": "Tecnólogo en Análisis y Desarrollo de Software",
+        "en": "Software Analysis and Development Technologist"
+      },
+      "organization": "Universidad del Valle",
+      "place": "Cali",
+      "start": 2021,
+      "end": 2024
+    },
+    {
+      "title": {
+        "es": "Curso de Desarrollo de Software",
+        "en": "Software Development Course"
+      },
+      "organization": "Universidad Pontificia Bolivariana",
+      "place": {
+        "es": "virtual",
+        "en": "online"
+      },
+      "start": 2021,
+      "end": 2021
+    },
+    {
+      "title": {
+        "es": "Técnico en Sistemas",
+        "en": "Systems Technician"
+      },
+      "organization": "SENA",
+      "place": "Cali",
+      "start": 2018,
+      "end": 2020
+    }
+  ]
+}

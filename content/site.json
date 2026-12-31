@@ -1,0 +1,79 @@
+{
+  "name": "Steven Cardona",
+  "role": {
+    "es": "Ingeniero de Software Full-Stack",
+    "en": "Full-Stack Software Engineer"
+  },
+  "phrase": {
+    "es": "Diseño y construyo aplicaciones web completas con React y .NET, y uso IA para resolver problemas reales.",
+    "en": "I design and build complete web applications with React and .NET, and use AI to solve real problems."
+  },
+  "availability": {
+    "es": "Abierto a nuevos proyectos y oportunidades full stack.",
+    "en": "Open to new projects and full-stack roles."
+  },
+  "facts": [
+    {
+      "title": {
+        "es": "+4 años",
+        "en": "4+ years"
+      },
+      "text": {
+        "es": "de experiencia",
+        "en": "of experience"
+      }
+    },
+    {
+      "title": {
+        "es": "+5 portales",
+        "en": "5+ portals"
+      },
+      "text": {
+        "es": "de clientes a mi cargo",
+        "en": "for clients in my care"
+      }
+    },
+    {
+      "title": {
+        "es": "React y .NET",
+        "en": "React and .NET"
+      },
+      "text": {
+        "es": "también Angular y Node.js",
+        "en": "also Angular and Node.js"
+      }
+    },
+    {
+      "title": {
+        "es": "IA en productos",
+        "en": "AI in products"
+      },
+      "text": {
+        "es": "documentos, voz y chat",
+        "en": "documents, voice and chat"
+      }
+    },
+    {
+      "title": {
+        "es": "Inglés B2",
+        "en": "English B2"
+      },
+      "text": {
+        "es": "profesional",
+        "en": "professional"
+      }
+    }
+  ],
+  "contact": {
+    "email": "stevencardona.2021@gmail.com",
+    "github": "https://github.com/StevenCardona",
+    "linkedin": "https://www.linkedin.com/in/stevencardona/",
+    "whatsapp": {
+      "number": "573118489480",
+      "message": {
+        "es": "Hola Steven, vi tu portafolio y me gustaría hablar contigo.",
+        "en": "Hi Steven, I saw your portfolio and I would like to talk with you."
+      }
+    }
+  }
+}

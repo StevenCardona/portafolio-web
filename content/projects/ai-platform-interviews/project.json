@@ -1,0 +1,37 @@
+{
+  "name": "AI Platform Interviews",
+  "group": "learning",
+  "order": 20,
+  "featured": false,
+  "summary": {
+    "es": "Entrevistas de práctica con un agente de voz.",
+    "en": "Practice interviews with a voice agent."
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "firebase",
+    "gemini",
+    "vercel-ai-sdk",
+    "vapi",
+    "tailwind",
+    "shadcn-ui",
+    "react-hook-form",
+    "zod"
+  ],
+  "repo": "https://github.com/StevenCardona/ai-platform-interviews",
+  "demo": {
+    "kind": "live",
+    "url": "https://ai-platform-interviews.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Acceso a la plataforma de entrevistas",
+        "en": "Sign-in screen of the interview platform"
+      }
+    }
+  }
+}
