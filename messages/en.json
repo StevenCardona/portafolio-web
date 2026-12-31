@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "Steven Cardona — Full-Stack Software Engineer · React and .NET",
+    "description": "Full-Stack Software Engineer with over 4 years building enterprise portals with React, .NET, Angular and Node.js, from requirements to production."
+  },
+  "common": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "label": "Main",
+    "projects": "Projects",
+    "contact": "Contact",
+    "email": "Email",
+    "otherLanguage": "Español",
+    "switchLanguage": "View in Spanish"
+  },
+  "hero": {
+    "role": "Full-Stack Software Engineer",
+    "phrase": "I design and build complete web applications with React and .NET, and use AI to solve real problems."
+  },
+  "projects": {
+    "title": "Projects"
+  },
+  "contact": {
+    "title": "Let's talk",
+    "whatsappMessage": "Hi Steven, I saw your portfolio and I would like to talk with you."
+  },
+  "footer": {
+    "aiNotice": "The studio scene was generated with AI. The projects are real."
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "text": "The link may have changed. You can reach all my projects from the home page.",
+    "goHome": "Go to the home page"
+  }
+}
