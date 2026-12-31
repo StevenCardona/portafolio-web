@@ -10,7 +10,8 @@ How images and videos are prepared, named, sized and checked. What each asset is
 assets-src/                         NOT in git: originals as delivered
   studio/                           the only lossless copy of the approved scene, and its prompts
 public/
-  media/studio/                     scene, person, backgrounds and dawn, in two sizes (FE-03)
+  media/studio/                     scene and person, in two sizes; backgrounds and dawn (FE-07)
+  media/ai-tools/                   logos of the AI tools
   media/projects/<slug>/            captures; preview.mp4 + preview.webm + poster when they exist
   documents/cv/  documents/certificates/
   flags/
@@ -28,7 +29,7 @@ Originals stay out of git (they are large); only optimised outputs are committed
 
 ## 3. The studio
 
-The scene has two layers in the pixels of the original (2576 × 1446): the room with its monitors made transparent, and the person. The monitors were generated in flat blue so a script can cut them. FE-03 moves that script to `scripts/` and writes each picture in two sizes, large and phone.
+The scene has two layers in the pixels of the original (2576 × 1446): the room with its monitors made transparent, and the person. The monitors were generated in flat blue so a script can cut them. `scripts/buildStudioImages.mjs` cuts them from `assets-src/studio/` and writes each layer as AVIF in two sizes, large and phone.
 
 If the scene is ever generated again, the monitor corners in the `Studio` code change with it.
 
@@ -36,7 +37,8 @@ If the scene is ever generated again, the monitor corners in the `Studio` code c
 
 | Kind | Format | Width | Max weight |
 | --- | --- | --- | --- |
-| Studio layer | WebP with transparency | 2576, and a smaller one for phones | 200 KB each |
+| Studio layer | AVIF with transparency | 2576, and a smaller one for phones | 200 KB each |
+| Logo | SVG; WebP at 256 if the SVG has filters, which are drawn again on every zoom | — | 10 KB |
 | Background | WebP | 1920 | 80 KB |
 | Project capture | WebP or AVIF | 1440 (next/image makes the smaller ones) | 150 KB |
 | Certificate | PDF, or WebP at 1600 | — | 1 MB |
@@ -56,4 +58,4 @@ ffmpeg -i raw.mp4 -ss <start> -t <duration> -an -vf "scale=1280:-2:flags=lanczos
 
 ## 6. Weight check (`npm run assets:check`, from FE-03)
 
-Compares every file in `public/media` with the table of §4 and fails if one is over its limit. Runs in CI.
+Compares every file in `public/media` with §4 and §5 and fails if one is over its limit, or if its folder has none. Runs in CI. Limits: `scripts/checkMediaWeight.mjs`.

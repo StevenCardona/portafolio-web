@@ -22,7 +22,7 @@ The home is complete, from the night of the hero to the dawn of "Hablemos", over
 - [ ] 2. Career.
 - [ ] 3. Studies and certificates.
 - [ ] 4. Contact.
-- [ ] 5. Continuous background over the whole home.
+- [ ] 5. Continuous background over the whole home (`Scenery`, moved here from FE-03: the hero does not use it).
 - [ ] 6. Phone and reduced motion; measure.
 
 ## Acceptance criteria

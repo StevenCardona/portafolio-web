@@ -19,10 +19,10 @@ Same module idea as PrepWise, CarLedger and Unblock (routes only in `app/`, one 
 | Layer | Choice | Notes |
 | --- | --- | --- |
 | Framework | Next.js 16 (App Router) + TypeScript strict | All routes prerendered. Docs of the installed version: `node_modules/next/dist/docs` |
-| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components |
+| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components. CSS Modules for the hero, the studio and what its monitors show, which are measured in pixels of the picture |
 | Fonts | `next/font/local` (Archivo and JetBrains Mono, latin subset) | Files in `src/app/fonts/` |
 | Languages | next-intl, `localePrefix: 'as-needed'` | es at `/`, en at `/en` (D-05); switch with flags (D-25) |
-| Motion (FE-03) | GSAP + ScrollTrigger + SplitText + Flip + `@gsap/react` · Lenis | One engine (D-06) |
+| Motion (FE-03) | GSAP + ScrollTrigger · Lenis; Flip and SplitText when a section uses them | One engine (D-06), loaded after the page (D-46) |
 | Content (FE-02) | `src/content/` (fs + zod) | D-03, D-36 |
 | Icons | `simple-icons` (brands) + `lucide-react` (interface) | Imported one by one. Simple Icons has no LinkedIn: its path is in `BrandIcon` |
 | Tests | Vitest · Playwright with axe | — |
@@ -51,7 +51,8 @@ src/
     career/  studies/  contact/  FE-07
   shared/
     layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch
-    motion/                    gsapSetup, SmoothScroll, Studio, Scenery, reveals (FE-03)
+    motion/                    gsapSetup, mediaQueries, useLazyMotion, SmoothScroll (FE-03)
+    studio/                    Studio, its geometry and its camera (FE-03)
     components/                pieces used by two or more modules: ProjectActions, TechnologyBadges, BrandIcon
     seo/                       buildMetadata, siteUrl
   content/                     loader + schemas + one function per file (FE-02)

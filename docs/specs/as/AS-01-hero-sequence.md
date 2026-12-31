@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | In progress |
+| Status | Done |
 | Branch | `spec/as-01-hero-sequence` |
 | Depends on | GH-01 (ffmpeg installed); FE-00 for the final background colour (can start with the proposed `#0A0A0B`) |
 | Repos touched | this repo |
@@ -18,12 +18,12 @@ The night studio picture (with the person, empty, and at dawn), cut into light l
 - [x] 1. Generate the three pictures with free credits; prompts in knowledge base 07 §3.
 - [x] 2. Cut the layers: studio with transparent monitors, person, dawn, three section backgrounds.
 - [x] 3. Prove the camera on desktop and phone in `docs/design/wireframes/home.html`.
-- [ ] 4. Steven approves the scene.
-- [ ] 5. FE-03: move the cutting script to `scripts/` and the final files to `public/media/studio/`, with a smaller size for phones.
+- [x] 4. Steven approves the scene.
+- [x] 5. FE-03: move the cutting script to `scripts/` and the final files to `public/media/studio/`, with a smaller size for phones.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Steven approves the scene in the wireframe.
+- [x] AC1 — Steven approves the scene in the wireframe.
 - [x] AC2 — No recognisable city, face, text or logo in the pictures.
 - [x] AC3 — Hero layers weigh ≤ 0.5 MB (studio 0.31 MB + person 0.05 MB).
 - [x] AC4 — No source picture inside `public/`.
@@ -35,6 +35,8 @@ With reduced motion the scene is still and the captions are listed below it.
 ## Follow-ups
 
 ## Close-out
+
+2026-12-31. Steven approved the scene with the third version of the wireframes. FE-03 cuts it with `scripts/buildStudioImages.mjs` into AVIF: 195 KB on desktop and 78 KB on phones for the two layers. The backgrounds and the dawn picture are cut in FE-07, which uses them.
 
 ### First version, discarded
 
