@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | In progress (built and verified; waiting for Steven's review) |
+| Status | Done |
 | Branch | `spec/fe-01-foundation` |
 | Depends on | FE-00 |
 | Repos touched | this repo; the GitHub repo is created at the end, with Steven's OK |
