@@ -6,16 +6,16 @@ Recipes for the Next.js app. Process: [`../../../AGENTS.md`](../../../AGENTS.md)
 
 ## Before any change
 
-Read [`architecture.md`](architecture.md) → the knowledge base file of the section (05 and 06) → [`../../design/DESIGN.md`](../../design/DESIGN.md) → the FE-00 storyboard frame of the section → the active spec.
+Read [`architecture.md`](architecture.md) → the knowledge base file of the section (05 and 06) → [`../../design/DESIGN.md`](../../design/DESIGN.md) → the section in the approved [wireframes](../../design/wireframes/index.html) → the active spec.
 
 ## Running it
 
 ```bash
 npm run dev          # http://localhost:3004 (es) · http://localhost:3004/en
-npm run build && npx next start -p 3004   # production build, needed for Lighthouse and motion checks
+npm run build && npm run start   # production build, needed for Lighthouse and motion checks
 ```
 
-A phone on the same Wi-Fi opens `http://<PC IP>:3004` (allowed dev origins in `next.config.ts`).
+A phone on the same Wi-Fi opens `http://<PC IP>:3004` (use the production build: the development server only answers to `localhost`).
 
 ## Adding a section
 
@@ -34,7 +34,7 @@ A phone on the same Wi-Fi opens `http://<PC IP>:3004` (allowed dev origins in `n
 - Motion primitive reused by 2+ sections → `shared/motion/`.
 - Server component by default; `'use client'` only if it needs state, effects, refs to DOM for animation, or browser APIs.
 
-## Adding a media-driven element (video, image, frames)
+## Adding an image or a video
 
 1. Asset prepared with the pipeline ([`../assets/pipeline.md`](../assets/pipeline.md)) and within budget (`npm run assets:check`).
 2. Images through `next/image` with `sizes` set; posters with `priority` only for the hero.
@@ -42,7 +42,7 @@ A phone on the same Wi-Fi opens `http://<PC IP>:3004` (allowed dev origins in `n
 
 ## UI checklist (every frontend spec)
 
-- [ ] Matches the FE-00 storyboard and DESIGN.md tokens; no hex in components
+- [ ] Matches the approved wireframe and DESIGN.md tokens; no hex in components
 - [ ] Every interactive element has hover, focus-visible, active and disabled states
 - [ ] Perfect at 360, 768, 1024, 1440 and 1920 px
 - [ ] All UI text from messages files, in es and en; project text from content

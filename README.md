@@ -4,8 +4,19 @@
 
 | | |
 | --- | --- |
-| Stack | Next.js (App Router) · TypeScript · Tailwind CSS 4 · GSAP (ScrollTrigger, SplitText) · Lenis · next-intl (es/en) · content in versioned JSON + MDX files (no backend) |
-| Status | Design approved (2026-12-31): open [`docs/design/wireframes/index.html`](docs/design/wireframes/index.html). No site code yet. Progress: [`docs/specs/README.md`](docs/specs/README.md) |
+| Stack | Next.js (App Router) · TypeScript · Tailwind CSS 4 · GSAP (ScrollTrigger, SplitText) · Lenis · next-intl (es/en) · content in versioned JSON files (no backend) |
+| Status | Design approved (2026-12-31): open [`docs/design/wireframes/index.html`](docs/design/wireframes/index.html). The site is being built. Progress: [`docs/specs/README.md`](docs/specs/README.md) |
+
+## Run it
+
+Node 26 (see `.nvmrc`).
+
+```bash
+npm install
+npm run dev      # http://localhost:3004
+```
+
+Every other command: [`AGENTS.md`](AGENTS.md) §9.
 
 ## Documentation map
 

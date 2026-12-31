@@ -19,7 +19,7 @@ The night studio picture (with the person, empty, and at dawn), cut into light l
 - [x] 2. Cut the layers: studio with transparent monitors, person, dawn, three section backgrounds.
 - [x] 3. Prove the camera on desktop and phone in `docs/design/wireframes/home.html`.
 - [ ] 4. Steven approves the scene.
-- [ ] 5. FE-01: move the cutting script to `scripts/` and the final files to `public/media/studio/`, with a smaller size for phones.
+- [ ] 5. FE-03: move the cutting script to `scripts/` and the final files to `public/media/studio/`, with a smaller size for phones.
 
 ## Acceptance criteria
 

@@ -72,7 +72,7 @@ Los textos de cada proyecto son campos cortos en `project.json`; agregar un proy
 
 ## 5. Idiomas y textos
 
-- Español por defecto en `/`; inglés en `/en/...`. El primer idioma no se adivina ni se redirige: la URL manda (mejor para SEO). Un aviso discreto ofrece la versión en inglés si el navegador está en inglés `[decidir en FE-01 si vale la pena]`.
+- Español por defecto en `/`; inglés en `/en/...`. El primer idioma no se adivina ni se redirige: la URL manda (mejor para SEO). No hay aviso para cambiar: la bandera de la barra siempre está a la vista.
 - Textos de la interfaz (botones, etiquetas, menús): `messages/es.json` y `messages/en.json`.
 - Textos de proyectos: `content/` (campos `{ "es": "...", "en": "..." }`).
 - Tono: el de [`02-perfil-profesional.md`](02-perfil-profesional.md) §7. Frases cortas; en inglés natural, no traducción literal.
@@ -105,4 +105,4 @@ Los textos de cada proyecto son campos cortos en `project.json`; agregar un proy
 | `common.skipToContent` | Saltar al contenido | Skip to content |
 | `notFound.title` | Esta página no existe | This page doesn't exist |
 
-La lista completa se cierra en FE-01 y FE-04…FE-08.
+La lista completa son `messages/es.json` y `messages/en.json`, y crece con cada sección (FE-03 a FE-07).

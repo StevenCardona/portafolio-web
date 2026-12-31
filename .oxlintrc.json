@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc", "nextjs", "import", "jsx-a11y"],
+  "ignorePatterns": [".next/**", "next-env.d.ts", "docs/**", "playwright-report/**", "test-results/**"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/no-danger": "error",
+    "curly": ["error", "all"],
+    "no-nested-ternary": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/consistent-type-definitions": ["error", "type"]
+  },
+  "overrides": [{ "files": ["src/types/**"], "rules": { "typescript/consistent-type-definitions": "off" } }]
+}
