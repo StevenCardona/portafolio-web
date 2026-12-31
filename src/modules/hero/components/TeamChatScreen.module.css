@@ -1,0 +1,296 @@
+/* The colours are those of a team chat, not of the site */
+.chat {
+  display: grid;
+  grid-template-columns: 46px 168px minmax(0, 1fr);
+  height: 100%;
+  background: #1a1d21;
+  color: #d1d2d3;
+  font-size: 13px;
+  line-height: 1.42;
+}
+
+.rail {
+  display: grid;
+  gap: 13px;
+  align-content: start;
+  justify-items: center;
+  padding-top: 12px;
+  background: #20141f;
+}
+
+.rail b {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: #e9dfe8;
+  color: #3a1f38;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.rail span {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: #4b3549;
+}
+
+.rail b + span {
+  background: #8d6f8a;
+}
+
+.side {
+  padding: 12px 9px;
+  background: #2f1d2d;
+  color: #cbbfca;
+  font-size: 12.5px;
+}
+
+.workspace {
+  padding: 0 7px 10px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.label {
+  padding: 9px 7px 4px;
+  color: #b3a3b1;
+  font-size: 11.5px;
+}
+
+.side li {
+  position: relative;
+  padding: 3px 7px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.side [data-active='true'] {
+  background: #6d3f68;
+  color: #fff;
+}
+
+.side [data-unread='true'] {
+  color: #fff;
+  font-weight: 700;
+}
+
+.side em {
+  float: right;
+  padding: 0 6px;
+  border-radius: 9px;
+  background: #c4314b;
+  font-size: 10.5px;
+  font-style: normal;
+  line-height: 16px;
+}
+
+.people li {
+  padding-left: 21px;
+}
+
+.people li::before {
+  position: absolute;
+  top: 9px;
+  left: 7px;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid #9c8c9a;
+  border-radius: 50%;
+  content: '';
+}
+
+.people [data-online='true']::before {
+  border-color: #3daa7c;
+  background: #3daa7c;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 16px;
+  border-bottom: 1px solid #35373b;
+}
+
+.header strong {
+  color: #fff;
+  font-size: 15px;
+}
+
+.header span {
+  color: #a5a7aa;
+  font-size: 11.5px;
+}
+
+.messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+  overflow: hidden;
+  padding: 2px 16px;
+}
+
+.day {
+  position: relative;
+  font-size: 11px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.day::before {
+  position: absolute;
+  inset: 50% 0 auto;
+  border-top: 1px solid #35373b;
+  content: '';
+}
+
+.day span {
+  position: relative;
+  padding: 1px 10px;
+  border: 1px solid #35373b;
+  border-radius: 10px;
+  background: #1a1d21;
+}
+
+.message {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.message i {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-top: 2px;
+  border-radius: 6px;
+  background: #96590f;
+  color: #fff;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.message [data-author='0'] {
+  background: #b4527a;
+}
+
+.message [data-author='2'] {
+  background: #3f7f6b;
+}
+
+.author {
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.message small {
+  margin-left: 5px;
+  color: #a5a7aa;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.message mark {
+  padding: 0 3px;
+  border-radius: 3px;
+  background: #1d4a63;
+  color: #9fd8f5;
+}
+
+.reactions {
+  display: flex;
+  gap: 5px;
+  margin-top: 3px;
+}
+
+.reactions span {
+  padding: 0 7px;
+  border-radius: 9px;
+  background: #2b2f35;
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.file {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  width: 235px;
+  margin-top: 5px;
+  padding: 6px 9px;
+  border: 1px solid #43464b;
+  border-radius: 7px;
+}
+
+.file b {
+  width: 24px;
+  height: 28px;
+  border-radius: 4px;
+  background: #c4314b;
+}
+
+.file span {
+  color: #a5a7aa;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.file strong {
+  display: block;
+  color: #e6e7e8;
+  font-size: 12.5px;
+}
+
+.thread {
+  margin-top: 4px;
+  color: #6cb8e0;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.composer {
+  margin: 6px 16px 12px;
+  padding: 9px 12px;
+  border: 1px solid #55585d;
+  border-radius: 8px;
+  color: #96999d;
+}
+
+/* A phone only has room for the last three messages, at a size that can be read */
+@media (max-width: 860px) {
+  .chat {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rail,
+  .side,
+  .composer,
+  .day,
+  .day + .message,
+  .day + .message + .message,
+  .thread,
+  .header span {
+    display: none;
+  }
+
+  .messages {
+    width: 312px;
+    padding: 8px 12px;
+  }
+}

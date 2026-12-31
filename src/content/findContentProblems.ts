@@ -1,7 +1,9 @@
+import { getAiToolLogoPath } from '@/content/getAiToolLogoPath';
 import { getContrast } from '@/content/getContrast';
 import { getProjectMediaPath } from '@/content/getProjectMediaPath';
 import type { Content } from '@/content/parseContent';
 import type { Documents } from '@/content/schemas/documentsSchema';
+import type { Hero } from '@/content/schemas/heroSchema';
 import type { Project } from '@/content/schemas/projectSchema';
 import type { Technology } from '@/content/schemas/technologySchema';
 import type { Timeline } from '@/content/schemas/timelineSchema';
@@ -19,6 +21,7 @@ export function findContentProblems(content: Content, publicFileExists: PublicFi
     ...content.projects.flatMap((project) => findProjectProblems(project, content.technologies, publicFileExists)),
     ...findTimelineProblems(content.timeline),
     ...findDocumentProblems(content.documents, publicFileExists),
+    ...findHeroProblems(content.hero, publicFileExists),
   ];
 }
 
@@ -132,4 +135,11 @@ function findDocumentProblems({ cvs, certificates }: Documents, publicFileExists
   const missingFiles = files.filter((file) => !publicFileExists(`/documents/${file}`));
 
   return missingFiles.map((file) => `content/documents.json: public/documents/${file} not found`);
+}
+
+function findHeroProblems({ aiTools }: Hero, publicFileExists: PublicFileExists): string[] {
+  const logoPaths = aiTools.flatMap(({ logo }) => (logo ? [getAiToolLogoPath(logo)] : []));
+  const missingPaths = logoPaths.filter((path) => !publicFileExists(path));
+
+  return missingPaths.map((path) => `content/sections/hero.json › aiTools: public${path} not found`);
 }

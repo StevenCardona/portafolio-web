@@ -78,6 +78,7 @@ describe('parseContent', () => {
     ['roles out of order', 'timeline.json', 'career.0.roles.0.start', '2020-01', 'roles go from newest to oldest'],
     ['a study that ends before it starts', 'timeline.json', 'education.0.end', 2020, 'education.0.end: 2020 is before'],
     ['a missing document', 'documents.json', 'cvs.0.file', 'cv/no.pdf', 'public/documents/cv/no.pdf not found'],
+    ['a missing logo', 'sections/hero.json', 'aiTools.0.logo', 'no.svg', 'public/media/ai-tools/no.svg not found'],
   ])('rejects %s', (_, file, path, value, message) => {
     const files = changeField(file, path, value);
 

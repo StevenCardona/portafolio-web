@@ -1,0 +1,84 @@
+/* The colours are those of a code editor, not of the site */
+.editor {
+  position: relative;
+  height: 100%;
+  background: #0d1420;
+}
+
+.tabs {
+  display: flex;
+  background: #0a101a;
+  color: #8c99ad;
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.tabs span {
+  padding: 0 13px;
+  border-right: 1px solid #1c2738;
+}
+
+.tabs span:first-child {
+  background: #0d1420;
+  box-shadow: inset 0 1.5px var(--accent);
+  color: #fff;
+}
+
+.code {
+  padding: 8px 0;
+  color: #c9d4e4;
+  font:
+    500 10.3px/17.9px var(--font-jetbrains-mono),
+    Consolas,
+    monospace;
+  counter-reset: line;
+}
+
+.code li {
+  height: 17.9px;
+  white-space: pre;
+  counter-increment: line;
+}
+
+.code li::before {
+  display: inline-block;
+  width: 29px;
+  padding-right: 11px;
+  color: #4d5b71;
+  text-align: right;
+  content: counter(line);
+}
+
+.keyword {
+  color: #8fb4ff;
+}
+
+.comment {
+  color: #7f8ea6;
+}
+
+.identifier {
+  color: #7fd6c2;
+}
+
+.string {
+  color: #f0c08a;
+}
+
+.status {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  gap: 14px;
+  padding: 0 12px;
+  background: #1b2a44;
+  color: #cbd6e6;
+  font-size: 8.8px;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.status span:last-child {
+  margin-left: auto;
+}
