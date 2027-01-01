@@ -23,7 +23,7 @@ Sources checked on skills.sh and GitHub on **2026-12-22**. Preference: official 
 | `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-react`, `gsap-plugins`, `gsap-performance`, `gsap-utils` | `greensock/gsap-skills` (official, GreenSock) | Every animation: pin, scrub, horizontal scroll, SplitText, `useGSAP` cleanup, performance | FE-03 |
 | `core-web-vitals` | `addyosmani/web-quality-skills` | LCP, CLS, INP work | FE-03 |
 | `seo` | `addyosmani/web-quality-skills` | Metadata, structured data, sitemap audits | Not installed: FE-08 was done with the Next.js docs and its own tests |
-| `deploy-to-vercel` | `vercel-labs/agent-skills` (official) | Deployment | FE-09 (only if Vercel is confirmed) |
+| `vercel` plugin 0.56.0 | `vercel@claude-plugins-official` (official) | Deployment: guidance, commands and the Vercel MCP server. Replaces the planned `deploy-to-vercel` skill. Every change through the MCP is confirmed by the user | Installed for the user, not the repo (FE-09, 2027-01-01) |
 | `higgsfield-*` (9 skills) | `higgsfield-ai/skills` (official) | Hero images and video through the Higgsfield CLI. In this repo only `higgsfield-generate` is expected to be used; `higgsfield-websites` never builds this site | AS-01 (installed 2026-12-31) |
 
 `gsap-frameworks` (Vue/Svelte) is not installed: the project is React only.
