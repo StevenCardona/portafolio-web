@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import type { CSSProperties } from 'react';
 import { getAllProjects } from '@/content/getAllProjects';
 import { getContent } from '@/content/getContent';
+import { getProjectTechnologies } from '@/content/getProjectTechnologies';
 import { NextProject } from '@/modules/project-page/components/NextProject';
 import { ProjectDetails } from '@/modules/project-page/components/ProjectDetails';
 import { ProjectMotion } from '@/modules/project-page/components/ProjectMotion';
@@ -26,8 +27,7 @@ export async function ProjectScreen({ slug }: ProjectScreenProps) {
     notFound();
   }
 
-  const allTechnologies = getContent().technologies;
-  const technologies = project.stack.flatMap((id) => allTechnologies.filter((technology) => technology.id === id));
+  const technologies = getProjectTechnologies(project, getContent().technologies);
   const colors = { '--chapter': project.theme.surface, '--chapter-accent': project.theme.accent } as CSSProperties;
 
   return (
