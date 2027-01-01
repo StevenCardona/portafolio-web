@@ -37,8 +37,8 @@ La escena son dos planos (estudio con pantallas transparentes y persona). El con
 | Sección | Efecto protagonista |
 | --- | --- |
 | Proyectos destacados | Recorrido horizontal fijo. El fondo toma el color de cada proyecto; la captura entra más lento que el texto. Índice abajo para saltar |
-| Qué sé hacer | Los títulos se revelan por líneas sobre las luces de la ciudad desenfocadas |
-| Explora por tecnología | Las tarjetas se reordenan al filtrar (Flip) |
+| Qué sé hacer | Los títulos suben desde detrás de un borde y las herramientas llegan una tras otra, sobre las luces de la ciudad desenfocadas |
+| Explora por tecnología | Las tarjetas se mueven a su nuevo lugar al filtrar |
 | Trayectoria | La línea se dibuja con el scroll y enciende cada cargo; la de una misma empresa no se corta |
 | Estudios y certificados | Las tarjetas entran escalonadas |
 | Contacto | La ventana del banner al amanecer, con un acercamiento inverso |
