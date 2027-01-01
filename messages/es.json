@@ -53,6 +53,33 @@
     "onPhone": "{name} en el celular",
     "isDesign": "Imagen del diseño. La captura real está pendiente."
   },
+  "projectPage": {
+    "summaryLabel": "Sobre {name}",
+    "about": "El proyecto",
+    "problem": "El problema",
+    "solution": "La solución",
+    "features": "Qué hace",
+    "audience": "Para quién",
+    "goal": "El objetivo",
+    "howItIsMade": "Cómo está hecho",
+    "index": "Secciones del proyecto",
+    "lookInside": "Míralo por dentro",
+    "howItWorks": "Cómo funciona",
+    "architecture": "Arquitectura",
+    "technologies": "Tecnologías",
+    "ai": "La IA",
+    "quality": "Calidad y seguridad",
+    "designNote": "Lo que ves es el diseño. Las capturas de la aplicación en uso están pendientes.",
+    "nextProject": "Siguiente proyecto"
+  },
+  "technologyArea": {
+    "frontend": "Interfaz",
+    "backend": "Servidor",
+    "data": "Datos",
+    "ai": "IA",
+    "mobile": "Móvil",
+    "quality": "Calidad y entrega"
+  },
   "explorer": {
     "title": "Todos mis proyectos",
     "count": "{count} proyectos"

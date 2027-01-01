@@ -1,0 +1,96 @@
+/* The page takes the colours of its project */
+.page {
+  --accent: var(--chapter-accent);
+  --accent-strong: color-mix(in srgb, var(--chapter-accent) 82%, white);
+  --on-accent: var(--night);
+}
+
+/* The scroll of the camera, and room for texts longer than those of the home: the longest name has 13 letters */
+.track {
+  --name-size: min(var(--size-hero), 10.2vw);
+  --travel: 400svh;
+  --role-width: 24ch;
+  --fact-width: 12.5rem;
+}
+
+@media (max-width: 860px) {
+  .track {
+    --travel: 380svh;
+  }
+}
+
+/* What the monitors say, as normal text below the scene */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 3rem 5rem;
+  padding-block: 5rem;
+}
+
+.summary h2 {
+  margin-bottom: 1.2rem;
+  font-size: var(--size-title);
+}
+
+/* With motion it is read in the monitors: here it stays for assistive technologies */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .summary {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+.next {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 7fr);
+  gap: 2rem 4rem;
+  align-items: center;
+  padding-block: clamp(7rem, 13vw, 12rem) clamp(4rem, 7vw, 6rem);
+  background: linear-gradient(180deg, transparent, var(--chapter) 34%);
+}
+
+.nextName {
+  margin-top: 0.6rem;
+  font-size: min(var(--size-display), 4.5vw);
+  font-weight: 640;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.nextPicture {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+}
+
+.nextPicture img {
+  object-fit: cover;
+  object-position: left top;
+  transition: transform 700ms var(--ease-out);
+}
+
+.next:hover img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 860px) {
+  .next {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nextName {
+    font-size: min(var(--size-display), 10.2vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nextPicture img {
+    transition: none;
+  }
+}

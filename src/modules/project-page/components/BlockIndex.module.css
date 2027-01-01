@@ -1,0 +1,64 @@
+.index {
+  position: sticky;
+  top: 14vh;
+  align-self: start;
+}
+
+.index a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-left: 1.2rem;
+  border-left: 2px solid rgb(243 238 230 / 0.22);
+  color: #bcc5d2;
+  line-height: 1.25;
+  transition:
+    color var(--duration-fast),
+    border-color var(--duration-fast);
+}
+
+.index a:hover {
+  color: var(--text);
+}
+
+.index a[aria-current='true'] {
+  border-color: var(--chapter-accent);
+  color: var(--text);
+  font-weight: 640;
+}
+
+@media (max-width: 860px) {
+  .index {
+    top: 0;
+    z-index: 5;
+    margin-inline: calc(var(--gutter) * -1);
+    overflow-x: auto;
+    background: rgb(8 10 15 / 0.94);
+    scrollbar-width: none;
+  }
+
+  .index ol {
+    display: flex;
+    width: max-content;
+    padding-inline: calc(var(--gutter) - 0.8rem);
+  }
+
+  .index a {
+    min-height: 52px;
+    padding: 0 0.8rem;
+    border-bottom: 2px solid transparent;
+    border-left: 0;
+    white-space: nowrap;
+  }
+
+  /* Inside the row, which cuts what goes out of it */
+  .index a:focus-visible {
+    outline-offset: -4px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .index {
+    scroll-behavior: smooth;
+  }
+}

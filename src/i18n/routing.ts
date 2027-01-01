@@ -9,4 +9,8 @@ export const routing = defineRouting({
   localeCookie: false,
   // buildMetadata writes the alternates in the page
   alternateLinks: false,
+  // getPathname writes the same addresses
+  pathnames: {
+    '/projects/[slug]': { es: '/proyectos/[slug]', en: '/projects/[slug]' },
+  },
 });

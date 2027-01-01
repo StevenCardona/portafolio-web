@@ -53,6 +53,33 @@
     "onPhone": "{name} on a phone",
     "isDesign": "Picture of the design. The real capture is pending."
   },
+  "projectPage": {
+    "summaryLabel": "About {name}",
+    "about": "The project",
+    "problem": "The problem",
+    "solution": "The solution",
+    "features": "What it does",
+    "audience": "Who it is for",
+    "goal": "The goal",
+    "howItIsMade": "How it is made",
+    "index": "Sections of the project",
+    "lookInside": "Look inside",
+    "howItWorks": "How it works",
+    "architecture": "Architecture",
+    "technologies": "Technologies",
+    "ai": "The AI",
+    "quality": "Quality and security",
+    "designNote": "What you see is the design. Captures of the working app are pending.",
+    "nextProject": "Next project"
+  },
+  "technologyArea": {
+    "frontend": "Interface",
+    "backend": "Server",
+    "data": "Data",
+    "ai": "AI",
+    "mobile": "Mobile",
+    "quality": "Quality and delivery"
+  },
   "explorer": {
     "title": "All my projects",
     "count": "{count} projects"

@@ -1,0 +1,23 @@
+/* In the pixels of the scene */
+.panel {
+  --inside: max(tan(atan2(100cqw, 950px)), tan(atan2(100cqh, 288px)));
+
+  position: absolute;
+  top: 14px;
+  /* As wide as the space that the showcase leaves at each side of the monitor */
+  width: clamp(200px, (950px - 100cqw / var(--inside)) / 2 - 24px, 250px);
+  height: 298px;
+  overflow: hidden;
+  padding: 8px 14px;
+  color: #dbe4f0;
+  font-size: 10.5px;
+  line-height: 1.42;
+}
+
+.left {
+  left: 14px;
+}
+
+.right {
+  right: 14px;
+}

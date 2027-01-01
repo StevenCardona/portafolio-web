@@ -76,7 +76,7 @@ Domain words only from the glossary ([`knowledge-base/glosario.md`](knowledge-ba
 | Constants | camelCase | `heroScrollLength` |
 | Content keys (JSON) | camelCase | `featured`, `screenshots` |
 | Message keys | `section.element` | `project.viewDetails` |
-| CSS variables | kebab-case | `--accent-surface` |
+| CSS variables | kebab-case | `--chapter-accent` |
 
 ### 2.1 File names
 

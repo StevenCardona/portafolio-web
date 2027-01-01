@@ -59,7 +59,7 @@ Spec files are refined with the user and set to `Ready` right before they start 
 | FE-02 | [Content](fe/FE-02-content.md) | Everything the site says in data files, in both languages; a mistake stops the build | Done |
 | FE-03 | [Hero](fe/FE-03-hero.md) | The camera enters the night studio, on desktop, phone and reduced motion, within budget | Done |
 | FE-04 | [Project gallery](fe/FE-04-project-gallery.md) | The ten featured projects pass horizontally, each with its colour | Done |
-| FE-05 | [Project page](fe/FE-05-project-page.md) | Ten pages with their studio, how they are built and a side index | Draft |
+| FE-05 | [Project page](fe/FE-05-project-page.md) | Ten pages with their studio, how they are built and a side index | Done |
 | FE-06 | [Skills and technology filter](fe/FE-06-skills-and-filter.md) | What Steven can do, and the 35 projects by technology | Draft |
 | FE-07 | [Career, studies and contact](fe/FE-07-career-studies-contact.md) | The complete home over one continuous background | Draft |
 | FE-08 | [SEO, performance and accessibility](fe/FE-08-seo-performance-accessibility.md) | Budgets met and enforced in CI; found by search engines | Draft |

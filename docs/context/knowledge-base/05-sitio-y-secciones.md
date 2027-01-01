@@ -57,6 +57,8 @@ Diseño: [`../../design/wireframes/project.html`](../../design/wireframes/projec
 
 Los momentos 5 a 10 llevan un **índice lateral fijo** que marca la sección que se está leyendo; en celular es una fila deslizable arriba (D-40). El estado del proyecto es solo una etiqueta: no hay sección de pendientes. Cada dato técnico sale del código o de la documentación del repositorio. En los de clientes se explica cómo están hechos, sin enlazar ni mostrar código.
 
+Si un proyecto aún no tiene capturas, "Míralo por dentro" muestra su imagen principal y avisa que es el diseño.
+
 Los textos de cada proyecto son campos cortos en `project.json`; agregar un proyecto es sumar datos, no crear otra página.
 
 ## 4. Navegación
