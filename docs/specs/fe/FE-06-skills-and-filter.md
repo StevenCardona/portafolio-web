@@ -48,7 +48,7 @@
 | AC2 | Browser tests with click, on the phone profile, and with the keyboard only. The result is in a status element (`<output>`); checked by test, not yet heard with a screen reader |
 | AC3 | Browser tests: links to demos and code open in a new tab, and neither language links the code of a client |
 | AC4 | Browser test without JavaScript: the 35 projects are visible and there is no filter |
-| AC5 | Lighthouse mobile without graphics card: 94 and 98 (93 in English); accessibility, best practices and SEO 100; LCP 1.2 to 1.3 s; CLS 0; 491 KB |
+| AC5 | Lighthouse mobile without graphics card: 94 and 98 in Spanish; in English seven runs, median 93 (83 while other commands ran, then 94, 93, 95, 89 and 90 in a row). The computer was at 66 % of its CPU, so FE-08 repeats it on an idle one. Accessibility, best practices and SEO 100; LCP 1.2 to 1.3 s; CLS 0; 491 KB |
 
 - **Design:** compared with the wireframe at 1440 and 390 px; also checked at 360, 820, 1366 × 650 and 1890 px and with reduced motion, without overflow.
 - **Different from the plan:** no Flip and no SplitText (D-48). Filtering on a phone with CPU ÷ 4 went from 1.1–1.4 s to about 130 ms; on desktop there is no long task.
