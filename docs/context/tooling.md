@@ -22,7 +22,7 @@ Sources checked on skills.sh and GitHub on **2026-12-22**. Preference: official 
 | `accessibility` | `addyosmani/web-quality-skills` | WCAG checks | FE-01 |
 | `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-react`, `gsap-plugins`, `gsap-performance`, `gsap-utils` | `greensock/gsap-skills` (official, GreenSock) | Every animation: pin, scrub, horizontal scroll, SplitText, `useGSAP` cleanup, performance | FE-03 |
 | `core-web-vitals` | `addyosmani/web-quality-skills` | LCP, CLS, INP work | FE-03 |
-| `seo` | `addyosmani/web-quality-skills` | Metadata, structured data, sitemap audits | FE-08 |
+| `seo` | `addyosmani/web-quality-skills` | Metadata, structured data, sitemap audits | Not installed: FE-08 was done with the Next.js docs and its own tests |
 | `deploy-to-vercel` | `vercel-labs/agent-skills` (official) | Deployment | FE-09 (only if Vercel is confirmed) |
 | `higgsfield-*` (9 skills) | `higgsfield-ai/skills` (official) | Hero images and video through the Higgsfield CLI. In this repo only `higgsfield-generate` is expected to be used; `higgsfield-websites` never builds this site | AS-01 (installed 2026-12-31) |
 

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { HomeScreen } from '@/modules/home/components/HomeScreen';
 import { buildMetadata } from '@/shared/seo/buildMetadata';
 
@@ -8,8 +8,9 @@ export const dynamic = 'force-static';
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
+  const t = await getTranslations('metadata');
 
-  return buildMetadata({ locale, href: '/' });
+  return buildMetadata({ locale, href: '/', imageAlt: t('title') });
 }
 
 export default function HomePage() {
