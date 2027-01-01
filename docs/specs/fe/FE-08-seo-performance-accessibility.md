@@ -40,7 +40,7 @@ The finished site is easy to find, fast and usable by everyone, measured against
 - FE-09: listen to the site with NVDA (AC4). Installing it needs Steven's OK.
 - FE-09: Google's Rich Results Test, the preview in WhatsApp and LinkedIn, and Lighthouse on the public address.
 - **The home on phones.** What is left is the first layout of the page (about 135 ms here): switching off one section at a time changes little, and one single weight and width of the letter would save a third, which changes the approved design. Measure it on the public address before deciding.
-- The `lighthouse` job of CI has not run yet on GitHub: its computers may need another limit. If it fails, look at the numbers before changing it.
+- The `lighthouse` job passed on GitHub in its first run, on phone and desktop (2027-01-01).
 - The 404 page still needs JavaScript to be drawn: `global-not-found` is experimental in Next.js 16.5. Its function weighs 9.7 MB, far from any limit.
 
 ## Close-out

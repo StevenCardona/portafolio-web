@@ -25,8 +25,8 @@ That is the only variable. No secrets exist at runtime. `.env.example` lists it 
 
 - Prerendered pages served from a CDN; `src/proxy.ts` supported; image optimisation available for `next/image` (or images pre-sized if the host lacks it).
 - Custom domain with HTTPS; `www` → apex redirect (or the reverse).
-- Long cache for `/_next/static` and `/media`.
-- Free for this traffic. Vercel Hobby fits; alternatives if needed: Cloudflare Pages, Netlify.
+- Cache: `/_next/static` for a year (Next.js); `/media` for a day, and a week more while the new file arrives (`next.config.ts`), because a picture can change without changing its name.
+- Free for this traffic. Vercel Hobby, checked on 2027-01-01: 100 GB of transfer, 1,000,000 requests and 5,000 image transformations a month, 100 deployments a day, Node 26 by default. Over the limit the site is paused, never charged. Alternatives if needed: Cloudflare Pages, Netlify.
 - Optional, privacy-friendly analytics (Vercel Web Analytics) only if the user asks — not planned.
 
 ## 4. Security headers

@@ -15,3 +15,10 @@ test('every page carries the security headers', async ({ request }) => {
     expect(headers['x-powered-by']).toBeUndefined();
   }
 });
+
+test('the browser keeps the pictures of the site', async ({ request }) => {
+  const picture = await request.get('/media/studio/scene-phone.avif');
+
+  expect(picture.status()).toBe(200);
+  expect(picture.headers()['cache-control']).toBe('public, max-age=86400, stale-while-revalidate=604800');
+});

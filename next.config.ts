@@ -27,12 +27,18 @@ const securityHeaders = [
   { key: 'X-Frame-Options', value: 'DENY' },
 ];
 
+/** A day, and a week more while the new one arrives: a picture can change without changing its name */
+const mediaCache = { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' };
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   // AGENTS.md is written by hand: Next.js must not add its own blocks
   agentRules: false,
   experimental: { agentUpgrade: false },
-  headers: async () => [{ source: '/(.*)', headers: securityHeaders }],
+  headers: async () => [
+    { source: '/(.*)', headers: securityHeaders },
+    { source: '/media/(.*)', headers: [mediaCache] },
+  ],
 };
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
