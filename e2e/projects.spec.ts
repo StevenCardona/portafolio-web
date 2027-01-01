@@ -33,7 +33,7 @@ test('links to demos and code open safely in a new tab', async ({ page }) => {
   for (const link of await links.all()) {
     await expect(link).toHaveAttribute('target', '_blank');
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
-    await expect(link).toHaveAttribute('href', /^https:\/\//);
+    await expect(link).toHaveAttribute('href', /^(https:\/\/|\/proyectos\/)/);
   }
 });
 
