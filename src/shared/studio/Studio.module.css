@@ -53,7 +53,7 @@
   left: 764px;
   width: 1000px;
   height: 330px;
-  background: var(--night-soft);
+  background: var(--monitor, var(--night-soft));
 }
 
 /* Laid out at the size of the window and reduced to the monitor, so it is sharp when the camera arrives */

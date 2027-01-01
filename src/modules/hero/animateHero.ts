@@ -1,6 +1,7 @@
 import { gsap } from '@/shared/motion/gsapSetup';
 import { motionQuery, phoneQuery } from '@/shared/motion/mediaQueries';
 import type { CameraStop } from '@/shared/studio/cameraPath';
+import { createCameraTimeline } from '@/shared/studio/createCameraTimeline';
 import { createStudioCamera, type StudioCamera } from '@/shared/studio/createStudioCamera';
 
 /** The code editor, the AI tools and the team chat. Approved framing, for desktop and phone. */
@@ -32,29 +33,8 @@ const monitors = {
   showcase: '[data-showcase]',
 };
 
-/** The covers are tiny in the first view: the large ones are downloaded when the visitor starts to scroll. */
-function loadLargeCovers(root: HTMLElement) {
-  root.querySelectorAll<HTMLImageElement>('[data-showcase] img').forEach((cover) => {
-    cover.sizes = '48vw';
-  });
-}
-
 function buildCameraTimeline(root: HTMLElement, camera: StudioCamera) {
-  const cameraTimeline = gsap.timeline({
-    defaults: { ease: 'none' },
-    scrollTrigger: {
-      trigger: root,
-      start: 'top top',
-      end: 'bottom bottom',
-      scrub: 0.6,
-      onRefresh: camera.measure,
-      onEnter: () => loadLargeCovers(root),
-    },
-  });
-
-  function moveCamera(position: number, start: number, duration: number, ease: string) {
-    cameraTimeline.to(camera.state, { position, duration, ease, onUpdate: camera.place }, start);
-  }
+  const { timeline: cameraTimeline, moveCamera } = createCameraTimeline(root, camera, '48vw');
 
   function setLight(monitor: keyof typeof monitors, start: number, opacity: number) {
     cameraTimeline.to(monitors[monitor], { opacity, duration: 6 }, start);
@@ -66,8 +46,6 @@ function buildCameraTimeline(root: HTMLElement, camera: StudioCamera) {
   moveCamera(4, 74, 21, 'power2.in');
 
   cameraTimeline
-    .to('[data-hero-intro]', { autoAlpha: 0, y: -60, duration: 5 }, 1)
-    .to('[data-hero-shade]', { opacity: 0, duration: 7 }, 2)
     .to('[data-hero-captions]', { opacity: 1, duration: 4 }, 6)
     .to('[data-hero-captions]', { opacity: 0, duration: 4 }, 73);
 
