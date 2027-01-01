@@ -1,0 +1,25 @@
+{
+  "name": "Satin Blue",
+  "group": "lab",
+  "order": 33,
+  "featured": false,
+  "summary": {
+    "es": "Página de una colección de moda. Prueba técnica de 2023.",
+    "en": "The page of a fashion collection. A technical test from 2023."
+  },
+  "stack": ["react", "typescript"],
+  "repo": "https://github.com/StevenCardona/Satin-Blue_ELA",
+  "demo": {
+    "kind": "live",
+    "url": "https://stevencardona.github.io/Satin-Blue_ELA/"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de la colección Satin Blue",
+        "en": "Front page of the Satin Blue collection"
+      }
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "name": "Asdeoccidente",
+  "group": "client",
+  "order": 4,
+  "featured": true,
+  "status": "live",
+  "tagline": {
+    "es": "La casa digital del caballo criollo en el Valle del Cauca.",
+    "en": "The digital home of the Criollo horse in Valle del Cauca."
+  },
+  "page": {
+    "problem": {
+      "es": "La asociación ofrece escuela, equinoterapia, ferias y servicios para criadores. Cada visitante necesita encontrar lo suyo y poder preguntar.",
+      "en": "The association offers a riding school, equine therapy, fairs and services for breeders. Each visitor needs to find their own and be able to ask."
+    },
+    "solution": {
+      "es": "Un sitio que ordena cada servicio, publica las ferias y lleva a WhatsApp. La asociación cambia textos, tarifas y fotos por su cuenta.",
+      "en": "A site that organizes each service, publishes the fairs and leads to WhatsApp. The association changes texts, prices and photos by itself."
+    },
+    "audience": {
+      "es": "La asociación, sus socios y quienes quieren aprender a montar",
+      "en": "The association, its members and people who want to learn to ride"
+    },
+    "features": [
+      {
+        "es": "Presenta la escuela, la equinoterapia y el alquiler de la sede",
+        "en": "Presents the school, equine therapy and venue rental"
+      },
+      {
+        "es": "Publica ferias, eventos y sus documentos",
+        "en": "Publishes fairs, events and their documents"
+      },
+      {
+        "es": "Muestra un directorio que se carga desde Excel",
+        "en": "Shows a directory loaded from Excel"
+      },
+      {
+        "es": "Lleva cada consulta a WhatsApp",
+        "en": "Takes every question to WhatsApp"
+      }
+    ],
+    "goal": {
+      "es": "Que la asociación mantenga su sitio al día sin depender de un desarrollador.",
+      "en": "For the association to keep its site up to date without depending on a developer."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Sitio público",
+          "en": "Public site"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "Editor de contenido",
+          "en": "Content editor"
+        },
+        "detail": "Sanity"
+      },
+      {
+        "name": {
+          "es": "Google",
+          "en": "Google"
+        },
+        "detail": {
+          "es": "Mapas y búsqueda",
+          "en": "Maps and search"
+        }
+      },
+      {
+        "name": {
+          "es": "Contacto",
+          "en": "Contact"
+        },
+        "detail": "WhatsApp"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "La asociación edita",
+          "en": "The association edits"
+        },
+        "text": {
+          "es": "Entra a su editor y cambia textos, tarifas, fotos o documentos.",
+          "en": "It opens its editor and changes texts, prices, photos or documents."
+        }
+      },
+      {
+        "title": {
+          "es": "Publica",
+          "en": "It publishes"
+        },
+        "text": {
+          "es": "El sitio se actualiza solo, sin pedir ayuda a un desarrollador.",
+          "en": "The site updates on its own, with no help from a developer."
+        }
+      },
+      {
+        "title": {
+          "es": "El visitante encuentra lo suyo",
+          "en": "Visitors find what they need"
+        },
+        "text": {
+          "es": "Escuela, equinoterapia, ferias, trámites, sede, socios y directorio.",
+          "en": "School, equine therapy, fairs, paperwork, venue, members and directory."
+        }
+      },
+      {
+        "title": {
+          "es": "Pregunta",
+          "en": "They ask"
+        },
+        "text": {
+          "es": "Cada consulta abre WhatsApp o el correo.",
+          "en": "Each question opens WhatsApp or email."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Sitio público",
+          "en": "Public site"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Una página por servicio, con su propio detalle para cada evento.",
+          "en": "One page per service, with its own detail for each event."
+        }
+      },
+      {
+        "name": {
+          "es": "Editor de contenido",
+          "en": "Content editor"
+        },
+        "technology": "Sanity",
+        "text": {
+          "es": "Vive en el mismo sitio, con acceso para la asociación.",
+          "en": "It lives in the same site, with access for the association."
+        }
+      },
+      {
+        "name": {
+          "es": "Directorio",
+          "en": "Directory"
+        },
+        "technology": "Excel",
+        "text": {
+          "es": "La asociación sube su hoja de cálculo y el sitio la convierte en una tabla.",
+          "en": "The association uploads its spreadsheet and the site turns it into a table."
+        }
+      },
+      {
+        "name": {
+          "es": "Contacto y ubicación",
+          "en": "Contact and location"
+        },
+        "technology": {
+          "es": "WhatsApp y Google Maps",
+          "en": "WhatsApp and Google Maps"
+        },
+        "text": {
+          "es": "Presentes en todas las páginas.",
+          "en": "Present on every page."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Next.js, React y TypeScript",
+          "en": "Next.js, React and TypeScript"
+        },
+        "use": {
+          "es": "Páginas rápidas que Google puede leer",
+          "en": "Fast pages that Google can read"
+        }
+      },
+      {
+        "names": "Sanity",
+        "use": {
+          "es": "Todo el contenido, editable sin tocar código",
+          "en": "All the content, editable without touching code"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes",
+          "en": "Styles and components"
+        }
+      },
+      {
+        "names": "TanStack Query",
+        "use": {
+          "es": "Leer el contenido desde el navegador",
+          "en": "Reading the content from the browser"
+        }
+      },
+      {
+        "names": "Google Maps",
+        "use": {
+          "es": "Cómo llegar a la sede",
+          "en": "How to get to the venue"
+        }
+      },
+      {
+        "names": {
+          "es": "SEO técnico",
+          "en": "Technical SEO"
+        },
+        "use": {
+          "es": "Mapa del sitio, metadatos y datos estructurados",
+          "en": "Sitemap, metadata and structured data"
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Visible en Google",
+          "en": "Visible on Google"
+        },
+        "text": {
+          "es": "Preguntas frecuentes, escuela y organización descritas con datos estructurados.",
+          "en": "Frequent questions, school and organization described with structured data."
+        }
+      },
+      {
+        "title": {
+          "es": "Contenido real",
+          "en": "Real content"
+        },
+        "text": {
+          "es": "Tarifas, teléfonos y textos vienen del editor, no del código.",
+          "en": "Prices, phone numbers and texts come from the editor, not from the code."
+        }
+      },
+      {
+        "title": {
+          "es": "Editor protegido",
+          "en": "Protected editor"
+        },
+        "text": {
+          "es": "Solo entra quien tiene cuenta.",
+          "en": "Only people with an account can enter."
+        }
+      },
+      {
+        "title": {
+          "es": "Pensado para el celular",
+          "en": "Made for the phone"
+        },
+        "text": {
+          "es": "Mismo contenido y menú propio en pantallas pequeñas.",
+          "en": "Same content and a menu of its own on small screens."
+        }
+      }
+    ]
+  },
+  "stack": ["nextjs", "react", "typescript", "sanity", "tailwind", "shadcn-ui", "tanstack-query", "google-maps", "seo"],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://asdeoccidente.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada del sitio de Asdeoccidente",
+        "en": "Front page of the Asdeoccidente site"
+      }
+    },
+    "phoneCover": "phone.webp",
+    "screenshots": [
+      {
+        "file": "school.webp",
+        "caption": {
+          "es": "La escuela de chalanería, con la primera clase gratis a un toque.",
+          "en": "The riding school, with the first free class one tap away."
+        },
+        "device": "laptop"
+      },
+      {
+        "file": "phone.webp",
+        "caption": {
+          "es": "El mismo sitio, cómodo en el celular.",
+          "en": "The same site, comfortable on the phone."
+        },
+        "device": "phone"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#45100f",
+    "accent": "#ffb3a8"
+  }
+}

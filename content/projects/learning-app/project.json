@@ -1,0 +1,37 @@
+{
+  "name": "Learning App",
+  "group": "learning",
+  "order": 22,
+  "featured": false,
+  "summary": {
+    "es": "Tutores de voz para estudiar por materias.",
+    "en": "Voice tutors to study by subject."
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "clerk",
+    "supabase",
+    "vapi",
+    "sentry",
+    "tailwind",
+    "shadcn-ui",
+    "react-hook-form",
+    "zod"
+  ],
+  "repo": "https://github.com/StevenCardona/learning-app",
+  "demo": {
+    "kind": "live",
+    "url": "https://learning-app-wheat.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Tutores de Learning App",
+        "en": "Learning App tutors"
+      }
+    }
+  }
+}

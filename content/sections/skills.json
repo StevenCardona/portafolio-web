@@ -1,0 +1,191 @@
+{
+  "areas": [
+    {
+      "title": {
+        "es": "Interfaces",
+        "en": "Interfaces"
+      },
+      "text": {
+        "es": "Lo que hago a diario: componentes, formularios, estado, consultas y animación, en computador y celular.",
+        "en": "What I do every day: components, forms, state, queries and animation, on desktop and mobile."
+      },
+      "tools": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Angular",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "TanStack Query",
+        "React Hook Form",
+        "Zod",
+        "Zustand",
+        "Redux",
+        "GSAP",
+        "Bootstrap"
+      ],
+      "places": {
+        "es": "Platec, CarLedger, PrepWise y dos sitios de clientes",
+        "en": "Platec, CarLedger, PrepWise and two client sites"
+      }
+    },
+    {
+      "title": {
+        "es": "Servidor y APIs",
+        "en": "Server and APIs"
+      },
+      "text": {
+        "es": "Diseño APIs REST por capas, con permisos, validaciones y documentación.",
+        "en": "I design layered REST APIs, with permissions, validation and documentation."
+      },
+      "tools": [
+        "C#",
+        "ASP.NET Core",
+        "Entity Framework",
+        "Node.js",
+        "Express",
+        "WebSockets",
+        "JWT",
+        "Clerk",
+        "Swagger"
+      ],
+      "places": {
+        "es": "Platec, CarLedger, AskAI, Order Flow y Meza",
+        "en": "Platec, CarLedger, AskAI, Order Flow and Meza"
+      }
+    },
+    {
+      "title": {
+        "es": "Datos",
+        "en": "Data"
+      },
+      "text": {
+        "es": "Modelo la información, escribo consultas y cuido las migraciones.",
+        "en": "I model the information, write queries and take care of migrations."
+      },
+      "tools": ["SQL Server", "PostgreSQL", "MongoDB", "Redis", "Supabase", "Neon", "Prisma", "Drizzle", "Sequelize"],
+      "places": {
+        "es": "Platec, Order Flow, Hire Route y Meza",
+        "en": "Platec, Order Flow, Hire Route and Meza"
+      }
+    },
+    {
+      "title": {
+        "es": "Inteligencia artificial",
+        "en": "Artificial intelligence"
+      },
+      "text": {
+        "es": "La integro en productos: preguntas sobre documentos, lectura de imágenes, voz a texto y evaluación de respuestas.",
+        "en": "I build it into products: questions about documents, image reading, speech to text and answer grading."
+      },
+      "tools": ["OpenAI", "Anthropic", "Gemini", "LM-Kit", "RAG", "OCR", "Vercel AI SDK", "Vapi"],
+      "places": {
+        "es": "AskAI, PrepWise, CarLedger y Hire Route",
+        "en": "AskAI, PrepWise, CarLedger and Hire Route"
+      }
+    },
+    {
+      "title": {
+        "es": "Móvil",
+        "en": "Mobile"
+      },
+      "text": {
+        "es": "Construyo aplicaciones para iOS y Android con la base de React.",
+        "en": "I build iOS and Android apps on a React foundation."
+      },
+      "tools": ["React Native", "Expo", "NativeWind", "Expo Router", "SQLite"],
+      "places": {
+        "es": "Meza y tres aplicaciones de práctica",
+        "en": "Meza and three practice apps"
+      }
+    },
+    {
+      "title": {
+        "es": "Pruebas",
+        "en": "Testing"
+      },
+      "text": {
+        "es": "Empecé en calidad: automaticé pruebas de interfaz, API y móvil antes de ser full-stack.",
+        "en": "I started in quality: I automated UI, API and mobile tests before going full-stack."
+      },
+      "tools": ["Selenium", "Cypress", "Appium", "Rest Assured", "Postman", "xUnit", "Vitest", "Jest"],
+      "places": {
+        "es": "Globant, para aplicaciones de Disney y ESPN",
+        "en": "Globant, for Disney and ESPN apps"
+      }
+    },
+    {
+      "title": {
+        "es": "Entrega",
+        "en": "Delivery"
+      },
+      "text": {
+        "es": "Versiono, reviso y publico con integración continua.",
+        "en": "I version, review and release with continuous integration."
+      },
+      "tools": ["Git", "GitHub Actions", "Docker", "Azure", "Vercel", "Jenkins", "Scrum", "Kanban"],
+      "places": {
+        "es": "Platec, Globant y CarLedger",
+        "en": "Platec, Globant and CarLedger"
+      }
+    },
+    {
+      "title": {
+        "es": "Automatización",
+        "en": "Automation"
+      },
+      "text": {
+        "es": "Conecto herramientas para quitar trabajo repetitivo a los equipos.",
+        "en": "I connect tools to take repetitive work off teams."
+      },
+      "tools": ["n8n", "Zapier", "Airtable", "Slack", "WhatsApp"],
+      "places": {
+        "es": "AntoEcom",
+        "en": "AntoEcom"
+      }
+    }
+  ],
+  "learning": [
+    {
+      "title": {
+        "es": "IA generativa",
+        "en": "Generative AI"
+      },
+      "text": {
+        "es": "Agentes, herramientas y respuestas que se puedan comprobar.",
+        "en": "Agents, tools and answers that can be verified."
+      }
+    },
+    {
+      "title": {
+        "es": "DevOps y CI/CD",
+        "en": "DevOps and CI/CD"
+      },
+      "text": {
+        "es": "Que cada cambio se pruebe y se publique solo.",
+        "en": "Every change tested and released on its own."
+      }
+    },
+    {
+      "title": {
+        "es": "Gestión de proyectos",
+        "en": "Project management"
+      },
+      "text": {
+        "es": "Planear, priorizar y mantener a todos en la misma página.",
+        "en": "Planning, prioritizing and keeping everyone on the same page."
+      }
+    },
+    {
+      "title": {
+        "es": "Análisis de requerimientos",
+        "en": "Requirements analysis"
+      },
+      "text": {
+        "es": "Convertir una necesidad en algo que se pueda construir.",
+        "en": "Turning a need into something that can be built."
+      }
+    }
+  ]
+}

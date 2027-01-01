@@ -1,0 +1,411 @@
+{
+  "name": "CarLedger",
+  "group": "product",
+  "order": 1,
+  "featured": true,
+  "status": "in-progress",
+  "tagline": {
+    "es": "La hoja de vida y la contabilidad de tus vehículos.",
+    "en": "The life record and the accounts of your vehicles."
+  },
+  "page": {
+    "problem": {
+      "es": "Tener un vehículo cuesta más de lo que parece: seguro, impuestos, gasolina y arreglos. Sin cuentas claras, nadie sabe cuánto le deja.",
+      "en": "Owning a vehicle costs more than it seems: insurance, taxes, fuel and repairs. Without clear accounts, nobody knows how much it really earns them."
+    },
+    "solution": {
+      "es": "CarLedger reúne cada vehículo en un solo lugar: lo que cuesta, lo que produce, lo que está por vencer y quién lo maneja.",
+      "en": "CarLedger brings each vehicle together in one place: what it costs, what it earns, what is about to expire and who drives it."
+    },
+    "audience": {
+      "es": "Personas y pequeños negocios de Colombia, de una moto a unos 30 vehículos",
+      "en": "People and small businesses in Colombia, from one motorcycle to about 30 vehicles"
+    },
+    "features": [
+      {
+        "es": "Registra el vehículo desde una foto de la tarjeta de propiedad",
+        "en": "Registers the vehicle from a photo of its ownership card"
+      },
+      {
+        "es": "Suma ingresos y gastos y muestra la ganancia del mes",
+        "en": "Adds up income and expenses and shows the profit of the month"
+      },
+      {
+        "es": "Avisa qué documentos y mantenimientos están por vencer",
+        "en": "Warns which documents and services are coming due"
+      },
+      {
+        "es": "Lleva conductores, cuotas y pagos pendientes",
+        "en": "Keeps track of drivers, installments and pending payments"
+      }
+    ],
+    "goal": {
+      "es": "Que cualquier dueño sepa cuánto le deja su vehículo, aunque no se lleve bien con la tecnología.",
+      "en": "For any owner to know how much their vehicle earns them, even if technology is not their thing."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "detail": "Next.js"
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": ".NET"
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "PostgreSQL"
+      },
+      {
+        "name": {
+          "es": "Lectura con IA",
+          "en": "AI reading"
+        },
+        "detail": {
+          "es": "LM-Kit, OpenAI o Anthropic",
+          "en": "LM-Kit, OpenAI or Anthropic"
+        }
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Una foto",
+          "en": "A photo"
+        },
+        "text": {
+          "es": "Tomas una foto de la tarjeta de propiedad y la IA lee los datos del vehículo.",
+          "en": "You take a photo of the ownership card and the AI reads the vehicle's details."
+        }
+      },
+      {
+        "title": {
+          "es": "Tú confirmas",
+          "en": "You confirm"
+        },
+        "text": {
+          "es": "Revisas cada campo. Si lo escrito no coincide con la tarjeta, el vehículo no se crea.",
+          "en": "You check each field. If what you typed does not match the card, the vehicle is not created."
+        }
+      },
+      {
+        "title": {
+          "es": "Registras el día a día",
+          "en": "You log the day to day"
+        },
+        "text": {
+          "es": "Gasolina, gastos, ingresos, mantenimientos y cuotas de los conductores.",
+          "en": "Fuel, expenses, income, maintenance and driver installments."
+        }
+      },
+      {
+        "title": {
+          "es": "Ves el resultado",
+          "en": "You see the result"
+        },
+        "text": {
+          "es": "La aplicación calcula lo que cuesta, lo que deja y lo que está por vencer.",
+          "en": "The app works out what it costs, what it earns and what is about to expire."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Aplicación web",
+          "en": "Web app"
+        },
+        "technology": "Next.js",
+        "text": {
+          "es": "Pantallas para computador y celular. Muestra los datos; no hace cálculos.",
+          "en": "Screens for desktop and mobile. It shows the data; it does no calculations."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": "ASP.NET Core",
+        "text": {
+          "es": "Recibe cada petición, comprueba quién la hace y llama al caso de uso que corresponde.",
+          "en": "Receives each request, checks who is making it and calls the right use case."
+        }
+      },
+      {
+        "name": {
+          "es": "Reglas del negocio",
+          "en": "Business rules"
+        },
+        "technology": "C#",
+        "text": {
+          "es": "Vencimientos, costos por kilómetro, depreciación y cuotas, en funciones que se prueban solas.",
+          "en": "Due dates, cost per kilometer, depreciation and installments, in functions that are tested on their own."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": {
+          "es": "PostgreSQL en Neon",
+          "en": "PostgreSQL on Neon"
+        },
+        "text": {
+          "es": "Vehículos, movimientos y personas. Los documentos se guardan cifrados.",
+          "en": "Vehicles, transactions and people. Documents are stored encrypted."
+        }
+      },
+      {
+        "name": {
+          "es": "Lectura con IA",
+          "en": "AI reading"
+        },
+        "technology": {
+          "es": "LM-Kit, OpenAI o Anthropic",
+          "en": "LM-Kit, OpenAI or Anthropic"
+        },
+        "text": {
+          "es": "Convierte la foto de un documento en datos ordenados.",
+          "en": "Turns the photo of a document into structured data."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "Next.js, React y TypeScript",
+          "en": "Next.js, React and TypeScript"
+        },
+        "use": {
+          "es": "Las pantallas y la navegación",
+          "en": "Screens and navigation"
+        }
+      },
+      {
+        "names": {
+          "es": "Tailwind CSS y shadcn/ui",
+          "en": "Tailwind CSS and shadcn/ui"
+        },
+        "use": {
+          "es": "Estilos y componentes",
+          "en": "Styles and components"
+        }
+      },
+      {
+        "names": "TanStack Query",
+        "use": {
+          "es": "Pedir datos a la API y mantenerlos al día",
+          "en": "Fetching data from the API and keeping it fresh"
+        }
+      },
+      {
+        "names": {
+          "es": "React Hook Form y Zod",
+          "en": "React Hook Form and Zod"
+        },
+        "use": {
+          "es": "Formularios y validación",
+          "en": "Forms and validation"
+        }
+      },
+      {
+        "names": "i18n",
+        "use": {
+          "es": "Todos los textos en un solo lugar",
+          "en": "Every text in one place"
+        }
+      },
+      {
+        "names": {
+          "es": "Clerk y JWT",
+          "en": "Clerk and JWT"
+        },
+        "use": {
+          "es": "Registro, inicio de sesión y permiso en cada petición",
+          "en": "Sign-up, sign-in and permission on each request"
+        }
+      },
+      {
+        "names": {
+          "es": "Entity Framework y PostgreSQL",
+          "en": "Entity Framework and PostgreSQL"
+        },
+        "use": {
+          "es": "Modelo de datos, consultas y migraciones",
+          "en": "Data model, queries and migrations"
+        }
+      },
+      {
+        "names": {
+          "es": "Swagger y Serilog",
+          "en": "Swagger and Serilog"
+        },
+        "use": {
+          "es": "Documentación de la API y registro de lo que ocurre",
+          "en": "API documentation and a log of what happens"
+        }
+      }
+    ],
+    "ai": [
+      {
+        "title": {
+          "es": "Lee documentos",
+          "en": "It reads documents"
+        },
+        "text": {
+          "es": "Extrae los datos de la tarjeta de propiedad desde una foto o un PDF.",
+          "en": "It extracts the details of the ownership card from a photo or a PDF."
+        }
+      },
+      {
+        "title": {
+          "es": "No decide sola",
+          "en": "It does not decide alone"
+        },
+        "text": {
+          "es": "Su respuesta debe cumplir un formato fijo, y la persona confirma cada campo antes de guardar.",
+          "en": "Its answer must follow a fixed format, and the person confirms each field before saving."
+        }
+      },
+      {
+        "title": {
+          "es": "Se puede cambiar",
+          "en": "It can be swapped"
+        },
+        "text": {
+          "es": "Funciona con un modelo local o con OpenAI y Anthropic, sin tocar el resto de la aplicación.",
+          "en": "It works with a local model or with OpenAI and Anthropic, without touching the rest of the app."
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Pruebas automáticas",
+          "en": "Automated tests"
+        },
+        "text": {
+          "es": "xUnit para las reglas y los casos de uso, y Vitest para la web.",
+          "en": "xUnit for the rules and use cases, and Vitest for the web."
+        }
+      },
+      {
+        "title": {
+          "es": "Revisión en cada cambio",
+          "en": "A check on every change"
+        },
+        "text": {
+          "es": "GitHub Actions compila, prueba y busca paquetes vulnerables.",
+          "en": "GitHub Actions builds, tests and looks for vulnerable packages."
+        }
+      },
+      {
+        "title": {
+          "es": "Cada quien ve lo suyo",
+          "en": "Everyone sees only their own"
+        },
+        "text": {
+          "es": "Todas las consultas se filtran por la cuenta que inició sesión.",
+          "en": "Every query is filtered by the signed-in account."
+        }
+      },
+      {
+        "title": {
+          "es": "Datos personales",
+          "en": "Personal data"
+        },
+        "text": {
+          "es": "Documentos y campos sensibles se cifran antes de guardarse.",
+          "en": "Documents and sensitive fields are encrypted before they are stored."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "dotnet",
+    "postgresql",
+    "clerk",
+    "lm-kit",
+    "openai",
+    "anthropic",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-hook-form",
+    "zod",
+    "i18n",
+    "entity-framework",
+    "neon",
+    "jwt",
+    "api-docs",
+    "serilog",
+    "xunit",
+    "vitest",
+    "github-actions"
+  ],
+  "repo": "https://github.com/StevenCardona/carledger",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Inicio de CarLedger con ingresos, gastos y resultado del mes",
+        "en": "CarLedger home with income, expenses and the result of the month"
+      }
+    },
+    "phoneCover": "phone-home.webp",
+    "screenshots": [
+      {
+        "file": "vehicle-detail.webp",
+        "caption": {
+          "es": "Cada vehículo tiene su propia hoja de vida: costos, documentos, conductores e historial.",
+          "en": "Each vehicle has its own life record: costs, documents, drivers and history."
+        },
+        "device": "laptop"
+      },
+      {
+        "file": "phone-add.webp",
+        "caption": {
+          "es": "Agregar un vehículo empieza con una foto.",
+          "en": "Adding a vehicle starts with a photo."
+        },
+        "device": "phone"
+      },
+      {
+        "file": "upcoming.webp",
+        "caption": {
+          "es": "Todo lo que está por vencer, en orden de urgencia.",
+          "en": "Everything about to expire, in order of urgency."
+        },
+        "device": "laptop"
+      },
+      {
+        "file": "phone-vehicles.webp",
+        "caption": {
+          "es": "Pensado para usarse desde el celular.",
+          "en": "Made to be used from the phone."
+        },
+        "device": "phone"
+      }
+    ]
+  },
+  "theme": {
+    "surface": "#0c2350",
+    "accent": "#8db8ff"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "name": "AskAI",
+  "group": "product",
+  "order": 2,
+  "featured": true,
+  "status": "done",
+  "tagline": {
+    "es": "Un asistente que responde con tus documentos.",
+    "en": "An assistant that answers from your documents."
+  },
+  "page": {
+    "problem": {
+      "es": "Las respuestas suelen estar en documentos largos que nadie alcanza a leer. Buscar un dato toma más tiempo que usarlo.",
+      "en": "The answers are usually in long documents nobody has time to read. Finding a fact takes longer than using it."
+    },
+    "solution": {
+      "es": "Se suben los PDF y cualquiera pregunta en lenguaje normal. AskAI contesta solo con lo que dicen esos documentos.",
+      "en": "You upload the PDFs and anyone can ask in plain language. AskAI answers only with what those documents say."
+    },
+    "audience": {
+      "es": "Equipos que consultan manuales, políticas o reglamentos",
+      "en": "Teams that look things up in manuals, policies or regulations"
+    },
+    "features": [
+      {
+        "es": "Recibe PDF, también escaneados",
+        "en": "Takes PDFs, scanned ones too"
+      },
+      {
+        "es": "Responde por chat y muestra qué está haciendo",
+        "en": "Answers in a chat and shows what it is doing"
+      },
+      {
+        "es": "Permite dictar la pregunta por voz",
+        "en": "Lets you dictate the question"
+      },
+      {
+        "es": "Guarda el historial de cada persona",
+        "en": "Keeps each person's history"
+      }
+    ],
+    "goal": {
+      "es": "Demostrar que se puede tener un asistente propio sin enviar los documentos a servicios externos.",
+      "en": "To show that you can have your own assistant without sending documents to outside services."
+    },
+    "flow": [
+      {
+        "name": {
+          "es": "Chat web",
+          "en": "Web chat"
+        },
+        "detail": "React"
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "detail": ".NET"
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "detail": "PostgreSQL"
+      },
+      {
+        "name": {
+          "es": "IA local",
+          "en": "Local AI"
+        },
+        "detail": "LM-Kit"
+      }
+    ]
+  },
+  "details": {
+    "steps": [
+      {
+        "title": {
+          "es": "Se suben los documentos",
+          "en": "The documents are uploaded"
+        },
+        "text": {
+          "es": "Un administrador carga los PDF. Los escaneados pasan por reconocimiento de texto.",
+          "en": "An administrator uploads the PDFs. Scanned ones go through text recognition."
+        }
+      },
+      {
+        "title": {
+          "es": "Alguien pregunta",
+          "en": "Someone asks"
+        },
+        "text": {
+          "es": "Escribe o dicta la pregunta como si hablara con una persona.",
+          "en": "They type or dictate the question as if they were talking to a person."
+        }
+      },
+      {
+        "title": {
+          "es": "AskAI busca y responde",
+          "en": "AskAI searches and answers"
+        },
+        "text": {
+          "es": "Encuentra los fragmentos que sirven y redacta la respuesta palabra por palabra.",
+          "en": "It finds the passages that help and writes the answer word by word."
+        }
+      },
+      {
+        "title": {
+          "es": "Queda en el historial",
+          "en": "It stays in the history"
+        },
+        "text": {
+          "es": "Cada persona puede renombrar, etiquetar o borrar sus conversaciones.",
+          "en": "Each person can rename, tag or delete their conversations."
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": {
+          "es": "Chat web",
+          "en": "Web chat"
+        },
+        "technology": "React",
+        "text": {
+          "es": "La conversación, el historial y la administración de documentos y usuarios.",
+          "en": "The conversation, the history and the management of documents and users."
+        }
+      },
+      {
+        "name": {
+          "es": "API",
+          "en": "API"
+        },
+        "technology": "ASP.NET Core",
+        "text": {
+          "es": "Sesiones, permisos y respuestas que llegan en vivo mientras se escriben.",
+          "en": "Sessions, permissions and answers that arrive live as they are written."
+        }
+      },
+      {
+        "name": {
+          "es": "Casos de uso",
+          "en": "Use cases"
+        },
+        "technology": "C#",
+        "text": {
+          "es": "Una clase por acción: subir un documento, preguntar, dictar o borrar.",
+          "en": "One class per action: upload a document, ask, dictate or delete."
+        }
+      },
+      {
+        "name": {
+          "es": "Datos",
+          "en": "Data"
+        },
+        "technology": {
+          "es": "PostgreSQL en Neon",
+          "en": "PostgreSQL on Neon"
+        },
+        "text": {
+          "es": "Usuarios, documentos y conversaciones.",
+          "en": "Users, documents and conversations."
+        }
+      },
+      {
+        "name": {
+          "es": "IA local",
+          "en": "Local AI"
+        },
+        "technology": "LM-Kit",
+        "text": {
+          "es": "Modelos de lenguaje, búsqueda, lectura y voz en la misma máquina.",
+          "en": "Language, search, reading and speech models on the same machine."
+        }
+      }
+    ],
+    "tools": [
+      {
+        "names": {
+          "es": "React, TypeScript y Vite",
+          "en": "React, TypeScript and Vite"
+        },
+        "use": {
+          "es": "La aplicación de chat",
+          "en": "The chat app"
+        }
+      },
+      {
+        "names": "Tailwind CSS",
+        "use": {
+          "es": "Estilos",
+          "en": "Styles"
+        }
+      },
+      {
+        "names": {
+          "es": "React Router y TanStack Query",
+          "en": "React Router and TanStack Query"
+        },
+        "use": {
+          "es": "Navegación y datos de la API",
+          "en": "Navigation and data from the API"
+        }
+      },
+      {
+        "names": {
+          "es": "C# y .NET",
+          "en": "C# and .NET"
+        },
+        "use": {
+          "es": "La API y las reglas",
+          "en": "The API and the rules"
+        }
+      },
+      {
+        "names": {
+          "es": "Entity Framework y PostgreSQL",
+          "en": "Entity Framework and PostgreSQL"
+        },
+        "use": {
+          "es": "Datos y migraciones",
+          "en": "Data and migrations"
+        }
+      },
+      {
+        "names": "LM-Kit",
+        "use": {
+          "es": "Ejecutar los modelos de IA sin servicios externos",
+          "en": "Running the AI models without outside services"
+        }
+      },
+      {
+        "names": {
+          "es": "Scalar y Serilog",
+          "en": "Scalar and Serilog"
+        },
+        "use": {
+          "es": "Documentación de la API y registro de lo que ocurre",
+          "en": "API documentation and a log of what happens"
+        }
+      }
+    ],
+    "ai": [
+      {
+        "title": {
+          "es": "Responde con fuentes propias",
+          "en": "It answers from its own sources"
+        },
+        "text": {
+          "es": "Busca primero en los documentos y solo usa lo que encuentra. Si no hay nada, lo dice.",
+          "en": "It searches the documents first and uses only what it finds. If there is nothing, it says so."
+        }
+      },
+      {
+        "title": {
+          "es": "Lee escaneos",
+          "en": "It reads scans"
+        },
+        "text": {
+          "es": "Reconoce el texto de las páginas que son solo una imagen.",
+          "en": "It recognizes the text of pages that are only an image."
+        }
+      },
+      {
+        "title": {
+          "es": "Entiende la voz",
+          "en": "It understands speech"
+        },
+        "text": {
+          "es": "Convierte el dictado en texto. El audio no se guarda.",
+          "en": "It turns dictation into text. The audio is not stored."
+        }
+      },
+      {
+        "title": {
+          "es": "Todo queda en casa",
+          "en": "Everything stays in house"
+        },
+        "text": {
+          "es": "Ningún documento ni pregunta sale a un servicio externo.",
+          "en": "No document or question goes to an outside service."
+        }
+      }
+    ],
+    "quality": [
+      {
+        "title": {
+          "es": "Pruebas automáticas",
+          "en": "Automated tests"
+        },
+        "text": {
+          "es": "xUnit para casos de uso y seguridad, y Vitest para la web.",
+          "en": "xUnit for use cases and security, and Vitest for the web."
+        }
+      },
+      {
+        "title": {
+          "es": "Seguridad revisada",
+          "en": "Reviewed security"
+        },
+        "text": {
+          "es": "Protecciones contra los riesgos de OWASP para aplicaciones web y para IA.",
+          "en": "Protection against the OWASP risks for web apps and for AI."
+        }
+      },
+      {
+        "title": {
+          "es": "Preguntas con trampa",
+          "en": "Trick questions"
+        },
+        "text": {
+          "es": "Se probó con intentos de sacarle instrucciones internas o hacerle cambiar de tema.",
+          "en": "It was tested with attempts to extract internal instructions or change its subject."
+        }
+      },
+      {
+        "title": {
+          "es": "Conversaciones privadas",
+          "en": "Private conversations"
+        },
+        "text": {
+          "es": "Cada persona solo ve las suyas.",
+          "en": "Each person sees only their own."
+        }
+      }
+    ]
+  },
+  "stack": [
+    "react",
+    "typescript",
+    "dotnet",
+    "postgresql",
+    "lm-kit",
+    "tailwind",
+    "vite",
+    "react-router",
+    "tanstack-query",
+    "entity-framework",
+    "neon",
+    "api-docs",
+    "serilog",
+    "xunit",
+    "vitest"
+  ],
+  "repo": "https://github.com/StevenCardona/ask-ai",
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Diseño del chat de AskAI",
+        "en": "Design of the AskAI chat"
+      },
+      "isDesign": true
+    },
+    "screenshots": []
+  },
+  "theme": {
+    "surface": "#1a1442",
+    "accent": "#b9adff"
+  }
+}

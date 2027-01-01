@@ -1,0 +1,133 @@
+.track {
+  --travel: 480svh;
+}
+
+/* One text per stop. Without motion, below the scene. */
+.captions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 2.5rem;
+  padding-block: 4rem;
+}
+
+.caption h2 {
+  font-size: var(--size-title);
+}
+
+.caption p {
+  margin-top: 1rem;
+  font-size: clamp(1.1875rem, 1rem + 0.65vw, 1.625rem);
+  font-weight: 520;
+  line-height: 1.35;
+}
+
+.caption ul {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.4rem;
+}
+
+.caption li {
+  padding-top: 0.9rem;
+  border-top: 1px solid rgb(243 238 230 / 0.2);
+  color: #d5dae2;
+  line-height: 1.45;
+}
+
+.caption b {
+  color: var(--text);
+  font-weight: 640;
+}
+
+@media (max-width: 860px) {
+  .track {
+    --travel: 420svh;
+  }
+}
+
+/* With motion (mediaQueries.ts has the same condition): over the scene, and animateHero shows them one by one */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .captions {
+    position: absolute;
+    inset: 0;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    background: linear-gradient(
+      90deg,
+      rgb(8 10 15 / 0.97) 0%,
+      rgb(8 10 15 / 0.93) 34%,
+      rgb(8 10 15 / 0.55) 46%,
+      transparent 60%
+    );
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .caption {
+    grid-area: 1 / 1;
+    width: min(36vw, 38rem);
+    opacity: 0;
+  }
+
+  .caption h2 {
+    font-size: clamp(2.25rem, 1.2rem + 2.4vw, 4rem);
+  }
+
+  @media (max-width: 860px) {
+    .captions {
+      align-items: end;
+      padding-bottom: 5.5rem;
+      background: linear-gradient(0deg, rgb(8 10 15 / 0.97) 50%, rgb(8 10 15 / 0.8) 60%, transparent 72%);
+    }
+
+    .caption {
+      width: auto;
+    }
+
+    .caption h2 {
+      font-size: 1.875rem;
+    }
+
+    .caption p {
+      margin-top: 0.5rem;
+      font-size: 1.0625rem;
+    }
+
+    .caption ul {
+      gap: 0.55rem;
+      margin-top: 0.8rem;
+    }
+
+    .caption li {
+      padding-top: 0.55rem;
+      font-size: 0.9375rem;
+      line-height: 1.38;
+    }
+  }
+
+  @media (min-width: 861px) and (max-height: 780px) {
+    .captions {
+      padding-block: 1.5rem;
+    }
+
+    .caption h2 {
+      font-size: 2.4rem;
+    }
+
+    .caption p {
+      margin-top: 0.6rem;
+      font-size: 1.1875rem;
+    }
+
+    .caption ul {
+      gap: 0.6rem;
+      margin-top: 0.9rem;
+    }
+
+    .caption li {
+      padding-top: 0.6rem;
+      font-size: 0.9688rem;
+      line-height: 1.4;
+    }
+  }
+}

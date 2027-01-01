@@ -1,0 +1,88 @@
+/* The studio is measured in the pixels of its picture: 2576 × 1446 (studioScene.ts). */
+.view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+}
+
+/* First framing: the picture covers the window. tan(atan2()) divides two lengths into a number. */
+.stage {
+  --center-x: 1288px;
+  --scale: max(tan(atan2(100cqw, 2576px)), tan(atan2(100cqh, 1446px)));
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2576px;
+  height: 1446px;
+  transform-origin: 0 0;
+  transform: translate(calc(50cqw - var(--center-x) * var(--scale)), calc(50cqh - 723px * var(--scale)))
+    scale(var(--scale));
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.person {
+  transform-origin: 49.1% 82%;
+}
+
+.screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  transform-origin: 0 0;
+}
+
+.rightScreen {
+  width: 800px;
+  height: 483px;
+  transform: var(--fit);
+}
+
+.mainScreen {
+  top: 688px;
+  left: 764px;
+  width: 1000px;
+  height: 330px;
+  background: var(--monitor, var(--night-soft));
+}
+
+/* Laid out at the size of the window and reduced to the monitor, so it is sharp when the camera arrives */
+.showcase {
+  --inside: max(tan(atan2(100cqw, 950px)), tan(atan2(100cqh, 288px)));
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100cqw;
+  height: 100cqh;
+  transform-origin: 0 0;
+  transform: translate(calc(1264px - 50cqw / var(--inside)), calc(851px - 50cqh / var(--inside)))
+    scale(calc(1 / var(--inside)));
+}
+
+@media (max-width: 860px) {
+  .stage {
+    --center-x: 1264px;
+  }
+
+  /* Out of the first view: laid out when the camera starts (createStudioCamera) */
+  .sideScreen {
+    content-visibility: hidden;
+  }
+
+  .rightScreen {
+    width: 480px;
+    height: 290px;
+    transform: var(--fit-phone);
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Sumz",
+  "group": "learning",
+  "order": 24,
+  "featured": false,
+  "summary": {
+    "es": "Resume un artículo a partir de su enlace.",
+    "en": "Summarizes an article from its link."
+  },
+  "stack": ["react", "typescript", "redux", "vite", "tailwind"],
+  "repo": "https://github.com/StevenCardona/summarize-articles-ai",
+  "demo": {
+    "kind": "live",
+    "url": "https://summarize-articles-ai-6kfg.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Sumz",
+        "en": "Front page of Sumz"
+      }
+    }
+  }
+}

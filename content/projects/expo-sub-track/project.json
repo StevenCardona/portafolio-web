@@ -1,0 +1,26 @@
+{
+  "name": "Expo Sub Track",
+  "group": "learning",
+  "order": 29,
+  "featured": false,
+  "summary": {
+    "es": "Suscripciones guardadas en el propio teléfono.",
+    "en": "Subscriptions stored on the phone itself."
+  },
+  "stack": [
+    "react-native",
+    "expo",
+    "react",
+    "typescript",
+    "nativewind",
+    "sqlite",
+    "drizzle",
+    "tanstack-query",
+    "zustand",
+    "zod"
+  ],
+  "repo": "https://github.com/StevenCardona/expo-sub-track",
+  "media": {
+    "cover": null
+  }
+}

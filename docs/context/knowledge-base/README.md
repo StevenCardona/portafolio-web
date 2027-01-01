@@ -2,7 +2,7 @@
 
 Fuente única de verdad del portafolio: qué es, para quién, qué proyectos muestra, cómo se agrupan, cómo se ve y se siente, qué assets se necesitan y cómo queda organizado GitHub. **No inventar datos de Steven, proyectos, cifras, clientes ni resultados fuera de estos documentos.** Si falta un dato: marcarlo `[por confirmar]` y preguntar.
 
-Estado: definición cerrada para la v1 (2026-12-22). Sin código todavía.
+Estado: definición cerrada para la v1 (2026-12-22). El sitio se construye por etapas ([`../../specs/README.md`](../../specs/README.md)).
 
 ---
 
@@ -27,8 +27,8 @@ Todo es **liviano** (presupuesto de rendimiento estricto), **bilingüe** (es/en,
 | --- | --- | --- |
 | 01 | [`01-vision-y-audiencia.md`](01-vision-y-audiencia.md) | Objetivo, a quién le habla, qué debe sentir el visitante, qué no es |
 | 02 | [`02-perfil-profesional.md`](02-perfil-profesional.md) | Quién es Steven, rol, datos de contacto, tono de su voz |
-| 03 | [`03-proyectos.md`](03-proyectos.md) | Inventario completo, grupos, orden, estado, tipo de demo de cada proyecto |
-| 04 | [`04-github-y-repositorios.md`](04-github-y-repositorios.md) | Cómo queda organizado GitHub: qué repo va dónde, nombres, README estándar, limpieza |
+| 03 | `03-proyectos.md` | Inventario interno de proyectos y repositorios. **Solo en el computador de Steven, fuera de git** (D-45). Lo público está en `content/projects/` |
+| 04 | `04-github-y-repositorios.md` | Cómo se organiza GitHub, con sus pendientes. **Solo en el computador de Steven, fuera de git** (D-45) |
 | 05 | [`05-sitio-y-secciones.md`](05-sitio-y-secciones.md) | Páginas, secciones, navegación, idiomas, textos y tono |
 | 06 | [`06-experiencia-inmersiva.md`](06-experiencia-inmersiva.md) | El storyboard: qué pasa en cada tramo del scroll, en escritorio y móvil |
 | 07 | [`07-assets-con-ia.md`](07-assets-con-ia.md) | Herramientas de IA gratuitas, prompts, qué genera Steven y qué se graba |
@@ -42,7 +42,7 @@ Documentos técnicos (en inglés, fuera de esta carpeta):
 | [`../architecture.md`](../architecture.md) | Vista general: app estática, capa de contenido, motor de animación |
 | [`../coding-guidelines.md`](../coding-guidelines.md) | Cómo se escribe el código |
 | [`../frontend/`](../frontend/architecture.md) | Rutas, módulos, componentes, flujo de datos, pruebas |
-| [`../frontend/motion.md`](../frontend/motion.md) | GSAP, Lenis, secuencia en canvas, galería horizontal, movimiento reducido |
+| [`../frontend/motion.md`](../frontend/motion.md) | GSAP, Lenis, cámara del estudio, galería horizontal, fondo continuo, movimiento reducido |
 | [`../content/`](../content/architecture.md) | La "API" del frontend: esquemas, carpetas, validaciones, cómo editar |
 | [`../assets/pipeline.md`](../assets/pipeline.md) | Formatos, tamaños, scripts de frames y optimización |
 | [`../seo.md`](../seo.md) | Metadatos, hreflang, sitemap, datos estructurados, imágenes OG |
@@ -67,7 +67,7 @@ Documentos técnicos (en inglés, fuera de esta carpeta):
 | Demos | Cada proyecto declara su demo como `live` (URL), `video` o `none`; cambiarlo es editar un archivo |
 | GitHub | **Todo** el código va a GitHub, ordenado y documentado, incluidos prácticas y ejercicios. Todo público salvo los trabajos para clientes (privados; el sitio muestra solo su demo o video) |
 | Assets con IA | Imágenes con Gemini (Nano Banana); video con Google Flow (Veo); respaldo Adobe Firefly; todo en planes gratuitos |
-| Hosting | Se decide en FE-11 (propuesta: Vercel gratis); hasta entonces todo corre en local |
+| Hosting | Se decide en FE-09 (propuesta: Vercel gratis); hasta entonces todo corre en local |
 | Mantenimiento | Steven agrega proyectos y cambia enlaces editando `content/`, sin tocar componentes |
 
 ## 4. Pendientes de confirmar

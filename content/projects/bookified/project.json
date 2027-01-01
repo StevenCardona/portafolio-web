@@ -1,0 +1,36 @@
+{
+  "name": "Bookified",
+  "group": "learning",
+  "order": 21,
+  "featured": false,
+  "summary": {
+    "es": "Conversa por voz con los libros que subes.",
+    "en": "Talk out loud with the books you upload."
+  },
+  "stack": [
+    "nextjs",
+    "react",
+    "typescript",
+    "clerk",
+    "mongodb",
+    "vapi",
+    "tailwind",
+    "shadcn-ui",
+    "react-hook-form",
+    "zod"
+  ],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://bookified-indol.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Biblioteca de Bookified",
+        "en": "Bookified library"
+      }
+    }
+  }
+}

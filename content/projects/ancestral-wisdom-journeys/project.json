@@ -1,0 +1,25 @@
+{
+  "name": "Ancestral Wisdom Journeys",
+  "group": "client",
+  "order": 15,
+  "featured": false,
+  "summary": {
+    "es": "Página de inscripción a un encuentro de medicina ancestral.",
+    "en": "Sign-up page for an ancestral medicine gathering."
+  },
+  "stack": ["react", "typescript", "vite", "tailwind", "shadcn-ui", "framer-motion", "resend"],
+  "repo": null,
+  "demo": {
+    "kind": "live",
+    "url": "https://ancestral-power.vercel.app"
+  },
+  "media": {
+    "cover": {
+      "file": "cover.webp",
+      "alt": {
+        "es": "Portada de Ancestral Wisdom Journeys",
+        "en": "Front page of Ancestral Wisdom Journeys"
+      }
+    }
+  }
+}

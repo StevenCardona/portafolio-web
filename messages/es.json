@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "title": "Steven Cardona — Ingeniero de Software Full-Stack · React y .NET",
+    "description": "Ingeniero de Software Full-Stack con más de 4 años creando portales empresariales con React, .NET, Angular y Node.js, del requerimiento a producción."
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido"
+  },
+  "nav": {
+    "label": "Principal",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "email": "Correo",
+    "otherLanguage": "English",
+    "switchLanguage": "Ver en inglés"
+  },
+  "hero": {
+    "label": "Presentación",
+    "viewProjects": "Ver proyectos",
+    "downloadCv": "Descargar CV",
+    "cvLanguage": {
+      "es": "En español",
+      "en": "En inglés"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "featured": "Proyectos destacados",
+    "goToProject": "Ir a un proyecto"
+  },
+  "project": {
+    "viewDetails": "Ver detalles",
+    "viewProjectDetails": "Ver detalles del proyecto",
+    "viewDemo": "Ver demo",
+    "viewVideo": "Ver video",
+    "viewCode": "Ver en GitHub",
+    "privateCode": "Código privado",
+    "moreTechnologies": "y {count} más",
+    "group": {
+      "product": "Producto propio",
+      "client": "Cliente",
+      "lab": "Práctica",
+      "learning": "Curso"
+    },
+    "kindAndStatus": "{kind}, {status}",
+    "status": {
+      "live": "en producción",
+      "done": "terminado",
+      "in-progress": "en desarrollo",
+      "design": "en diseño"
+    },
+    "audience": "Para quién:",
+    "onPhone": "{name} en el celular",
+    "isDesign": "Imagen del diseño. La captura real está pendiente."
+  },
+  "projectPage": {
+    "summaryLabel": "Sobre {name}",
+    "about": "El proyecto",
+    "problem": "El problema",
+    "solution": "La solución",
+    "features": "Qué hace",
+    "audience": "Para quién",
+    "goal": "El objetivo",
+    "howItIsMade": "Cómo está hecho",
+    "index": "Secciones del proyecto",
+    "lookInside": "Míralo por dentro",
+    "howItWorks": "Cómo funciona",
+    "architecture": "Arquitectura",
+    "technologies": "Tecnologías",
+    "ai": "La IA",
+    "quality": "Calidad y seguridad",
+    "designNote": "Lo que ves es el diseño. Las capturas de la aplicación en uso están pendientes.",
+    "nextProject": "Siguiente proyecto"
+  },
+  "technologyArea": {
+    "frontend": "Interfaz",
+    "backend": "Servidor",
+    "data": "Datos",
+    "ai": "IA",
+    "mobile": "Móvil",
+    "quality": "Calidad y entrega"
+  },
+  "skills": {
+    "title": "Qué sé hacer",
+    "text": "Las herramientas que uso, para qué las uso y dónde las he puesto a prueba.",
+    "usedIn": "Lo he usado en {places}.",
+    "learning": "Lo que estoy aprendiendo"
+  },
+  "explorer": {
+    "title": "Todos mis proyectos",
+    "text": "Elige una tecnología y mira dónde la he usado.",
+    "filter": "Filtrar por tecnología",
+    "all": "Todas",
+    "count": "{count, plural, one {# proyecto} other {# proyectos}}",
+    "countSome": "{shown} de {count} proyectos",
+    "countWith": "{count, plural, one {# proyecto} other {# proyectos}} con {technology}",
+    "showAll": "Ver los {count} proyectos"
+  },
+  "career": {
+    "title": "Trayectoria",
+    "text": "De las pruebas automatizadas a construir productos completos.",
+    "period": "{start} a {end}",
+    "today": "hoy",
+    "years": "{years, plural, one {# año} other {# años}}",
+    "months": "{months, plural, one {# mes} other {# meses}}"
+  },
+  "studies": {
+    "title": "Estudios y certificados",
+    "years": "{start} a {end}",
+    "certificates": "Certificados",
+    "openCertificate": "Cada tarjeta abre el PDF o la imagen."
+  },
+  "contact": {
+    "title": "Hablemos",
+    "cv": {
+      "es": "CV en español",
+      "en": "CV en inglés"
+    }
+  },
+  "footer": {
+    "aiNotice": "La escena del estudio se generó con IA. Los proyectos son reales."
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "Puede que el enlace haya cambiado. Desde el inicio llegas a todos mis proyectos.",
+    "goHome": "Ir al inicio"
+  }
+}

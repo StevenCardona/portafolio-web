@@ -1,0 +1,15 @@
+{
+  "name": "Grocify",
+  "group": "learning",
+  "order": 27,
+  "featured": false,
+  "summary": {
+    "es": "Lista y planeación de compras en el celular.",
+    "en": "Shopping lists and planning on the phone."
+  },
+  "stack": ["react-native", "expo", "react", "typescript", "nativewind", "clerk", "neon", "drizzle"],
+  "repo": "https://github.com/StevenCardona/grocify-app",
+  "media": {
+    "cover": null
+  }
+}

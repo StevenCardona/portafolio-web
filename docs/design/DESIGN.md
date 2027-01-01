@@ -35,7 +35,8 @@ Status: **approved by Steven on 2026-12-31 (third version)** — open [`wirefram
 | Fonts (Archivo and JetBrains Mono, SIL OFL) | `shared/fonts/` |
 | Studio pictures and project captures | `wireframes/assets/studio/`, `wireframes/assets/projects/` |
 | Texts and data (Spanish) | `wireframes/assets/data.js`, `details.js`, `profile.js` |
-| Still to make | Flags of Colombia and the United States as small SVGs, favicon and app icons, 404 page |
+| Social images | Drawn by code: [`../context/seo.md`](../context/seo.md) §2 |
+| Icons | `src/app/icon.svg` (browser) and `src/app/apple-icon.png` (iPhone home screen) |
 
 ## 4. Never the typical AI look
 
@@ -52,7 +53,7 @@ A design review rejects any of these:
 
 ## 5. Tokens
 
-Source of truth: [`shared/tokens.css`](shared/tokens.css). FE-01 moves it to `src/app/globals.css` and maps it to Tailwind with `@theme inline`.
+Source of truth: [`shared/tokens.css`](shared/tokens.css). The site has them in `src/app/globals.css`, mapped to Tailwind with `@theme inline`. From FE-01 a change is made there.
 
 | Token | Value | Use |
 | --- | --- | --- |
@@ -65,7 +66,7 @@ Each featured project has a background and an accent (`color` in `wireframes/ass
 
 ## 6. Rules for code (apply once tokens exist)
 
-- No hex colours in components: tokens only; project colours through `--accent` / `--accent-surface`, mapped from content (frontend/architecture §7).
+- No hex colours in components: tokens only; project colours through `--chapter` / `--chapter-accent`, mapped from content (frontend/architecture §7).
 - Every interactive element has hover, focus-visible, active and disabled states; the focus ring is always visible, on every project surface too.
 - Components use only semantic tokens (`bg-background`, `text-foreground`…).
 - Type sizes only from the scale; line length of body text 60–75 characters.

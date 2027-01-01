@@ -1,0 +1,15 @@
+{
+  "name": "Stars Users",
+  "group": "lab",
+  "order": 18,
+  "featured": false,
+  "summary": {
+    "es": "Directorio de usuarios que se alimenta de una API.",
+    "en": "User directory fed by an API."
+  },
+  "stack": ["nextjs", "react", "typescript", "tanstack-query", "zustand", "tailwind"],
+  "repo": null,
+  "media": {
+    "cover": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Board Flow",
+  "group": "lab",
+  "order": 12,
+  "featured": false,
+  "summary": {
+    "es": "Tableros y columnas para organizar los proyectos de un equipo.",
+    "en": "Boards and columns to organize a team's projects."
+  },
+  "stack": [
+    "react",
+    "typescript",
+    "vite",
+    "express",
+    "postgresql",
+    "sequelize",
+    "tailwind",
+    "shadcn-ui",
+    "tanstack-query",
+    "react-router",
+    "zod",
+    "jwt"
+  ],
+  "repo": "https://github.com/StevenCardona/app-board-flow",
+  "demo": {
+    "kind": "live",
+    "url": "https://app-board-flow.vercel.app"
+  },
+  "media": {
+    "cover": null
+  }
+}

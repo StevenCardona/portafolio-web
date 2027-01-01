@@ -35,7 +35,7 @@ Herramientas locales (gratis): **ffmpeg** (extraer y optimizar frames y videos),
 | 6 | **Capturas para el caso de estudio** (3–6 por proyecto) | Capturas reales | Agente | AS-02 |
 | 7 | **Video completo del demo** (1–3 min, para proyectos con `demo: video`) | Grabación real con narración opcional, subida a YouTube (no listado) o como archivo | Steven graba; agente prepara guion | AS-02 |
 | 8 | **Imagen de ambiente por proyecto** (opcional) | IA (Gemini) con el tema del proyecto, o fotos reales del cliente | Steven | AS-02 |
-| 9 | **Imágenes para compartir (Open Graph)** | Se generan por código con el nombre y color de cada página | Agente | FE-09 |
+| 9 | **Imágenes para compartir (Open Graph)** | Se generan por código con el nombre y color de cada página | Agente | FE-08 |
 | 10 | **Íconos de tecnologías** | Simple Icons (SVG) + SVG propios para los que no existan (LM-Kit, Neon si falta) | Agente | FE-02 |
 
 **Regla:** las pantallas de las apps siempre son reales. La IA solo genera la habitación del banner y sus fondos. Nunca una captura falsa de una app.

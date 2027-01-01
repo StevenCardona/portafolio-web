@@ -1,0 +1,19 @@
+{
+  "name": "AI Travel Agency",
+  "group": "learning",
+  "order": 19,
+  "featured": false,
+  "summary": {
+    "es": "Panel de una agencia que arma itinerarios de viaje con IA.",
+    "en": "Dashboard of an agency that builds travel itineraries with AI."
+  },
+  "stack": ["react", "typescript", "react-router", "vite", "appwrite", "gemini", "tailwind", "docker"],
+  "repo": "https://github.com/StevenCardona/ai-travel-agency-dashboard",
+  "demo": {
+    "kind": "live",
+    "url": "https://ai-travel-agency-dashboard.vercel.app"
+  },
+  "media": {
+    "cover": null
+  }
+}
