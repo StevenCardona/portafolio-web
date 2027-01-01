@@ -8,6 +8,8 @@ import { getProjectActions } from '@/shared/components/getProjectActions';
 type ProjectActionsProps = {
   project: Project;
   look: 'links' | 'buttons';
+  /** In the page of the project, which does not link to itself */
+  isOwnPage?: boolean;
 };
 
 const icons = {
@@ -21,10 +23,11 @@ const linkClass =
   'inline-flex items-center gap-2 py-1.5 font-medium text-accent underline decoration-1 underline-offset-[0.28em] hover:text-accent-strong hover:decoration-2 [&_svg]:size-4';
 
 /** Links to the page, the demo and the code of a project, in a new tab. */
-export function ProjectActions({ project, look }: ProjectActionsProps) {
+export function ProjectActions({ project, look, isOwnPage = false }: ProjectActionsProps) {
   const t = useTranslations('project');
   const locale = useLocale();
-  const actions = getProjectActions(project, locale);
+  const allActions = getProjectActions(project, locale);
+  const actions = isOwnPage ? allActions.filter(({ kind }) => kind !== 'viewDetails') : allActions;
   const isButtons = look === 'buttons';
 
   if (actions.length === 0) {
