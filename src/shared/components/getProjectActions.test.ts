@@ -8,7 +8,7 @@ const { projects } = parseContent(readContentFiles(), () => true);
 function getKinds(slug: string) {
   const project = projects.find((candidate) => candidate.slug === slug);
 
-  return project ? getProjectActions(project).map((action) => action.kind) : null;
+  return project ? getProjectActions(project, 'es').map((action) => action.kind) : null;
 }
 
 describe('getProjectActions', () => {
@@ -16,8 +16,8 @@ describe('getProjectActions', () => {
     expect(getKinds('azura')).toEqual(['viewDemo', 'viewCode']);
   });
 
-  it('shows only the code when there is no demo', () => {
-    expect(getKinds('carledger')).toEqual(['viewCode']);
+  it('leads first to the page of a featured project, and leaves out the demo it does not have', () => {
+    expect(getKinds('carledger')).toEqual(['viewDetails', 'viewCode']);
   });
 
   it('shows nothing for private code without a demo', () => {
@@ -27,9 +27,10 @@ describe('getProjectActions', () => {
   it('never shows the code of a client, even with an address by mistake', () => {
     const clients = projects.filter((project) => project.group === 'client');
     const clientsWithCode = clients.map((client) => ({ ...client, repo: 'https://github.com/x/y' }));
-    const kinds = clientsWithCode.flatMap(getProjectActions).map((action) => action.kind);
+    const kinds = clientsWithCode.flatMap((client) => getProjectActions(client, 'es')).map((action) => action.kind);
 
     expect(clients).toHaveLength(4);
-    expect(kinds).toEqual(['viewDemo', 'viewDemo', 'viewDemo', 'viewDemo']);
+    expect(kinds).not.toContain('viewCode');
+    expect(kinds.filter((kind) => kind === 'viewDemo')).toHaveLength(4);
   });
 });
