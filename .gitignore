@@ -33,3 +33,6 @@ docs/design/wireframes/pdf/
 
 .DS_Store
 Thumbs.db
+
+# Link to the Vercel project
+.vercel

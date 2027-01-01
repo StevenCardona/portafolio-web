@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft |
+| Status | In progress |
 | Branch | `spec/fe-09-deployment` |
 | Depends on | FE-08 |
 | Repos touched | this repo; Vercel project |
@@ -18,8 +18,8 @@ The portfolio is public with HTTPS on Vercel's free address, publishes itself wi
 
 ## Tasks
 
-- [ ] 1. Check Vercel's free plan again and record the date.
-- [ ] 2. Vercel project and variable.
+- [x] 1. Check Vercel's free plan again and record the date.
+- [x] 2. Vercel project and variable.
 - [ ] 3. Release with Steven's OK.
 - [ ] 4. Production checks.
 - [ ] 5. Search Console.
