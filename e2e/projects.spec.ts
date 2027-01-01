@@ -5,9 +5,10 @@ const clientSlugs = ['asdeoccidente', 'ecuestriando', 'ancestral-wisdom-journeys
 for (const path of ['/', '/en']) {
   test(`every project is listed at ${path}, with its pictures`, async ({ page }) => {
     await page.goto(path);
-    const cards = page.locator('#tecnologias > ul > li');
+    const cards = page.locator('#tecnologias [data-project]');
 
     await expect(cards).toHaveCount(35);
+    await page.getByRole('button', { name: /^(Ver los|View all) 35/ }).click();
 
     for (const picture of await cards.locator('img').all()) {
       await picture.scrollIntoViewIfNeeded();
