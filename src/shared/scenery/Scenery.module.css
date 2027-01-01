@@ -1,0 +1,39 @@
+.scenery {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--night);
+}
+
+/* Taller than the window, so it can move a little while its section passes */
+.layer {
+  position: absolute;
+  inset: -7% 0;
+  opacity: 0;
+}
+
+.layer img {
+  object-fit: cover;
+}
+
+/* How much of each picture is seen: the text over it must be easy to read */
+.layer[data-layer='city'] img {
+  opacity: 0.8;
+}
+
+.layer[data-layer='lights'] img {
+  opacity: 0.5;
+  transform: scaleX(-1);
+}
+
+.layer[data-layer='coast'] img {
+  opacity: 0.24;
+}
+
+/* Nothing moves it: the city stays behind the whole page */
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .layer[data-layer='city'] {
+    opacity: 0.5;
+  }
+}

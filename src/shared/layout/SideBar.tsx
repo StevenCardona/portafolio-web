@@ -2,7 +2,7 @@ import { Mail, Monitor, User } from 'lucide-react';
 import { getLocale, getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 import { getContent } from '@/content/getContent';
-import { localize } from '@/content/localize';
+import { getWhatsappUrl } from '@/content/getWhatsappUrl';
 import { getPathname, type PageHref } from '@/i18n/getPathname';
 import { BrandIcon } from '@/shared/components/BrandIcon';
 import { LanguageSwitch } from '@/shared/layout/LanguageSwitch';
@@ -25,8 +25,7 @@ export async function SideBar({ href }: SideBarProps) {
   const otherLocale = locale === 'es' ? 'en' : 'es';
   const homePath = getPathname({ href: '/', locale });
   const { site } = getContent();
-  const { email, github, linkedin, whatsapp } = site.contact;
-  const whatsappMessage = encodeURIComponent(localize(whatsapp.message, locale));
+  const { email, github, linkedin } = site.contact;
 
   return (
     <nav
@@ -48,7 +47,7 @@ export async function SideBar({ href }: SideBarProps) {
         </li>
         <li>
           <SideBarLink
-            href={`https://wa.me/${whatsapp.number}?text=${whatsappMessage}`}
+            href={getWhatsappUrl(site, locale)}
             icon={<BrandIcon brand="whatsapp" />}
             label="WhatsApp"
             isExternal

@@ -4,7 +4,8 @@
   gap: 3cqh;
   height: 100%;
   padding: clamp(2rem, 6cqh, 4rem) clamp(1.25rem, 5.75rem, 7cqw) 5cqh;
-  background: var(--night-soft);
+  /* It ends in the colour of the page, or its edge would be seen when the gallery arrives */
+  background: linear-gradient(180deg, var(--night-soft) 70%, var(--night));
 }
 
 .title {

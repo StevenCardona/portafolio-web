@@ -10,7 +10,8 @@ How images and videos are prepared, named, sized and checked. What each asset is
 assets-src/                         NOT in git: originals as delivered
   studio/                           the only lossless copy of the approved scene, and its prompts
 public/
-  media/studio/                     scene and person, in two sizes; backgrounds and dawn (FE-07)
+  media/studio/                     scene and person, in two sizes
+  media/scenery/                    pictures of the background, the shelf and the dawn
   media/ai-tools/                   logos of the AI tools
   media/projects/<slug>/            captures; preview.mp4 + preview.webm + poster when they exist
   documents/cv/  documents/certificates/
@@ -39,7 +40,8 @@ If the scene is ever generated again, the monitor corners in the `Studio` code c
 | --- | --- | --- | --- |
 | Studio layer | AVIF with transparency | 2576, and a smaller one for phones | 200 KB each |
 | Logo | SVG; WebP at 256 if the SVG has filters, which are drawn again on every zoom | — | 10 KB |
-| Background | WebP | 1920 | 80 KB |
+| Background | AVIF, already blurred | 1280 | 80 KB |
+| Dawn of the contact | AVIF | 2200, and 1500 for phones | 150 KB |
 | Project capture | WebP or AVIF | 1440 (next/image makes the smaller ones) | 150 KB |
 | Certificate | PDF, or WebP at 1600 | — | 1 MB |
 

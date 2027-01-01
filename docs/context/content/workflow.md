@@ -43,6 +43,8 @@ Add it to `content/stack.json` with a unique `id` and an `area`, and use its `id
 
 ## Add a role or a study
 
+The time in a role that has not ended is counted until the day of the last build.
+
 In `content/timeline.json`, add the role to the `roles` of its company, newest first, or a new company to `career`. Studies go in `education`.
 
 ## Change contact links

@@ -70,11 +70,19 @@
 
   /* Height of the bottom bar on phones, and room for the side bar on desktop */
   --bottom-bar: 60px;
+  /* The contact section goes on behind the footer */
+  --footer-height: 9rem;
   --side-bar-room: 5.75rem;
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --duration-fast: 180ms;
   --duration: 420ms;
+}
+
+@media (min-width: 861px) {
+  :root {
+    --footer-height: 4.75rem;
+  }
 }
 
 @layer base {

@@ -53,6 +53,7 @@ src/
     layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch
     motion/                    gsapSetup, mediaQueries, useLazyMotion, SmoothScroll (FE-03)
     studio/                    Studio, its geometry, its camera, and the opening that the hero and the project page share
+    scenery/                   Scenery: the one background of the page (FE-07)
     components/                pieces used by two or more modules: ProjectActions, TechnologyBadges, BrandIcon
     seo/                       buildMetadata, siteUrl
   content/                     loader + schemas + one function per file (FE-02)

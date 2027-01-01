@@ -4,7 +4,7 @@ How scroll-driven motion is built. What moves and when is decided in the storybo
 
 Decisions: D-06 (one engine: GSAP + Lenis + CSS), D-10 (budget as acceptance criteria), D-30 (still studio with a camera), D-39 (one background).
 
-Status: approved in the wireframes; built from FE-03.
+Status: approved in the wireframes; built from FE-03 to FE-07.
 
 ---
 
@@ -33,7 +33,7 @@ GSAP and its plugins are free for commercial use. SplitText and Flip are not use
 
 1. Inside `gsap.matchMedia(root)` with named conditions: `canMove` (no reduced motion) and `isPhone` (≤ 860 px). What the function returns undoes everything.
 2. Without `canMove` nothing is created: everything is visible from the start.
-3. Only `transform`, `opacity` and `clip-path`. Exceptions: the background colour of the gallery and the masks that melt it into the page, both measured.
+3. Only `transform`, `opacity` and `clip-path`. Exceptions: the background colour of the page and of the gallery, and the masks that melt the gallery into the page, all measured.
 4. The page is complete without JavaScript: hidden initial states are set by JavaScript, or in CSS under `@media (scripting: enabled) and (prefers-reduced-motion: no-preference)`.
 5. The text of the first view is never invisible at the start: a fade from 0 delays the LCP by more than a second. It may slide.
 6. Scroll-linked motion uses `scrub`. No `snap`.
@@ -57,9 +57,19 @@ Used by the hero and by every project page.
 - On phones the side screens are outside the first view: `content-visibility: hidden` until the camera approaches them. It halves the layout time of the page load.
 - No blur or SVG filter inside the scene: it is drawn again on every zoom.
 
-## 5. The background (`Scenery`, FE-07)
+## 5. The background (`Scenery`)
 
-A fixed layer behind the page with three pictures and a colour. Each section names its picture; the picture dissolves in and out while the section passes. Sections are transparent. The gallery melts into it at both ends with a mask.
+- A fixed layer behind the page with a colour and the pictures that the page asks for (`<Scenery scenes={['city', 'lights', 'coast']} />`). Sections are transparent over it.
+- A section names its picture in `data-scene` and its colour in `data-tone` (a token of `globals.css`). `animateScenery` shows the picture while the section passes and changes the colour when it crosses the middle of the window.
+- How much of each picture is seen is in `Scenery.module.css`: the text over it must pass AA contrast.
+- With reduced motion or without JavaScript, the city stays behind the whole page.
+- The gallery melts into it at both ends with a mask, and the contact picture with another one.
+
+### Career, studies and contact
+
+- `animateCareer`: the line of each company is drawn with the scroll and lights its roles when it reaches them.
+- `animateStudies`: the certificates arrive one after the other.
+- `animateContact`: the picture of the dawn moves away while the section arrives. The section goes on behind the footer (`--footer-height`).
 
 ## 6. The gallery
 

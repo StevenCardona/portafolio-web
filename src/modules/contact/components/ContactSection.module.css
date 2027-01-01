@@ -1,0 +1,66 @@
+/* The footer is over the picture: the section goes on behind it */
+.section {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5rem;
+  min-height: 100svh;
+  margin-bottom: calc(-1 * var(--footer-height));
+  padding-top: clamp(6rem, 15vh, 10rem);
+  padding-bottom: calc(var(--footer-height) + 1rem);
+}
+
+/* It melts into the background above instead of beginning in a line */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  mask-image: linear-gradient(180deg, transparent, #000 38%);
+}
+
+.backdrop img {
+  width: 100%;
+  height: 185%;
+  max-width: none;
+  /* Without the edge of the ceiling, which would look like a cut */
+  margin-top: -14%;
+  object-fit: cover;
+  object-position: 58% 0;
+}
+
+/* Shade that keeps the text readable */
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(36 31 53 / 0.7),
+    rgb(20 17 28 / 0.5) 30%,
+    rgb(14 12 20 / 0.72) 55%,
+    rgb(14 12 20 / 0.95) 88%
+  );
+}
+
+@media (min-width: 861px) {
+  .backdrop img {
+    height: 118%;
+    margin-top: 0;
+    object-position: 50% 35%;
+  }
+
+  .backdrop::after {
+    background:
+      linear-gradient(90deg, rgb(20 17 28 / 0.72), rgb(20 17 28 / 0.5) 45%, transparent 85%),
+      linear-gradient(
+        180deg,
+        rgb(36 31 53 / 0.7) 0%,
+        rgb(36 31 53 / 0.35) 26%,
+        rgb(20 17 28 / 0.3) 48%,
+        rgb(14 12 20 / 0.94) 88%
+      );
+  }
+}
