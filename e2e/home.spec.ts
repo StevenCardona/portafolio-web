@@ -26,7 +26,7 @@ for (const { path, lang, role, other } of languages) {
 
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expect(page.getByRole('heading', { level: 1, name: 'Steven Cardona' })).toBeVisible();
-      await expect(page.getByText(role, { exact: true })).toBeVisible();
+      await expect(page.locator('#inicio').getByText(role, { exact: true })).toBeVisible();
       expect(problems).toEqual([]);
     });
 

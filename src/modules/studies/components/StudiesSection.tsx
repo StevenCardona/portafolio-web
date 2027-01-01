@@ -37,7 +37,7 @@ export async function StudiesSection() {
         <h3 className="text-title">{t('certificates')}</h3>
         {hasFiles && <p className="text-text/80">{t('openCertificate')}</p>}
       </div>
-      <ul className="grid gap-x-5 gap-y-8 desktop:grid-cols-3">
+      <ul className="grid gap-x-5 gap-y-8 min-[600px]:grid-cols-2 desktop:grid-cols-3">
         {certificates.map((certificate) => (
           <li key={`${certificate.issuer} ${localize(certificate.title, 'en')}`} data-certificate>
             <CertificateCard certificate={certificate} />
