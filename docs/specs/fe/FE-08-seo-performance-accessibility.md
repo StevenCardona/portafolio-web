@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | In progress |
+| Status | Done |
 | Branch | `spec/fe-08-seo-performance-accessibility` |
 | Depends on | FE-07 |
 | Repos touched | this repo |
@@ -23,7 +23,7 @@ The finished site is easy to find, fast and usable by everyone, measured against
 - [x] 3. Lighthouse in CI.
 - [x] 4. Accessibility review and fixes.
 - [x] 5. Widths and browsers.
-- [ ] 6. Texts with Steven.
+- [x] 6. Texts with Steven.
 - [x] 7. Clean-up.
 
 ## Acceptance criteria
@@ -33,10 +33,11 @@ The finished site is easy to find, fast and usable by everyone, measured against
 - [x] AC3 — Each page has its social image of 1200 × 630.
 - [ ] AC4 — Keyboard and NVDA walk-throughs end without blockers.
 - [x] AC5 — No overflow or overlapping text at 360, 390, 768, 1024, 1280, 1440 and 1920 px.
-- [ ] AC6 — Steven approves the texts in both languages.
+- [x] AC6 — Steven approves the texts in both languages.
 
 ## Follow-ups
 
+- FE-09: listen to the site with NVDA (AC4). Installing it needs Steven's OK.
 - FE-09: Google's Rich Results Test, the preview in WhatsApp and LinkedIn, and Lighthouse on the public address.
 - **The home on phones.** What is left is the first layout of the page (about 135 ms here): switching off one section at a time changes little, and one single weight and width of the letter would save a third, which changes the approved design. Measure it on the public address before deciding.
 - The `lighthouse` job of CI has not run yet on GitHub: its computers may need another limit. If it fails, look at the numbers before changing it.
@@ -44,7 +45,7 @@ The finished site is easy to find, fast and usable by everyone, measured against
 
 ## Close-out
 
-2027-01-01. Everything is built and measured. Open: the texts with Steven (AC6), a walk with NVDA (AC4) and the phone score of the home, one point short here (AC1).
+2027-01-01. Everything is built and measured. Steven approved the texts and closed the spec with two things left for FE-09: the phone score of the home, one point short here (AC1), and a walk with NVDA (AC4).
 
 | AC | Evidence |
 | --- | --- |
@@ -53,7 +54,7 @@ The finished site is easy to find, fast and usable by everyone, measured against
 | AC3 | The same test opens the 22 images: JPEG, 1200 × 630, under 300 KB |
 | AC4 | **Partly.** Tab key on the home and a project page, 1440 and 360 px: every stop is visible, with its ring and not covered. axe on the 22 pages at 1440 and 320 px: no violations. The reading order was read from the accessibility tree. NVDA is not installed on this computer, so nobody has listened to the site yet |
 | AC5 | Home at the seven widths in Chrome, and at 390, 1024 and 1440 px in Firefox and WebKit (390 and 1440 in Edge), scrolled from start to end: no overflow, no overlapping text, no errors in the console. Project page at the seven widths in Chrome |
-| AC6 | Waiting for Steven |
+| AC6 | Approved by Steven on 2027-01-01, from a sheet with every text side by side |
 
 - **Found and fixed:** the preparation of the animations was one task of about 280 ms on a slow phone and is now several of 60 to 100 ms; the bar of the phone could cover the button with the focus; "Hablemos" went past the edge at 320 px; the text behind the section menu of a project showed through it on phones.
 - **Clean-up:** no unused files, packages or messages.
