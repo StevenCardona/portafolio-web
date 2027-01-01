@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft |
+| Status | In progress |
 | Branch | `spec/fe-08-seo-performance-accessibility` |
 | Depends on | FE-07 |
 | Repos touched | this repo |

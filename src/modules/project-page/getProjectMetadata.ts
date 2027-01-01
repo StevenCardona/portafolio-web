@@ -11,9 +11,15 @@ export function getProjectMetadata(slug: string, locale: Locale): Metadata {
     return {};
   }
 
+  const name = localize(project.name, locale);
+
   return {
-    title: localize(project.name, locale),
+    title: name,
     description: localize(project.page.solution, locale),
-    ...buildMetadata({ locale, href: `/projects/${slug}` }),
+    ...buildMetadata({
+      locale,
+      href: `/projects/${slug}`,
+      imageAlt: `${name}. ${localize(project.tagline, locale)}`,
+    }),
   };
 }
