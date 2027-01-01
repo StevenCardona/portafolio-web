@@ -5,8 +5,9 @@
   --on-accent: var(--night);
 }
 
-/* The scroll of the camera, and room for texts longer than those of the home */
+/* The scroll of the camera, and room for texts longer than those of the home: the longest name has 13 letters */
 .track {
+  --name-size: min(var(--size-hero), 10.2vw);
   --travel: 400svh;
   --role-width: 24ch;
   --fact-width: 12.5rem;
@@ -45,11 +46,20 @@
 
 .next {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 6fr) minmax(0, 7fr);
   gap: 2rem 4rem;
   align-items: center;
   padding-block: clamp(7rem, 13vw, 12rem) clamp(4rem, 7vw, 6rem);
   background: linear-gradient(180deg, transparent, var(--chapter) 34%);
+}
+
+.nextName {
+  margin-top: 0.6rem;
+  font-size: min(var(--size-display), 4.5vw);
+  font-weight: 640;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  line-height: 1;
 }
 
 .nextPicture {
@@ -72,6 +82,10 @@
 @media (max-width: 860px) {
   .next {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nextName {
+    font-size: min(var(--size-display), 10.2vw);
   }
 }
 

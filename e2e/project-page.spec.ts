@@ -40,6 +40,15 @@ function findCutPanes(page: Page) {
   });
 }
 
+/** Names that do not fit in their place */
+function findCutNames(page: Page) {
+  return page
+    .locator('h1, [data-next-name]')
+    .evaluateAll((names) =>
+      names.filter((name) => name.scrollWidth > name.clientWidth).map((name) => name.textContent),
+    );
+}
+
 for (const slug of slugs) {
   test(`${slug} has its page, complete, in both languages`, async ({ page }) => {
     const errors: string[] = [];
@@ -59,6 +68,7 @@ for (const slug of slugs) {
       await expect(page.locator('#ia')).toHaveCount(slugsWithAi.includes(slug) ? 1 : 0);
       await expect(getIndexLinks(page, label)).toHaveCount(slugsWithAi.includes(slug) ? 6 : 5);
       expect(await findCutPanes(page), address).toEqual([]);
+      expect(await findCutNames(page)).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBe(0);
     }
 

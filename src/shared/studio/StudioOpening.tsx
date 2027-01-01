@@ -44,7 +44,7 @@ export function StudioOpening({ label, studio, title, role, phrase, actions, fac
           <div className={styles.introBottom}>
             <div className={styles.actions}>{actions}</div>
             <dl className={styles.facts}>
-              {facts.map(({ title: factTitle, content, isWide, isDesktopOnly }) => (
+              {facts.map(({ title: factTitle, content, isWide = false, isDesktopOnly = false }) => (
                 <div key={factTitle} data-wide={isWide} data-desktop-only={isDesktopOnly}>
                   <dt>{factTitle}</dt>
                   <dd>{content}</dd>

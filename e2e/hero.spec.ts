@@ -28,6 +28,15 @@ test.describe('hero', () => {
     await expect(page.locator('[data-hero-caption=about]')).toBeInViewport({ ratio: 1 });
   });
 
+  test('the first view has the facts about Steven, one less on phones', async ({ page, isMobile }) => {
+    await openHome(page);
+    const facts = page.locator('[data-opening-intro] dt');
+
+    await expect(facts).toHaveCount(5);
+    await expect(facts.filter({ visible: true })).toHaveCount(isMobile ? 4 : 5);
+    await expect(facts.first()).toBeInViewport({ ratio: 1 });
+  });
+
   test('ends inside the monitor, with the projects filling the window', async ({ page }) => {
     await openHome(page);
     await page.locator('#inicio').evaluate((track) => {

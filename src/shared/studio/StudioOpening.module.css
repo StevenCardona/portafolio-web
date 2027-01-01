@@ -37,7 +37,7 @@
   /* Room for the letters that go below the line, which the reveal would cut */
   margin-block: -0.1em;
   padding-block: 0.1em;
-  font-size: var(--size-hero);
+  font-size: var(--name-size, var(--size-hero));
   font-stretch: 121%;
   line-height: 0.94;
   letter-spacing: -0.04em;
@@ -90,7 +90,7 @@
   max-width: var(--fact-width, 9rem);
 }
 
-.facts > [data-wide] {
+.facts > [data-wide='true'] {
   max-width: 19rem;
 }
 
@@ -171,11 +171,11 @@
     max-width: none;
   }
 
-  .facts > [data-wide] {
+  .facts > [data-wide='true'] {
     grid-column: 1 / -1;
   }
 
-  .facts > [data-desktop-only] {
+  .facts > [data-desktop-only='true'] {
     display: none;
   }
 
@@ -194,7 +194,7 @@
 
 @media (min-width: 861px) and (max-height: 780px) {
   .name {
-    font-size: min(var(--size-hero), 14vh);
+    font-size: min(var(--name-size, var(--size-hero)), 14vh);
   }
 
   .role {

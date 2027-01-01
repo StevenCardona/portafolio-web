@@ -27,7 +27,7 @@ export function NextProject({ project }: NextProjectProps) {
     >
       <div>
         <p className="font-medium text-(--chapter-accent)">{t('nextProject')}</p>
-        <p className="mt-2.5 text-display leading-none font-semibold tracking-[-0.035em] [font-stretch:118%]">
+        <p data-next-name className={styles.nextName}>
           {localize(name, locale)}
         </p>
         <p className="mt-4 text-lead leading-snug">{localize(tagline, locale)}</p>
