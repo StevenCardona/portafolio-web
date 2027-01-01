@@ -88,6 +88,12 @@
 @layer base {
   html {
     background: var(--night);
+    /* What gets the focus never stays behind the bar of the phone */
+    scroll-padding-bottom: 5rem;
+
+    @media (width >= 861px) {
+      scroll-padding-bottom: 0;
+    }
   }
 
   body {

@@ -2,7 +2,7 @@
 
 How the SEO goals of [`knowledge-base/08-seo-y-rendimiento.md`](knowledge-base/08-seo-y-rendimiento.md) §1 are built. Helpers live in `src/shared/seo/`.
 
-Status: base metadata in FE-01, complete in FE-08.
+Status: complete since FE-08; the last checks need the public address (FE-09).
 
 ---
 
@@ -23,7 +23,9 @@ Every page exports `generateMetadata`, which calls `buildMetadata()`:
 
 ## 2. Social images
 
-Generated at build with `next/og`, 1200 × 630, one for the home and one per project: dark surface, the project's accent, its name in Archivo and Steven's name small.
+Drawn in the build by `src/modules/social-image/` with `next/og`, 1200 × 630, one per page and language: `/social/<locale>/home.jpg` and `/social/<locale>/<slug>.jpg`. The home shows the studio; a project shows its colours, its name in Archivo, its phrase and its cover. A new featured project gets its own without touching code.
+
+They are JPEG under 300 KB (checked by `e2e/seo.spec.ts`), because WhatsApp leaves out heavy previews. `next/og` does not read woff2: that is why `archivo-social.ttf` exists, and no page downloads it.
 
 ## 3. Sitemap and robots
 
@@ -37,9 +39,9 @@ Rendered by `shared/seo/JsonLd.tsx`, the only `<script>` with content, from a ty
 | Page | Types |
 | --- | --- |
 | Home | `Person` (name, job title, address of the site, `sameAs`: GitHub and LinkedIn, `worksFor` and `alumniOf` from `timeline.json`), `WebSite` |
-| Project page | `CreativeWork`, or `SoftwareApplication` when the project is live and has a demo; `BreadcrumbList` |
+| Project page | `CreativeWork`, `BreadcrumbList`. Not `SoftwareApplication`: Google asks it for a price and ratings that do not exist |
 
-Validated with Google's Rich Results Test in FE-08.
+`e2e/seo.spec.ts` checks the types of every page. Google's Rich Results Test needs a public address: FE-09.
 
 ## 5. HTML and content rules
 
@@ -50,4 +52,6 @@ Validated with Google's Rich Results Test in FE-08.
 
 ## 6. After deploy (FE-09)
 
+- Google's Rich Results Test on the home and one project page.
+- Share one link by WhatsApp and one on LinkedIn and look at the preview.
 - Google Search Console: verify the site, submit `sitemap.xml`, check that both languages are indexed.

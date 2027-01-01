@@ -33,7 +33,7 @@
     z-index: 5;
     margin-inline: calc(var(--gutter) * -1);
     overflow-x: auto;
-    background: rgb(8 10 15 / 0.94);
+    background: rgb(8 10 15 / 0.98);
     scrollbar-width: none;
   }
 

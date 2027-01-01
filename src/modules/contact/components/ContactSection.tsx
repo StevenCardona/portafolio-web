@@ -23,7 +23,7 @@ export async function ContactSection() {
         </picture>
       </div>
       <div>
-        <h2 className="text-[clamp(3.6rem,1rem+12vw,12.5rem)] leading-[0.9] tracking-[-0.05em] font-stretch-[122%]">
+        <h2 className="text-[clamp(3rem,min(1rem+12vw,15.8vw),12.5rem)] leading-[0.9] tracking-[-0.05em] font-stretch-[122%]">
           {t('title')}
         </h2>
         <p className="mt-6 max-w-[34ch] text-lead leading-normal">{localize(site.availability, locale)}</p>

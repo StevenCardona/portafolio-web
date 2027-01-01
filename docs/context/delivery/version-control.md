@@ -63,7 +63,7 @@ Commits made with an AI agent end with the agent's attribution line. Never rewri
 | `quality` | checkout → Node from `.nvmrc` → `npm ci` (cached) → `npm run lint` → `npm run typecheck` → `npm run test` → `npm run build` (validates content) → `npm run assets:check` (from FE-03) |
 | `audit` | `npm audit --audit-level=high` |
 | `e2e` | build → `next start` → Playwright smoke, reduced-motion and keyboard tests; report as artifact |
-| `lighthouse` (from FE-08) | Lighthouse CI against the built site with the budgets of knowledge base 08 §2 as assertions |
+| `lighthouse` | Phone and desktop at the same time: Lighthouse CI, three runs of three pages, with the budgets of knowledge base 08 §2 as limits (`.github/lighthouse/phone.json` and `desktop.json`) |
 
 No secrets needed. Dependabot weekly for npm and GitHub Actions, minor and patch grouped.
 

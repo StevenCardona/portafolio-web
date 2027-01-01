@@ -18,6 +18,13 @@ function waitForPageLoad(): Promise<void> {
   });
 }
 
+/** Each animation is prepared in its own task, in order, so the page can answer the visitor between them. */
+function waitForNextTask(): Promise<void> {
+  return new Promise((resolve) => {
+    setTimeout(resolve, 0);
+  });
+}
+
 function waitUntilNear(element: HTMLElement): Promise<void> {
   return new Promise((resolve) => {
     const observer = new IntersectionObserver(
@@ -56,6 +63,7 @@ export function useLazyMotion<Element extends HTMLElement>(
       }
 
       const startMotion = await loadMotion();
+      await waitForNextTask();
 
       if (rootRef.current && !isGone) {
         stopMotion = startMotion(rootRef.current);

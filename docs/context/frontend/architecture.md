@@ -106,6 +106,6 @@ Imports use the `@/` alias, point to the real file, no barrels. `src/architectur
 | Content schemas, rules and functions (FE-02) | Vitest, one broken fixture per rule |
 | Pages in both languages, links, 404, no console errors | Playwright (`e2e/`), desktop and phone |
 | Reduced motion, keyboard, axe | Playwright |
-| Performance, SEO, accessibility budgets | Lighthouse; in CI from FE-08 |
+| Performance, SEO, accessibility budgets | Lighthouse CI (`.github/lighthouse/`) |
 
 Motion itself is checked by eye in the browser and recorded in the close-out; tests guard structure, content and accessibility.

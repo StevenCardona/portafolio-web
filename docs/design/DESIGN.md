@@ -35,7 +35,8 @@ Status: **approved by Steven on 2026-12-31 (third version)** — open [`wirefram
 | Fonts (Archivo and JetBrains Mono, SIL OFL) | `shared/fonts/` |
 | Studio pictures and project captures | `wireframes/assets/studio/`, `wireframes/assets/projects/` |
 | Texts and data (Spanish) | `wireframes/assets/data.js`, `details.js`, `profile.js` |
-| Still to make | Social images and app icons (FE-08). Flags, favicon and 404 page were made in FE-01 |
+| Social images | Drawn by code: [`../context/seo.md`](../context/seo.md) §2 |
+| Icons | `src/app/icon.svg` (browser) and `src/app/apple-icon.png` (iPhone home screen) |
 
 ## 4. Never the typical AI look
 
