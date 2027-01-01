@@ -23,6 +23,9 @@ function getVisibleSlugs(page: Page) {
 }
 
 test('every technology shows exactly the projects that use it, and its count matches', async ({ page }) => {
+  // One click for each of the technologies
+  test.slow();
+
   // Without motion each change is immediate
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/', { waitUntil: 'networkidle' });

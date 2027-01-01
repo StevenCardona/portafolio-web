@@ -14,6 +14,8 @@ type TechnologyOption = {
 };
 
 type ExplorerFilterProps = {
+  /** The title, above the filter */
+  children: ReactNode;
   cards: { slug: string; stack: string[]; content: ReactNode }[];
   areas: { label: string; options: TechnologyOption[] }[];
   /** How many cards are shown before choosing a technology or asking for all */
@@ -27,7 +29,7 @@ const optionClass =
   'min-h-11 rounded-full border border-border-strong px-3.5 py-1 text-small whitespace-nowrap transition-colors cursor-pointer hover:border-text aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:font-semibold aria-pressed:text-on-accent desktop:min-h-10 [&_span]:ml-1 [&_span]:text-text-muted [&_span]:tabular-nums aria-pressed:[&_span]:text-on-accent';
 
 /** Chooses which cards are shown. Without JavaScript all of them are, and there is no filter. */
-export function ExplorerFilter({ cards, areas, limit, labels }: ExplorerFilterProps) {
+export function ExplorerFilter({ children, cards, areas, limit, labels }: ExplorerFilterProps) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [isComplete, setIsComplete] = useState(false);
   const listRef = useRef<HTMLUListElement>(null);
@@ -40,7 +42,7 @@ export function ExplorerFilter({ cards, areas, limit, labels }: ExplorerFilterPr
 
     return animateExplorer;
   }, []);
-  const rootRef = useLazyMotion<HTMLDivElement>(loadMotion);
+  const rootRef = useLazyMotion<HTMLDivElement>(loadMotion, { waitsUntilNear: true });
 
   const selectedOption = areas.flatMap(({ options }) => options).find(({ id }) => id === selectedId);
   const isShort = !selectedOption && !isComplete && cards.length > limit;
@@ -78,6 +80,7 @@ export function ExplorerFilter({ cards, areas, limit, labels }: ExplorerFilterPr
 
   return (
     <div ref={rootRef}>
+      {children}
       <fieldset className="grid min-w-0 gap-4.5 border-y border-border-strong py-6 noscript:hidden">
         <legend className="sr-only">{labels.filter}</legend>
         <div>{renderOption({ id: null, name: labels.all, count: cards.length })}</div>

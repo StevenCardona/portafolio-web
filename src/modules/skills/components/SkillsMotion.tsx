@@ -16,7 +16,7 @@ async function loadSkillsMotion() {
 }
 
 export function SkillsMotion({ id, className, children }: SkillsMotionProps) {
-  const sectionRef = useLazyMotion<HTMLElement>(loadSkillsMotion);
+  const sectionRef = useLazyMotion<HTMLElement>(loadSkillsMotion, { waitsUntilNear: true });
 
   return (
     <section ref={sectionRef} id={id} className={className}>

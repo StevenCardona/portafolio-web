@@ -1,24 +1,18 @@
 import { gsap } from '@/shared/motion/gsapSetup';
 import { motionQuery } from '@/shared/motion/mediaQueries';
-import { revealLines } from '@/shared/motion/revealLines';
+import { revealOnEnter } from '@/shared/motion/revealOnEnter';
+import { revealTitles } from '@/shared/motion/revealTitles';
 
-/** The titles rise by lines and the tools of each area arrive one after the other. */
+/** The titles rise and the tools of each area arrive one after the other. */
 export function animateSkills(root: HTMLElement): () => void {
   const media = gsap.matchMedia(root);
 
   media.add(motionQuery, () => {
-    gsap.utils.toArray<HTMLElement>('h2, h3', root).forEach(revealLines);
+    const titles = gsap.utils.toArray<HTMLElement>('h2, h3', root);
+    const tools = gsap.utils.toArray<HTMLElement>('[data-skill-tools] li', root);
 
-    gsap.utils.toArray<HTMLElement>('[data-skill-tools] ul', root).forEach((list) => {
-      gsap.from(list.children, {
-        opacity: 0,
-        y: 14,
-        duration: 0.5,
-        stagger: 0.03,
-        ease: 'power2.out',
-        scrollTrigger: { trigger: list, start: 'top 88%' },
-      });
-    });
+    revealTitles(titles);
+    revealOnEnter(tools, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out', stagger: 0.03 });
   });
 
   return () => media.revert();

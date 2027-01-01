@@ -38,8 +38,6 @@ export async function ProjectExplorer() {
 
   return (
     <section id="tecnologias" className="page-gutter py-section">
-      <h2 className="text-display">{t('explorer.title')}</h2>
-      <p className="mt-5 mb-11 max-w-[46ch] text-lead text-text-muted">{t('explorer.text')}</p>
       <ExplorerFilter
         cards={cards}
         areas={areas}
@@ -51,7 +49,10 @@ export async function ProjectExplorer() {
           allResults: t('explorer.count', { count: total }),
           showAll: t('explorer.showAll', { count: total }),
         }}
-      />
+      >
+        <h2 className="text-display">{t('explorer.title')}</h2>
+        <p className="mt-5 mb-11 max-w-[46ch] text-lead text-text-muted">{t('explorer.text')}</p>
+      </ExplorerFilter>
     </section>
   );
 }

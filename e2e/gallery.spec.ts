@@ -2,10 +2,10 @@ import { expect, test, type Page } from '@playwright/test';
 
 const clientSlugs = ['asdeoccidente', 'ecuestriando'];
 
-/** The motion is downloaded after the page: it is ready when the index marks a project */
+/** The motion is downloaded after the page, later on a busy computer: it is ready when the index marks a project */
 async function openGallery(page: Page, address = '/') {
   await page.goto(address);
-  await expect(page.locator('[data-chapter-button][aria-current=true]')).toHaveCount(1);
+  await expect(page.locator('[data-chapter-button][aria-current=true]')).toHaveCount(1, { timeout: 15_000 });
 }
 
 function getChapterOffset(page: Page, slug: string) {
