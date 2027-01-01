@@ -19,7 +19,7 @@ The portfolio is public with HTTPS on Vercel's free address, publishes itself wi
 ## Tasks
 
 - [x] 1. Check Vercel's free plan again and record the date.
-- [ ] 2. Vercel project and variable.
+- [x] 2. Vercel project and variable.
 - [ ] 3. Release with Steven's OK.
 - [ ] 4. Production checks.
 - [ ] 5. Search Console.

@@ -1,6 +1,6 @@
 # Environments and deployment
 
-Where the portfolio runs. Decision D-12: **local until FE-09**, then Vercel's free plan (proposed; confirmed in FE-09).
+Where the portfolio runs: Vercel's free plan, project `stevencardona` (D-12, D-50).
 
 ---
 
@@ -10,8 +10,8 @@ Where the portfolio runs. Decision D-12: **local until FE-09**, then Vercel's fr
 | --- | --- | --- |
 | Local | `npm run dev` (port 3004) and `next start` for production checks | From FE-01 |
 | CI | Build, tests, e2e, Lighthouse on GitHub Actions | From FE-01 |
-| Preview | Vercel preview per pull request | From FE-09 (optional before, if the user wants to share progress) |
-| Production | Vercel, branch `main`, free address; custom domain when there is one (P-5) | FE-09 |
+| Preview | Vercel, for every branch that is pushed; only Steven can open it, with his Vercel session | From FE-09 |
+| Production | Vercel, branch `main`: <https://stevencardona.vercel.app>; custom domain when there is one (P-5) | FE-09 |
 
 ## 2. Configuration
 
