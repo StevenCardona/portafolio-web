@@ -19,7 +19,7 @@ Same module idea as PrepWise, CarLedger and Unblock (routes only in `app/`, one 
 | Layer | Choice | Notes |
 | --- | --- | --- |
 | Framework | Next.js 16 (App Router) + TypeScript strict | All routes prerendered. Docs of the installed version: `node_modules/next/dist/docs` |
-| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components. CSS Modules for the hero, the studio and what its monitors show, which are measured in pixels of the picture |
+| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components. CSS Modules for the studio and what its monitors show, measured in pixels of the picture, and for the hero and the gallery, whose layout changes with motion |
 | Fonts | `next/font/local` (Archivo and JetBrains Mono, latin subset) | Files in `src/app/fonts/` |
 | Languages | next-intl, `localePrefix: 'as-needed'` | es at `/`, en at `/en` (D-05); switch with flags (D-25) |
 | Motion (FE-03) | GSAP + ScrollTrigger · Lenis; Flip and SplitText when a section uses them | One engine (D-06), loaded after the page (D-46) |
