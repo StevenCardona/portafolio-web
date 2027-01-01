@@ -1,0 +1,255 @@
+/* Stacked: phones, reduced motion and no JavaScript. Each colour melts into the page above and below. */
+.gallery {
+  position: relative;
+}
+
+.chapter {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 4.5vw, 5rem);
+  align-items: center;
+  padding: 7rem 0 7rem var(--gutter);
+  overflow: hidden;
+  background: linear-gradient(180deg, transparent, var(--chapter) 16%, var(--chapter) 84%, transparent);
+}
+
+.meta {
+  margin-bottom: 0.8rem;
+  color: var(--chapter-accent);
+  font-weight: 560;
+}
+
+.name {
+  font-size: clamp(2.5rem, 1.1rem + 3.3vw, 4.75rem);
+  font-stretch: 112%;
+}
+
+.tagline {
+  max-width: 32ch;
+  margin-top: 0.9rem;
+  font-size: var(--size-lead);
+  font-weight: 560;
+  line-height: 1.4;
+}
+
+.text {
+  max-width: 50ch;
+  margin-top: 0.8rem;
+  color: #d8dde5;
+  line-height: 1.5;
+}
+
+.text b {
+  color: var(--chapter-accent);
+  font-weight: 620;
+}
+
+.badges {
+  max-width: 34rem;
+  margin-block: 1.3rem 1.5rem;
+}
+
+.badges ul {
+  font-size: 0.875rem;
+}
+
+/* The main button takes the colour of the project */
+.copy {
+  --accent: var(--chapter-accent);
+  --accent-strong: color-mix(in srgb, var(--chapter-accent) 82%, white);
+  --on-accent: var(--night);
+}
+
+.media {
+  position: relative;
+  height: min(66vh, 41vw);
+}
+
+.screen {
+  position: absolute;
+  inset: 0 -4vw 0 0;
+  overflow: hidden;
+  border-radius: 14px 0 0 14px;
+  background: var(--night);
+}
+
+.screen img {
+  object-fit: cover;
+  object-position: left top;
+}
+
+.phone {
+  position: absolute;
+  bottom: -7vh;
+  left: -3.2vw;
+  height: 72%;
+  aspect-ratio: 390 / 844;
+  overflow: hidden;
+  border: 6px solid #05070b;
+  border-radius: 24px;
+  background: #05070b;
+}
+
+.phone img {
+  border-radius: 17px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.note {
+  position: absolute;
+  right: var(--side-bar-room);
+  bottom: -2.2rem;
+  color: #cdd4de;
+  font-size: 0.875rem;
+}
+
+.indicator {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .chapter {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding: 4.5rem var(--gutter) 5rem;
+  }
+
+  .media {
+    order: -1;
+    height: 58vw;
+    margin-right: calc(var(--gutter) * -1);
+  }
+
+  .screen {
+    inset: 0;
+  }
+
+  .phone {
+    bottom: -1.5rem;
+    left: 0;
+    height: 86%;
+    border-width: 4px;
+    border-radius: 16px;
+  }
+
+  .phone img {
+    border-radius: 11px;
+  }
+
+  .note {
+    right: 1rem;
+    bottom: -1.9rem;
+  }
+}
+
+/*
+ * Sideways (mediaQueries.ts has the same conditions): the section stays in the window while its track passes, and
+ * animateGallery moves the list with that scroll. The height is here so that nothing jumps when it starts.
+ */
+@media (min-width: 861px) and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .track {
+    --view-height: max(100svh, 640px);
+
+    height: calc(var(--view-height) + (var(--chapters) - 1) * 100vw);
+  }
+
+  .gallery {
+    --melt-top: 0%;
+    --melt-bottom: 0%;
+
+    position: sticky;
+    top: 0;
+    overflow: clip;
+    mask-image: linear-gradient(
+      180deg,
+      transparent,
+      #000 var(--melt-top),
+      #000 calc(100% - var(--melt-bottom)),
+      transparent
+    );
+  }
+
+  .list {
+    display: flex;
+    will-change: transform;
+  }
+
+  .chapter {
+    flex: 0 0 100%;
+    height: var(--view-height);
+    padding-block: 2.5rem 5.75rem;
+    background: var(--chapter);
+  }
+
+  .indicator {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    gap: clamp(0.5rem, 1vw, 1.1rem);
+    padding: 0 max(var(--gutter), var(--side-bar-room)) 1.2rem var(--gutter);
+    font-size: 0.875rem;
+  }
+
+  .indicator button {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
+    padding-top: 0.6rem;
+    overflow: hidden;
+    border-top: 2px solid rgb(243 238 230 / 0.28);
+    color: #d3d9e2;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .indicator button:hover {
+    color: #fff;
+  }
+
+  .indicator button[aria-current='true'] {
+    border-color: #fff;
+    color: #fff;
+    font-weight: 620;
+  }
+
+  @media (max-height: 780px) {
+    .chapter {
+      padding-block: 1.25rem 4.75rem;
+    }
+
+    .copy {
+      font-size: var(--size-small);
+    }
+
+    .name {
+      font-size: 2.6rem;
+    }
+
+    .tagline {
+      margin-top: 0.5rem;
+      font-size: 1.125rem;
+    }
+
+    .text {
+      margin-top: 0.5rem;
+      line-height: 1.42;
+    }
+
+    .badges {
+      margin-block: 0.8rem 0.9rem;
+    }
+
+    .badges ul {
+      font-size: 0.8125rem;
+    }
+
+    .copy a {
+      min-height: 44px;
+      padding: 0.5rem 1.1rem;
+    }
+  }
+}

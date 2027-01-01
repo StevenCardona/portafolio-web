@@ -24,9 +24,13 @@
     }
   },
   "projects": {
-    "title": "Projects"
+    "title": "Projects",
+    "featured": "Featured projects",
+    "goToProject": "Go to a project"
   },
   "project": {
+    "viewDetails": "View details",
+    "viewProjectDetails": "View project details",
     "viewDemo": "Live demo",
     "viewVideo": "Watch video",
     "viewCode": "View on GitHub",
@@ -37,7 +41,17 @@
       "client": "Client",
       "lab": "Practice",
       "learning": "Course"
-    }
+    },
+    "kindAndStatus": "{kind}, {status}",
+    "status": {
+      "live": "live",
+      "done": "finished",
+      "in-progress": "in development",
+      "design": "in design"
+    },
+    "audience": "Who it is for:",
+    "onPhone": "{name} on a phone",
+    "isDesign": "Picture of the design. The real capture is pending."
   },
   "explorer": {
     "title": "All my projects",

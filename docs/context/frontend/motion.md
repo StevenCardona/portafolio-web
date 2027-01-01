@@ -62,9 +62,10 @@ A fixed layer behind the page with three pictures and a colour. Each section nam
 
 ## 6. The gallery
 
-- ≥ 861 px: the section is pinned and the list moves on `x`, with a scroll length equal to the distance it moves. The entrances inside each chapter use `containerAnimation`. The background goes from one project's colour to the next.
-- A focused button outside the window scrolls its chapter into view.
-- ≤ 860 px and reduced motion: stacked chapters.
+- ≥ 861 px: the section is sticky and the list moves sideways (`animateGallery`), with a scroll length equal to the distance it moves, written in CSS from the number of chapters. The entrances inside each chapter use `containerAnimation`. Each chapter carries its colour.
+- The index, a focused button and an address such as `/#askai` scroll the page to the chapter.
+- The browser does not load pictures that are at one side of the window: `animateGallery` asks for those of the next two chapters.
+- ≤ 860 px, reduced motion and no JavaScript: stacked chapters, and each colour melts into the page.
 
 ## 7. Performance checklist (every motion spec)
 

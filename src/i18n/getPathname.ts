@@ -1,8 +1,8 @@
 import type { Locale } from 'next-intl';
 import { routing } from '@/i18n/routing';
 
-/** A page of the site, without its language. FE-05 adds the project pages. */
-export type PageHref = '/';
+/** A page of the site, without its language. */
+export type PageHref = '/' | `/projects/${string}`;
 
 type PathnameOptions = {
   href: PageHref;
@@ -10,15 +10,15 @@ type PathnameOptions = {
 };
 
 /**
- * Address of a page in one language: `/` in Spanish, `/en` in English.
+ * Address of a page in one language: `/` and `/proyectos/askai` in Spanish, `/en` and `/en/projects/askai` in English.
  * next-intl has the same function, but importing it sends its Link and its formatters to the browser (14 KB).
  */
 export function getPathname({ href, locale }: PathnameOptions): string {
   const isDefaultLocale = locale === routing.defaultLocale;
 
   if (isDefaultLocale) {
-    return href;
+    return href.replace(/^\/projects\//, '/proyectos/');
   }
 
-  return `/${locale}`;
+  return href === '/' ? `/${locale}` : `/${locale}${href}`;
 }

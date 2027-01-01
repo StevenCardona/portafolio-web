@@ -95,6 +95,8 @@ test.describe('hero', () => {
 
   test('the CV menu offers both PDFs and closes with Escape', async ({ page }) => {
     await page.goto('/', { waitUntil: 'networkidle' });
+    // While the button slides in, Playwright would scroll the page to reach it, and that moves the camera
+    await page.evaluate(() => Promise.all(document.getAnimations().map((animation) => animation.finished)));
     const menuButton = page.getByText('Descargar CV');
     const spanishCv = page.getByRole('link', { name: /En español/ });
 

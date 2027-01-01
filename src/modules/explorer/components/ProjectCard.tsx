@@ -51,7 +51,7 @@ export function ProjectCard({ project, technologies }: ProjectCardProps) {
         <p className="leading-normal">{localize(summary, locale)}</p>
         <TechnologyBadges technologies={projectTechnologies} limit={visibleTechnologies} />
         <div className="mt-auto">
-          <ProjectActions project={project} />
+          <ProjectActions project={project} look="links" />
         </div>
       </div>
     </li>

@@ -74,3 +74,4 @@ export const projectSchema = z.discriminatedUnion('featured', [featuredProjectSc
 
 /** The slug is the name of the project's folder. */
 export type Project = z.infer<typeof projectSchema> & { slug: string };
+export type FeaturedProject = Extract<Project, { featured: true }>;
