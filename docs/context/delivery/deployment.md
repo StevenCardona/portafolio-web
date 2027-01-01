@@ -49,4 +49,4 @@ Other rules: external links with `rel="noopener noreferrer"`; `npm audit` clean 
 1. Release PR `dev → main` approved by the user.
 2. Vercel builds `main` and deploys; check the production URL: home, a project page, es and en, sitemap, robots, social image.
 3. Lighthouse on production (mobile and desktop) recorded in the release notes.
-4. Rollback: "Promote" the previous deployment in Vercel.
+4. Rollback: `vercel ls stevencardona --prod` shows the versions, and `vercel rollback <address of the version> --yes` puts one back in seconds. While it is rolled back, new changes on `main` are not published: `vercel promote <address of the good version> --yes` ends it.
