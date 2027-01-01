@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft |
+| Status | In progress |
 | Branch | `spec/fe-05-project-page` |
 | Depends on | FE-04 |
 | Repos touched | this repo |
