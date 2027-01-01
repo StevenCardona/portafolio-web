@@ -80,9 +80,21 @@
     "mobile": "Móvil",
     "quality": "Calidad y entrega"
   },
+  "skills": {
+    "title": "Qué sé hacer",
+    "text": "Las herramientas que uso, para qué las uso y dónde las he puesto a prueba.",
+    "usedIn": "Lo he usado en {places}.",
+    "learning": "Lo que estoy aprendiendo"
+  },
   "explorer": {
     "title": "Todos mis proyectos",
-    "count": "{count} proyectos"
+    "text": "Elige una tecnología y mira dónde la he usado.",
+    "filter": "Filtrar por tecnología",
+    "all": "Todas",
+    "count": "{count, plural, one {# proyecto} other {# proyectos}}",
+    "countSome": "{shown} de {count} proyectos",
+    "countWith": "{count, plural, one {# proyecto} other {# proyectos}} con {technology}",
+    "showAll": "Ver los {count} proyectos"
   },
   "contact": {
     "title": "Hablemos"

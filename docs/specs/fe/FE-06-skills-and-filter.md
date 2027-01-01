@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft |
+| Status | In progress |
 | Branch | `spec/fe-06-skills-and-filter` |
 | Depends on | FE-04 |
 | Repos touched | this repo |

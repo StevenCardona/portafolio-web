@@ -80,9 +80,21 @@
     "mobile": "Mobile",
     "quality": "Quality and delivery"
   },
+  "skills": {
+    "title": "What I can do",
+    "text": "The tools I use, what I use them for and where I have put them to the test.",
+    "usedIn": "I have used it in {places}.",
+    "learning": "What I am learning"
+  },
   "explorer": {
     "title": "All my projects",
-    "count": "{count} projects"
+    "text": "Choose a technology and see where I have used it.",
+    "filter": "Filter by technology",
+    "all": "All",
+    "count": "{count, plural, one {# project} other {# projects}}",
+    "countSome": "{shown} of {count} projects",
+    "countWith": "{count, plural, one {# project} other {# projects}} with {technology}",
+    "showAll": "View all {count} projects"
   },
   "contact": {
     "title": "Let's talk"

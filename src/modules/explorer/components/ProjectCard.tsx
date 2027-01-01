@@ -14,18 +14,18 @@ type ProjectCardProps = {
 
 const visibleTechnologies = 6;
 
+/** What goes inside each card of the list, a `group` in a column. */
 export function ProjectCard({ project, technologies }: ProjectCardProps) {
   const t = useTranslations('project');
   const locale = useLocale();
   const name = localize(project.name, locale);
   const kind = project.kind ? localize(project.kind, locale) : t(`group.${project.group}`);
   const summary = project.featured ? project.page.solution : project.summary;
-  const projectTechnologies = project.stack.flatMap((id) => technologies.filter((technology) => technology.id === id));
   const { cover } = project.media;
 
   return (
-    <li className="group flex min-w-0 flex-col">
-      <div className="relative aspect-[16/10] overflow-hidden rounded-base bg-surface-raised">
+    <>
+      <div className="relative aspect-[16/10] overflow-hidden rounded-base bg-linear-160 from-surface-raised to-surface">
         {cover ? (
           <Image
             src={getProjectMediaPath(project.slug, cover.file)}
@@ -49,11 +49,11 @@ export function ProjectCard({ project, technologies }: ProjectCardProps) {
           <p className="text-small text-text-muted">{kind}</p>
         </div>
         <p className="leading-normal">{localize(summary, locale)}</p>
-        <TechnologyBadges technologies={projectTechnologies} limit={visibleTechnologies} />
+        <TechnologyBadges technologies={technologies} limit={visibleTechnologies} />
         <div className="mt-auto">
           <ProjectActions project={project} look="links" />
         </div>
       </div>
-    </li>
+    </>
   );
 }
