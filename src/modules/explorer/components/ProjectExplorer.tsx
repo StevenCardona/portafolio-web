@@ -37,7 +37,7 @@ export async function ProjectExplorer() {
   }));
 
   return (
-    <section id="tecnologias" className="page-gutter py-section">
+    <section id="tecnologias" data-tone="night-soft" className="page-gutter py-section">
       <ExplorerFilter
         cards={cards}
         areas={areas}

@@ -10,6 +10,7 @@ import styles from '@/modules/project-page/components/ProjectPage.module.css';
 import { ProjectStudio } from '@/modules/project-page/components/ProjectStudio';
 import { ProjectSummary } from '@/modules/project-page/components/ProjectSummary';
 import { PageShell } from '@/shared/layout/PageShell';
+import { Scenery } from '@/shared/scenery/Scenery';
 
 type ProjectScreenProps = {
   slug: string;
@@ -32,6 +33,7 @@ export async function ProjectScreen({ slug }: ProjectScreenProps) {
 
   return (
     <PageShell href={`/projects/${slug}`}>
+      <Scenery scenes={['city']} />
       <ProjectMotion className={styles.page} style={colors}>
         <ProjectStudio project={project} technologies={technologies} />
         <ProjectSummary project={project} technologies={technologies} />

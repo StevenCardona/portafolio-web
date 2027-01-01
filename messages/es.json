@@ -96,8 +96,26 @@
     "countWith": "{count, plural, one {# proyecto} other {# proyectos}} con {technology}",
     "showAll": "Ver los {count} proyectos"
   },
+  "career": {
+    "title": "Trayectoria",
+    "text": "De las pruebas automatizadas a construir productos completos.",
+    "period": "{start} a {end}",
+    "today": "hoy",
+    "years": "{years, plural, one {# año} other {# años}}",
+    "months": "{months, plural, one {# mes} other {# meses}}"
+  },
+  "studies": {
+    "title": "Estudios y certificados",
+    "years": "{start} a {end}",
+    "certificates": "Certificados",
+    "openCertificate": "Cada tarjeta abre el PDF o la imagen."
+  },
   "contact": {
-    "title": "Hablemos"
+    "title": "Hablemos",
+    "cv": {
+      "es": "CV en español",
+      "en": "CV en inglés"
+    }
   },
   "footer": {
     "aiNotice": "La escena del estudio se generó con IA. Los proyectos son reales."

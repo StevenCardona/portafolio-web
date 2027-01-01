@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft |
+| Status | In progress |
 | Branch | `spec/fe-07-career-studies-contact` |
 | Depends on | FE-06 |
 | Repos touched | this repo |

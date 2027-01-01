@@ -1,13 +1,7 @@
 'use client';
 
-import type { ReactNode } from 'react';
+import type { ComponentProps } from 'react';
 import { useLazyMotion } from '@/shared/motion/useLazyMotion';
-
-type SkillsMotionProps = {
-  id: string;
-  className: string;
-  children: ReactNode;
-};
 
 async function loadSkillsMotion() {
   const { animateSkills } = await import('@/modules/skills/animateSkills');
@@ -15,12 +9,8 @@ async function loadSkillsMotion() {
   return animateSkills;
 }
 
-export function SkillsMotion({ id, className, children }: SkillsMotionProps) {
+export function SkillsMotion(sectionProps: Omit<ComponentProps<'section'>, 'ref'>) {
   const sectionRef = useLazyMotion<HTMLElement>(loadSkillsMotion, { waitsUntilNear: true });
 
-  return (
-    <section ref={sectionRef} id={id} className={className}>
-      {children}
-    </section>
-  );
+  return <section ref={sectionRef} {...sectionProps} />;
 }

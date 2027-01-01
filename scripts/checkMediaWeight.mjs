@@ -4,6 +4,8 @@ import { globSync, statSync } from 'node:fs';
 /** The first rule that matches a file gives its limit */
 const limits = [
   { pattern: /^studio\//, kilobytes: 200 },
+  { pattern: /^scenery\/dawn/, kilobytes: 150 },
+  { pattern: /^scenery\//, kilobytes: 80 },
   { pattern: /^ai-tools\//, kilobytes: 10 },
   { pattern: /\.(mp4|webm)$/, kilobytes: 1536 },
   { pattern: /^projects\//, kilobytes: 150 },

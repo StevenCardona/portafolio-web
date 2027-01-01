@@ -96,8 +96,26 @@
     "countWith": "{count, plural, one {# project} other {# projects}} with {technology}",
     "showAll": "View all {count} projects"
   },
+  "career": {
+    "title": "Career",
+    "text": "From automated tests to building complete products.",
+    "period": "{start} to {end}",
+    "today": "today",
+    "years": "{years, plural, one {# year} other {# years}}",
+    "months": "{months, plural, one {# month} other {# months}}"
+  },
+  "studies": {
+    "title": "Studies and certificates",
+    "years": "{start} to {end}",
+    "certificates": "Certificates",
+    "openCertificate": "Each card opens the PDF or the picture."
+  },
   "contact": {
-    "title": "Let's talk"
+    "title": "Let's talk",
+    "cv": {
+      "es": "CV in Spanish",
+      "en": "CV in English"
+    }
   },
   "footer": {
     "aiNotice": "The studio scene was generated with AI. The projects are real."

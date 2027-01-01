@@ -11,7 +11,7 @@ export async function SkillsSection() {
   const { areas, learning } = getContent().skills;
 
   return (
-    <SkillsMotion id="habilidades" className="page-gutter py-section">
+    <SkillsMotion id="habilidades" data-tone="night" data-scene="city" className="page-gutter py-section">
       <div className="mb-[clamp(2.5rem,5vw,4rem)] grid items-end gap-x-16 gap-y-8 desktop:grid-cols-[7fr_5fr]">
         <h2 className="text-display">{t('title')}</h2>
         <p className="max-w-[34ch] text-lead leading-snug text-text-muted">{t('text')}</p>

@@ -61,7 +61,7 @@ export async function ProjectDetails({ project }: ProjectDetailsProps) {
   blocks.push({ id: 'calidad', title: t('quality'), content: <TitledTexts texts={quality} /> });
 
   return (
-    <div className={`${styles.layout} page-gutter`}>
+    <div data-scene="city" className={`${styles.layout} page-gutter`}>
       <BlockIndex label={t('index')} blocks={blocks.map(({ id, title }) => ({ id, title }))} />
       <div>
         {blocks.map(({ id, title, content }) => (
