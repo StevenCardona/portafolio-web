@@ -14,18 +14,18 @@ Status: approved in the wireframes; built from FE-03.
 | --- | --- |
 | **GSAP** | Every scripted animation, started by `useLazyMotion` and undone when the component leaves |
 | **ScrollTrigger** | Camera of the hero, horizontal gallery, background, entrances |
-| **SplitText** | Headings revealed by lines, with a mask (added by the first section that needs it) |
-| **Flip** | Cards that rearrange in the technology filter |
 | **Lenis** | Smooth scroll with a mouse or trackpad; touch keeps the native scroll |
 | **CSS transitions** | Hover, focus, menus |
 | **IntersectionObserver** | Section marked in the side index of a project page |
 
-GSAP and its plugins are free for commercial use.
+GSAP and its plugins are free for commercial use. SplitText and Flip are not used (D-48).
 
 ## 2. Setup (once)
 
 - Plugins are registered in `src/shared/motion/gsapSetup.ts`, with `ignoreMobileResize`, so the browser bar of a phone does not move the page.
 - **GSAP and Lenis are downloaded after the page has loaded**: a client component calls `useLazyMotion(loadMotion)`, where `loadMotion` does the `import()` of a plain function that receives the element, animates it and returns how to undo it (`HeroMotion` → `animateHero`). They are not part of the initial JavaScript (KB 08 §2).
+- A section below the first view passes `{ waitsUntilNear: true }`: its motion starts when the visitor is one window away. Not for the gallery: a keyboard or an address can enter it before that.
+- Entrances use `revealOnEnter` (any group of elements) and `revealTitles` (a title rises from behind an edge). Both prepare the whole group at once.
 - `SmoothScroll` wraps every page in `PageShell`. Lenis runs on GSAP's ticker and tells ScrollTrigger on every scroll (official pattern), only without `prefers-reduced-motion`.
 - The conditions are in `mediaQueries.ts`; the style sheets write the same ones.
 
@@ -40,6 +40,7 @@ GSAP and its plugins are free for commercial use.
 7. A section that stays in the window uses `position: sticky` inside a tall track, both in CSS, so nothing jumps when the JavaScript arrives.
 8. Triggers are created in page order, or sorted, if a section is pinned with ScrollTrigger.
 9. One main effect per section.
+10. Read first, write later: one tween for a group of elements, not one for each. A tween per element makes the browser lay the page out every time.
 
 ## 4. The studio (`Studio`)
 
@@ -74,7 +75,13 @@ A fixed layer behind the page with three pictures and a colour. Each section nam
 - Elements with `data-reveal` rise once when they enter.
 - `BlockIndex` is not GSAP: it marks the block being read also with reduced motion.
 
-## 8. Performance checklist (every motion spec)
+## 8. Skills and the technology filter
+
+- `animateSkills`: the titles rise and the tools of each area arrive one after the other.
+- `rearrangeCards` measures the cards, applies the filter, measures again and moves each card from its old place to the new one. Only cards near the window move, and the cards that leave disappear at once.
+- The change is applied with `flushSync`, so the second measure sees the new list. A filter in the middle of another one starts from where the cards are.
+
+## 9. Performance checklist (every motion spec)
 
 - [ ] Production build measured: Lighthouse mobile ≥ 90, no long task over 200 ms while scrolling
 - [ ] No layout shifts

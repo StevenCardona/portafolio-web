@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Stack | Next.js (App Router) · TypeScript · Tailwind CSS 4 · GSAP (ScrollTrigger, SplitText) · Lenis · next-intl (es/en) · content in versioned JSON files (no backend) |
+| Stack | Next.js (App Router) · TypeScript · Tailwind CSS 4 · GSAP (ScrollTrigger) · Lenis · next-intl (es/en) · content in versioned JSON files (no backend) |
 | Status | Design approved (2026-12-31): open [`docs/design/wireframes/index.html`](docs/design/wireframes/index.html). The site is being built. Progress: [`docs/specs/README.md`](docs/specs/README.md) |
 
 ## Run it

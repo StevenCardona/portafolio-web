@@ -2,6 +2,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
 import { getProjectMediaPath } from '@/content/getProjectMediaPath';
+import { getProjectTechnologies } from '@/content/getProjectTechnologies';
 import { localize } from '@/content/localize';
 import type { FeaturedProject } from '@/content/schemas/projectSchema';
 import type { Technology } from '@/content/schemas/technologySchema';
@@ -23,7 +24,6 @@ export function ProjectChapter({ project, technologies }: ProjectChapterProps) {
   const { slug, status, tagline, page, media, theme } = project;
   const name = localize(project.name, locale);
   const kind = project.kind ? localize(project.kind, locale) : t(`group.${project.group}`);
-  const projectTechnologies = project.stack.flatMap((id) => technologies.filter((technology) => technology.id === id));
   const colors = { '--chapter': theme.surface, '--chapter-accent': theme.accent } as CSSProperties;
 
   return (
@@ -40,7 +40,7 @@ export function ProjectChapter({ project, technologies }: ProjectChapterProps) {
           <b>{t('audience')}</b> {localize(page.audience, locale)}.
         </p>
         <div className={styles.badges}>
-          <TechnologyBadges technologies={projectTechnologies} limit={visibleTechnologies} />
+          <TechnologyBadges technologies={getProjectTechnologies(project, technologies)} limit={visibleTechnologies} />
         </div>
         <ProjectActions project={project} look="buttons" />
       </div>

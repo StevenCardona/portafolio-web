@@ -4,6 +4,7 @@ One line per architecture or product decision, newest first, with its reason and
 
 | # | Date | Decision | Why | Detail |
 | --- | --- | --- | --- | --- |
+| D-48 | 2027-01-01 | No SplitText and no Flip: titles rise whole with `clip-path`, and the cards of the filter are moved with a short function of our own (`rearrangeCards`). Refines D-06 | On a slow phone Flip laid the page out 449 times per click (up to 1.4 s) and SplitText added about 300 ms to the load. Now a click is one or two layouts and about 130 ms | frontend/motion §1, §8 |
 | D-47 | 2027-01-01 | The size of each capture is read from its file in the build with sharp, now a normal dependency; `project.json` does not repeat it | The page keeps the place of a capture before it loads, and adding one needs only its file and its caption | `src/content/getImageSize.ts` |
 | D-46 | 2026-12-31 | GSAP and Lenis are downloaded after the page has loaded, through `useLazyMotion` (no `@gsap/react`). The hero stays in the window with `position: sticky`, and its first view is drawn only with CSS | Next.js and React already use 142 of the 150 KB of initial JavaScript, and the scene must be complete before any script, with no layout jump (refines D-06) | frontend/motion §2–§4 |
 | D-45 | 2026-12-31 | The repository is public. The notes about Steven's other repositories (KB 03 and 04, GH specs) stay on his computer, out of git and out of the history | They describe private repositories and pending clean-ups of public ones | .gitignore |

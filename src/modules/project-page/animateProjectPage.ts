@@ -1,5 +1,6 @@
 import { gsap } from '@/shared/motion/gsapSetup';
 import { motionQuery, phoneQuery } from '@/shared/motion/mediaQueries';
+import { revealOnEnter } from '@/shared/motion/revealOnEnter';
 import type { CameraStop } from '@/shared/studio/cameraPath';
 import { createCameraTimeline } from '@/shared/studio/createCameraTimeline';
 import { createStudioCamera } from '@/shared/studio/createStudioCamera';
@@ -38,18 +39,6 @@ function animateStudio(track: HTMLElement, isPhone: boolean): () => void {
   return camera.reset;
 }
 
-function revealDetails() {
-  gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((element) => {
-    gsap.from(element, {
-      y: 36,
-      opacity: 0,
-      duration: 0.9,
-      ease: 'power3.out',
-      scrollTrigger: { trigger: element, start: 'top 88%' },
-    });
-  });
-}
-
 /** With reduced motion nothing is created: the scene is still and every text is below it. */
 export function animateProjectPage(root: HTMLElement): () => void {
   const media = gsap.matchMedia(root);
@@ -63,7 +52,7 @@ export function animateProjectPage(root: HTMLElement): () => void {
     }
 
     const resetStudio = animateStudio(track, isPhone);
-    revealDetails();
+    revealOnEnter(gsap.utils.toArray<HTMLElement>('[data-reveal]', root), { y: 36, opacity: 0 }, { y: 0, opacity: 1 });
 
     return resetStudio;
   });

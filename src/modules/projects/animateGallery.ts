@@ -1,5 +1,6 @@
 import { gsap } from '@/shared/motion/gsapSetup';
 import { motionQuery, phoneQuery } from '@/shared/motion/mediaQueries';
+import { revealOnEnter } from '@/shared/motion/revealOnEnter';
 
 /** How many chapters after the current one have their pictures ready */
 const chaptersAhead = 2;
@@ -124,19 +125,6 @@ function slideChapters(root: HTMLElement, chapters: HTMLElement[]): () => void {
   };
 }
 
-/** Phones: the capture of each chapter settles when it enters. */
-function revealCaptures(chapters: HTMLElement[]) {
-  chapters.forEach((chapter) => {
-    gsap.from(chapter.querySelector('[data-chapter-media]'), {
-      y: 60,
-      scale: 0.94,
-      duration: 1,
-      ease: 'power3.out',
-      scrollTrigger: { trigger: chapter, start: 'top 72%' },
-    });
-  });
-}
-
 /** With reduced motion nothing is created: the chapters are stacked and complete. */
 export function animateGallery(root: HTMLElement): () => void {
   const media = gsap.matchMedia(root);
@@ -150,7 +138,9 @@ export function animateGallery(root: HTMLElement): () => void {
     }
 
     if (isPhone) {
-      revealCaptures(chapters);
+      const captures = gsap.utils.toArray<HTMLElement>('[data-chapter-media]', root);
+
+      revealOnEnter(captures, { y: 60, scale: 0.94 }, { y: 0, scale: 1 });
       return undefined;
     }
 
