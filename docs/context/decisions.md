@@ -4,6 +4,7 @@ One line per architecture or product decision, newest first, with its reason and
 
 | # | Date | Decision | Why | Detail |
 | --- | --- | --- | --- | --- |
+| D-47 | 2027-01-01 | The size of each capture is read from its file in the build with sharp, now a normal dependency; `project.json` does not repeat it | The page keeps the place of a capture before it loads, and adding one needs only its file and its caption | `src/content/getImageSize.ts` |
 | D-46 | 2026-12-31 | GSAP and Lenis are downloaded after the page has loaded, through `useLazyMotion` (no `@gsap/react`). The hero stays in the window with `position: sticky`, and its first view is drawn only with CSS | Next.js and React already use 142 of the 150 KB of initial JavaScript, and the scene must be complete before any script, with no layout jump (refines D-06) | frontend/motion §2–§4 |
 | D-45 | 2026-12-31 | The repository is public. The notes about Steven's other repositories (KB 03 and 04, GH specs) stay on his computer, out of git and out of the history | They describe private repositories and pending clean-ups of public ones | .gitignore |
 | D-44 | 2026-12-31 | The career is written by company with its roles inside, and a name may be one string for both languages. GitHub only adds the website of a repository as the demo of a project without a `demo` field, asked on every build without a cache | The files read like the page, with nothing repeated. The other GitHub data had no place in the approved design; a cached answer would hide new demos (refines D-33 and D-37) | content/architecture §3 |

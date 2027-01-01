@@ -67,7 +67,14 @@ A fixed layer behind the page with three pictures and a colour. Each section nam
 - The browser does not load pictures that are at one side of the window: `animateGallery` asks for those of the next two chapters.
 - ≤ 860 px, reduced motion and no JavaScript: stacked chapters, and each colour melts into the page.
 
-## 7. Performance checklist (every motion spec)
+## 7. The project page
+
+- `animateProjectPage`: the camera visits the left monitor (what it is), the right one (how it is made) and enters the product. On phones the left monitor, which is tall, shows both texts one after the other.
+- The same texts are below the scene for assistive technologies, and for everybody with reduced motion or without JavaScript.
+- Elements with `data-reveal` rise once when they enter.
+- `BlockIndex` is not GSAP: it marks the block being read also with reduced motion.
+
+## 8. Performance checklist (every motion spec)
 
 - [ ] Production build measured: Lighthouse mobile ≥ 90, no long task over 200 ms while scrolling
 - [ ] No layout shifts

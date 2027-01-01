@@ -19,7 +19,7 @@ Same module idea as PrepWise, CarLedger and Unblock (routes only in `app/`, one 
 | Layer | Choice | Notes |
 | --- | --- | --- |
 | Framework | Next.js 16 (App Router) + TypeScript strict | All routes prerendered. Docs of the installed version: `node_modules/next/dist/docs` |
-| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components. CSS Modules for the studio and what its monitors show, measured in pixels of the picture, and for the hero and the gallery, whose layout changes with motion |
+| Styling | Tailwind CSS 4, tokens as CSS variables in `globals.css` | No hex in components. CSS Modules for the studio and what its monitors show, measured in pixels of the picture, and for the hero, the gallery and the project page, whose layout changes with motion or needs selectors that Tailwind makes unreadable |
 | Fonts | `next/font/local` (Archivo and JetBrains Mono, latin subset) | Files in `src/app/fonts/` |
 | Languages | next-intl, `localePrefix: 'as-needed'` | es at `/`, en at `/en` (D-05); switch with flags (D-25) |
 | Motion (FE-03) | GSAP + ScrollTrigger · Lenis; Flip and SplitText when a section uses them | One engine (D-06), loaded after the page (D-46) |
@@ -38,7 +38,7 @@ src/
       page.tsx                 home → HomeScreen
       not-found.tsx            404 → NotFoundScreen
       [...unknownPath]/page.tsx  sends every unknown address to the 404
-      projects/[slug]/page.tsx → ProjectScreen (FE-05); next-intl serves it as /proyectos/[slug] in es
+      projects/[slug]/page.tsx → ProjectScreen; `pathnames` in routing.ts serves it as /proyectos/[slug] in es
     icon.svg                   favicon
     globals.css                tokens + base styles
   modules/
@@ -46,13 +46,13 @@ src/
     not-found/                 NotFoundScreen
     hero/                      FE-03
     projects/                  FE-04: gallery, chapter, index
-    project-page/              FE-05
+    project-page/              FE-05: ProjectScreen, its studio, its blocks and their index
     skills/  explorer/         FE-06
     career/  studies/  contact/  FE-07
   shared/
     layout/                    PageShell (skip link, side bar, main, footer), SideBar, LanguageSwitch
     motion/                    gsapSetup, mediaQueries, useLazyMotion, SmoothScroll (FE-03)
-    studio/                    Studio, its geometry and its camera (FE-03)
+    studio/                    Studio, its geometry, its camera, and the opening that the hero and the project page share
     components/                pieces used by two or more modules: ProjectActions, TechnologyBadges, BrandIcon
     seo/                       buildMetadata, siteUrl
   content/                     loader + schemas + one function per file (FE-02)
@@ -92,7 +92,7 @@ Imports use the `@/` alias, point to the real file, no barrels. `src/architectur
 
 ## 7. Look and accessibility
 
-- Tokens from DESIGN.md as CSS variables. A project's colours arrive as `--accent` and `--accent-surface` from its content, the only place colours come from data.
+- Tokens from DESIGN.md as CSS variables. A project's colours arrive as `--chapter` (surface) and `--chapter-accent` from its content, the only place colours come from data.
 - WCAG AA, visible focus on every interactive element, keyboard order = reading order, skip link, `lang` per page.
 - The gallery's markup is an ordered list of chapters; motion only moves it.
 

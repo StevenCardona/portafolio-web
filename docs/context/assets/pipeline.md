@@ -23,7 +23,7 @@ Originals stay out of git (they are large); only optimised outputs are committed
 
 | Tool | Use |
 | --- | --- |
-| sharp (npm, dev dependency from FE-03) | Cut the studio layers, resize and convert |
+| sharp (npm) | Cut the studio layers, resize and convert. The build also reads with it the size of each capture (`getImageSize`) |
 | ffmpeg (installed in GH-01) | Video loops and posters |
 | Playwright (`recordVideo`) or OBS Studio | Recordings of the apps (AS-02) |
 

@@ -13,7 +13,7 @@ Every page exports `generateMetadata`, which calls `buildMetadata()`:
 | Field | Home | Project page |
 | --- | --- | --- |
 | `title` | name + role | `<Project> · Steven Cardona` |
-| `description` | messages | project `seo.description` or `summary` |
+| `description` | messages | the solution of the project (`page.solution`) |
 | `alternates.canonical` | `/` or `/en` | `/proyectos/<slug>` or `/en/projects/<slug>` |
 | `alternates.languages` | `es`, `en`, `x-default` (= es) | same |
 | `openGraph` | type `website`, locale `es_CO` / `en_US`, image | type `article`, image of the project |

@@ -65,7 +65,7 @@ Each featured project has a background and an accent (`color` in `wireframes/ass
 
 ## 6. Rules for code (apply once tokens exist)
 
-- No hex colours in components: tokens only; project colours through `--accent` / `--accent-surface`, mapped from content (frontend/architecture §7).
+- No hex colours in components: tokens only; project colours through `--chapter` / `--chapter-accent`, mapped from content (frontend/architecture §7).
 - Every interactive element has hover, focus-visible, active and disabled states; the focus ring is always visible, on every project surface too.
 - Components use only semantic tokens (`bg-background`, `text-foreground`…).
 - Type sizes only from the scale; line length of body text 60–75 characters.
